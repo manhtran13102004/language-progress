@@ -1,0 +1,876 @@
+16/8/2026
+konnichiwa: hello
+sumimasen: excuse me
+gomen nasai: i'm sorry
+oyasuminasai: good night
+hajimemashite: nice to meet you
+to: giới từ (để nhắc đến từ phía trước)
+to moshimasu: tên là (watashi wa Manh to moshimasu)
+genki: khỏe
+o-genki desu ka: how are you?
+hai: yes
+iie: no
+arigato: thank you
+
+17/8/2026
+つ: tsu (っ lớn)
+っ： âm ngắt (っ bé)
+う: kéo dài âm trước nó
+sayōnara: good bye
+わるい　warui: bad
+いい　ii: good
+てんき　tenki: weather
+が　ga: giới từ để nhấn mạnh (còn X chính là ...)
+やさい　yasai: vegetable
+きれい　kirei: pretty
+みにくい　minikui: ugly
+かお　kao: face
+かんたん。　kantan: easy
+むずかしい　muzukashii: difficult
+な　na: giới từ cho tính từ na
+しけん。　shiken: exam
+しごと　shigoto: job
+ちかい　（chikai）: near
+とおい　（tōi） (thồ ô ị): far
+がっこう　（gakkō）: school　
+びょいん。(byōin): hospital
+ちいさい　（chiisai）: small
+おおきい：　（ōkii）：　big
+この　kono: (adj) này
+その　sono: (adj) kia (xa người nói)
+あの　ano: (adj) kia (xa cả 2)
+くるま　（kuruma）:　car
+how to use anki
+
+19/8/2026
+いち　ichi: one
+に　ni: two
+さん。　san: three
+よん。　yon: four
+ご。go: five
+ろく　roku: six
+なな　nana: seven
+はち　hachi: eight
+きゅう　kyū: nine
+じゅう　jū: ten
+kyō no roku-ji-ju-go-fun: 6 giờ 15 phút hôm nay
+きのう　kinō: yesterday
+きょう　kyō: today
+あした　ashita： tomorrow
+午前　gozen： morning
+午後　gogo： afternoon
+また　：　again
+しゅう　：　week
+とし：　year
+びょう：　seconds
+ふん。：　minute
+じかん。：　hour
+いえ：　house
+とけい：　clock, watch
+じ：　o'clock
+
+21/8/2026
+さかな：　fish
+さくら：　hoa anh đào
+カレンダ：　calendar
+きねんび：　anniversary
+getsu-yōbi: monday
+ka-yōbi: tuesday
+sui-yōbi: wednesday
+moku-yōbi: thursday
+kin-yōbi: friday
+do-yōbi: saturday
+nichi-yōbi: sunday
+ねん。 nen：year
+がつ　gatsu: month
+にち　nichi: day
+し　shi: 4
+しち　shichi: 7
+く　ku: 9
+quy tắc tháng: riêng tháng 4: shigatsu, 7: shichigatsu, 9: kugatsu, các tháng còn lại áp dụng công thức số đếm + gatsu
+quy tắc ngày: các ngày 1-10, 20 là đặc biệt phải học riêng, ngày x4 luôn đọc theo x0 + yokka thay vì nichi, còn lại đọc như bình thường
+quy tắc thứ: getsu (trăng), ka (lửa), sui (nước), moku (cây/ gỗ), kin (kim loại), do (đất), nichi (mặt trời). Rồi + thêm yōbi
+các nhóm động từ: nhóm 1 ごだんどうし (thường kết thúc bằng u) âm cuối chạy qua 5 hàng (あ、い、う、え、お), nhóm 2 いちだんどうし (thường kết thúc bằng る), nhóm 3 bất quy tắc
+ついたち　tsuitachi : ngày 1
+ふすか　fusuka : ngày 2
+みっか　mikka : ngày 3
+よっか　yokka : ngày 4
+いつか　itsuka : ngày 5
+むいか　muika : ngày 6
+なのか　nanoka : ngày 7
+ようか　yōka : ngày 8
+ここのか　kokonoka : ngày 9
+とうか　tōka : ngày 10
+はつか　hatsuka : ngày 20
+ようび　yōbi: thứ trong tuần
+じゅーしちーにち、にちーようび　jū-shichi-nichi, nichi-yōbi: chủ nhật, ngày 17
+する　suru: do
+かじおする　kaji o suru: làm việc nhà
+かじ　kaji: việc nhà
+を　o: N + を　+ V, giới từ thể hiện sự tác động lên N (vd: đọc sách, làm việc nhà, ...)
+いく　iku: go
+がっこう　に　いく　gakkō ni iku:　go to school
+に　ni: Địa điểm + に + V, giới từ thể hiện nơi chốn xảy ra hành động
+よる　yoru: night
+やったう　yattā: tuyệt quá
+らい　rai: tiếp theo, sắp tới
+せんしゅう　senshū: last week
+こんしゅう　konshū: this week
+らいしゅう　raishū: next week
+せんげつ　sengetsu: last month
+ごんげつ　kongetsu: this month
+らいげつ　raigetsu: next month
+きょねん。　kyonen: last year
+ことし　kotoshi: this year
+らいねん。　rainen: next year
+かく　kaku: viết
+かきます　kakimasu: viết (dạng lịch sự)
+かかない　kakanai: không viết
+かけば　kakeba: nếu viết
+かけ　kake: viết đi!
+かこう　kakō: hãy viết
+なまえ　namae: name
+はいる　hairu: vào
+はいれる　haireru: có thể vào
+なまえ　を　かけば、はいれます　Namae o kakeba, hairemasu: nếu viết tên, có thể vào
+ここにかけ　Koko ni kake! : viết vào đây
+てがみ　tegami: thư
+issho ni + V: cùng làm gì
+issho ni tegami o kakō: cùng viết thư thôi
+koko: ở đây (gần người nói)
+soko: ở kia (gần người nghe)
+asoko: đằng kia (xa cả 2)
+doko: ở đâu
+kore: cái này (gần người nói)
+sore: cái kia (gần người nghe)
+are: cái kia (xa cả 2)
+dore: cái nào
+taberu: ăn
+tabemasu: ăn (dạng lịch sự)
+tabereba: nếu ăn
+tabenai: không ăn
+tabero: ăn đi!
+tabeyō: hãy ăn
+hon: sách
+dono hon desu ka: quyển sách nào
+hon wa doko desu ka: quyển sách ở đâu
+dore desu ka: cái nào
+
+22/8/2026
+phân biệt gatsu và getsu: gatsu đi cùng tên tháng (vd: shichigatsu) còn getsu ở trong từ ghép (sengetsu)
+
+23/8/2026
+warau: laugh
+jōdan: joke
+jōdan ni warau: laugh at a joke
+oishii: delicious
+dezāto: deserts
+mizu: water
+morau: nhận (nhận từ ai đó)
+moraemasu: có thể nhận (lịch sự)
+mizu o moraemasu ka: tôi có thể nhận nước không?
+cha: tea
+カップ kappu: cup
+kōhī: coffee
+bīru: beer
+kan: lon
+wain: wine
+gurasu: glass
+gyūniku: beef
+ushi: con bò (độc lập)
+gyū: con bò (trong từ ghép)
+hitsushi: sheep
+ramu: cừu non
+butan: pig
+niwatori: chicken
+toriniku: chicken meat
+butaniku: pork
+niku: thịt
+honetsuki: có xương
+hone: xương
+nomu: drink
+sakanatsuri: fishing
+tsuru: câu cá
+ramuniku: thịt cừu
+kanojo: she
+kare: he
+onīsan: old brother
+onēsan: old sister
+otōto: young brother
+imōto: young sister
+isha: doctor
+isha kakaru: đi khám bác sĩ
+keisatsukan: cảnh sát
+seifuku: đồng phục
+kiru: mặc
+fuku: quần áo
+sensei: teacher
+suki na sensei: favorite teacher
+jūgyōin: employee
+teate: trợ cấp, phụ cấp
+kuru: come (nhấn mạnh hướng đi, quá trình)
+kimasu: come (lịch sự)
+hayai: early
+hayaku (bổ nghĩa cho động từ): một cách nhanh chóng
+neru: ngủ
+miru: see
+kankō: tham quan
+shimasu: làm (lịch sự)
+kyaku: khách
+kankōkyaku: khách du lịch
+yūhi: hoàng hôn
+hinode: bình minh
+tsukuru: make
+ryōri: food
+tsukau: use
+den: điện (trong từ ghép)
+denki: điện (độc lập)
+denwa: điện thoại
+sha: xe (trong từ ghép)
+densha: tàu điện
+kaisha: công ty
+giới từ na　な: đứng trước danh từ và sau tính từ な (tính từ な na thường là tính từ kết thúc bằng い)
+dekiru: can
+rei: zero
+ten: dấu thập phân
+do: độ
+shūkan: week long
+thời gian + kan: khoảng thời gian, chú ý: -nếu là ngày: vẫn áp dụng quy tắc ngày (mikka kan chứ ko phải sannichikan), -nếu là tháng: getsu => kagetsu
+san kagetsu kan: trong 3 tháng
+mikka kan: trong 3 ngày
+ima: bây giờ
+yon-ban: number four
+benkyō: việc học
+benkyō suru: học
+ringo: quả táo
+ringo go-ko: 5 quả táo
+hyaku: 100
+satsu: bộ đếm cho sách
+nin: bộ đếm cho người                    
+hon: bộ đếm cho vật dài
+ko: bộ đếm cho vật nhỏ
+dai: bộ đếm cho máy móc, phương tiện
+mai: bộ đếm cho vật mỏng (tờ giấy, ...)
+biki: bộ đếm cho động vật nhỏ
+tō: bộ đếm cho động vật lớn
+wa: bộ đếm cho chim, gia cầm
+hai: bộ đếm cho đồ uống trong cốc/ chén
+soku: bộ đếm cho giày, tất, vật đi thành đôi
+chaku: bộ đếm cho quần áo
+ken: bộ đếm cho nhà, cửa hàng
+kai: bộ đếm cho tầng/ số lần
+ban: bộ đếm cho thứ tự, số hiệu
+do: bộ đếm cho lần, mức độ, độ
+jikan: bộ đếm cho số giờ/ thời lượng
+
+24/8/2026
+sayōnara: tạm biệt
+oyasuminasai: chúc ngủ ngon (thân mật)
+oyasumi: chúc ngủ ngon (lịch sự)
+
+26/8/2026
+kōra nikan: 2 lon cô ca
+kōra: cô ca
+tomodachi: bạn bè
+aimasu: gặp
+kumo: nhện
+ashi: leg/ foot
+happon: 8 vật dài
+aru: có, tồn tại (cho đồ vật, sự việc)
+セールスマン sērusuman: salesman
+マネージャー manējā: manager
+seisan: production
+tantō: phụ trách (responsibility)
+ryōrinin: đầu bếp
+hoshi: ngôi sao
+hito: người
+hitotsu: một tsu
+futatsu: hai tsu
+mittsu: ba tsu
+yottsu: bốn tsu
+itsutsu: năm tsu
+muttsu: sáu tsu
+nanatsu: bảy tsu
+yattsu: tám tsu
+kokonotsu: chín tsu
+tō: mười tsu
+yottsuboshi: 4 sao
+レストラン resutoran: nhà hàng
+enjinia: engineer
+shisutemu: system
+puroguramā: programmer
+mēru: email
+utsu: gõ (type)
+kangoshi: nurse
+josei: female (lịch sự, trang trọng)
+dansei: male (lịch sự, trang trọng)
+kango: chăm sóc
+karada: body
+ningen: human
+atama: head
+kega: chấn thương, vết thương
+totemo + adj: rất + tính từ
+abunai: nguy hiểm
+te: hand
+migite: right hand
+migi: right
+hidari: left
+hidarite: left hand
+ude: arm
+kinniku: muscle
+hidari ashi: left foot
+oreta: đã bị gãy
+oreru: bị gãy
+yubi: finger
+go-hon no yubi: five fingers
+senaka: back
+itai: hurt
+i: dạ dày
+itsū: đau dạ dày
+mune: chest
+rentogen: X-quang
+sen: nghìn
+ni-sen kyū-nen: năm 2009
+Mō đứng đầu câu: diễn tả sự việc đã, rồi
+Mō shi-gatsu desu: Đã là tháng 4 rồi
+hana: flower
+kekkon: kết hôn
+バーベキュー bābekyū: barbeque BBQ
+atsui hachi-gatsu no hi: hot August day
+atsui: nóng
+samui: lạnh (thời tiết)
+tsumetai: lạnh (khi chạm vào, vd: đồ ăn, đồ vật, ...)
+ju-gatsu jū-san nichi ni: On October 13th
+Thời điểm + に: vào + thời điểm
+kanshasai:  lễ tạ ơn
+sai: lễ hội (trong từ ghép)
+kansha: biết ơn, cảm ơn
+nagai: dài
+mijikai: ngắn
+daiji: quan trọng
+kowashite: làm hỏng (て form)
+kowasu: làm hỏng
+kowashite shimaimashita: lỡ làm hỏng
+Vて + しまいました: lỡ/ trót V mất rồi
+megane: kính mắt
+dasai: xấu (chê quần áo, phong cách)
+kawaii: dễ thương, đáng yêu
+Nếu A thì B + noni: giá mà/ đáng lẽ A thì đã B rồi
+jaketto: jacket
+hangaku: một nửa (giá)
+han: nửa
+gaku: số tiền
+kau: mua
+sen-en de katta: đã mua với giá 1000 yên
+en: yên (Japanese curency unit)
+katta: đã mua
+ukeru: nhận
+uketoru: nhận lấy
+nimotsu: hàng hóa
+daisuki: rất thích
+sagasu: search
+アパート apāto: appartment
+sagasanakute: dạng て form của phủ định search
+công thức chuyển về dạng て form của phủ định: い　ー＞　くて
+ikenai: không được, không ổn, không thể chấp nhận
+toru: take (lấy, cầm, nắm)
+totta: took
+yowai: weak
+ishi: ý chí
+tsuyoi: strong
+shinkōshin: đức tin
+nuida: cởi (thì quá khứ)
+nugu: cởi
+tính từ/ động từ + kara: Vì ... (Since ...)
+atsui kara: vì nóng
+gēmu: game
+
+29/8/2026
+hen: funny (theo kiểu kì lạ)
+ukerū: buồn cười quá!
+momo: peach
+yūmei: famous
+おれんじ　orenji: orange
+asa: morning
+hiru: buổi trưa/ ban ngày
+yūgata: chiều tối
+ジュース jūsu: nước ép trái cây
+imo: potato
+moyashite: đốt (dạng て）
+moyasu: đốt
+yakō: nướng thôi
+yaku: nướng
+と　to: và
+yaku: nướng
+Kono ha o moyashite o-imo yakō: hãy đốt những chiếc lá này và nướng khoai thôi
+ha: lá
+daizu: đậu nành
+mame: đậu nói chung
+isshu: một loại
+shu: loại
+Daizu wa mame no isshu  desu: A soybean is a kind of bean
+A は　B　の　いっしゅ　です：　A là một loại của B
+Kore wa yasai to niku desu: This is vegetable and meat
+インド　Indo: Ấn Độ
+dōro: đường, con đường, đường giao thông
+aruku: đi bộ
+aruite: đi bộ (て　form)
+Indo de wa, ushi ga dōro o aruite iru: Cows are walking on the street in India
+de　で: trợ từ thể hiện nơi diễn ra hành động/ công cụ, phương tiện (bằng)
+hinatabokko: tắm nắng
+hinata: chỗ có nắng
+hizashi: ánh nắng, tia nắng
+shite: làm (て　form)
+Buta ga hinatabokko o shite iru: The pigs are resting in the sun
+V-てform + iru: đang V
+iru: có, tồn tại (cho con người, động vật)
+imasu: có, tồn tại (cho con người, động vật) (thể lịch sự)
+uma: horse
+nohara: cánh đồng
+hashitte: chạy (て form)
+hashiru: chạy
+Uma ga nohara o hashitte iru: The horse is running in the field
+yuki: snow
+mori: rừng
+futte: rơi (て form) (chủ yếu cho mưa, tuyết,...)
+furu: rơi (chủ yếu cho mưa, tuyết,...)
+Mori ni yuki ga futte iru: The snow is falling in the woods
+shatsu: shirt
+keijō: hình dạng
+kioku: trí nhớ
+da ở cuối câu: tạo thân mật
+Kono shatsu wa keijō kioku da: This shirt keeps its shape
+pantsu: quần dài
+chotto: hơi, một chút, một lát
+matsu: chờ
+matte: chờ nhé, đợi
+kitsui: chật
+Kono pantsu wa, chotto kitsui desu: These pants are a bit tight for me
+ドレス doresu: dress
+kōkyūkan: sang trọng
+Sono doresu wa totemo kōkyūkan ga aru: The dress has a really luxurious feel to it
+iu: nói
+jibun: bản thân, chính mình, tự mình
+nari: theo cách riêng
+riron: lý thuyết
+Jibun nari no riron o iu: I say my own theory
+denwa suru: call
+naka: bên trong
+N + no naka: bên trong N
+ato ở đầu câu: làm gì đó sau
+Ima, densha no naka desu: I'm on the train right now
+Ato de denwa shimasu: I'll call you back later
+mitsukeru: find
+raku: nhàn hạ, thoải mái
+taihen: vất vả, khó khăn
+V + の　わ　（no wa）： trợ từ biến động từ phía trước thành danh từ
+Raku na shigoto o mistukeru no wa taihen da: It's hard to find an easy job
+kirei: sạch sẽ
+タオル taoru: towel
+de wa arimasen: phủ định của desu sau tính từ na　な
+raku de wa arimasen: không nhàn hạ
+Sono taoru wa kirei de wa arimasen: The towel is not clean
+kitanai: dirty
+heya: phòng
+hijō ni: rất (trang trọng hơn totemo　とても)
+Kono heya wa hijō ni kitanai desu: This room is extremely dirty
+ninjin: carrot
+hōchō: dao làm bếp
+kiru: cắt
+Hōchō de ninjin o kiru: I cut the carrot with a knife
+negi: hành
+tamanegi: hành tây
+tama: quả, cục tròn, viên
+nuki: việc rút ra, bỏ ra
+nuku: rút ra, bỏ ra
+Tamanegi nuki de kudasai: Hold the onions, please
+onegaishimasu: làm ơn, xin hãy (lịch sự khi gọi món)
+onegai: lời thỉnh cầu, yêu cầu
+yamete: dừng lại (て　form)
+yameru: dừng lại
+タバコ tabako: thuốc lá
+
+1/9/2026
+レタス retasu: rau xà lách (lettuce)
+サラダ　sarada: salad
+ア：a
+イ: i
+ウ: u
+エ: e
+オ: o
+カ: ka
+キ: ki
+ク: ku
+ケ: ke
+コ: ko
+サ: sa
+シ: shi
+ス: su
+セ: se
+ソ: so
+タ: ta
+チ: chi
+ツ: tsu
+テ: te
+ト: to
+ナ: na
+ニ: ni
+ヌ: nu
+ネ: ne
+ノ: no
+ハ: ha
+ヒ: hi
+フ: fu
+へ: he
+ホ: ho
+マ: ma
+ミ: mi
+ム: mu
+メ: me
+も: mo
+ヤ: ya
+ユ: yu
+ヨ: yo
+ラ: ra
+リ: ri
+ル: ru
+レ: re
+ロ: ro
+ワ: wa
+ヲ: wo
+ン: n
+れたす　は、　サラダ　に　つかいます　| Retasu wa, sarada ni tsukaimasu: We use lettuce in salad
+あおあお　とした　aoao toshita: xanh mướt
+した　shita: làm (quá khứ)
+くさ　kusa: grass
+ひつじ　が　あおあお　とした　くさ　を　たべて　いる　｜　Hitsuji ga aoao to shita kusa o tabete iru: The sheep is eating the green grass
+いろ　iro: màu sắc
+あか aka: đỏ
+あお ao: xanh dương
+きいろ kiiro: vàng
+みどり midori: green
+しろ shiro: trắng
+くろ kuro: đen
+ちゃいろ chairo: nâu
+むらさき murasaki: tím
+ピンク pinku: hồng
+はいいろ haiiro: xám
+みずいろ mizuiro: xanh nhạt
+うさぎ　usagi：　rabbit
+かって　katte： nuôi (て　form)
+かう kau: nuôi
+ne: nhỉ
+あなた　の　かって　いる　うさぎ　わ、　とても　かわいい　です　ね | Anata no katte iru usagi wa, totemo kawaii desu  ne：　Con thỏ mà bạn đang nuôi rất đáng yêu nhỉ
+アザラシ azarashi：　hải cẩu (seal)
+ごっかん　gokkan: cái lạnh cực độ
+ち　chi: vùng đất
+trợ từ ghép danh từ với danh từ: no　の
+すんで sunde: sống, cư trú (て　form)
+すむ　sumu: sống, cư trú
+アザラシ　は　ごっかん　の　ち　に　すんで　いる | Azarashi wa gokkan no chi ni sunde iru：　Seals live in the coldest areas
+くも  kumo：　cloud
+くも　ひとつ　ない ｜Kumo hitotsu nai: There isn't a single cloud
+ほん　が　いっさつ　も　ない｜hon ga issatsu mo nai: There isn't a single book
+はれ　hare：　sunny
+あした　は、　はれ　です　か　| Ashita wa, hare desu ka： Is it going to be sunny tomorrow?
+あめ　ame：　rainy
+hậu tố thường dùng cho bé trai / con trai: くん kun
+hậu tố thân mật, thường dùng với trẻ nhỏ, đặc biệt là bé gái : ちゃん chan
+こんしゅう　の　どようび　は、　あめ　です | Konshū no do-yōbi wa, ame desu: It will be rainy this Saturday
+あかちゃん　aka-chan: em bé, trẻ sơ sinh
+うむ　umu: sinh ra, đẻ ra
+うまれました umaremashita： được sinh ra, chào đời (dạng lịch sự quá khứ)
+うまれる umareru: được sinh ra, chào đời
+のんだ　nonda: uống (quá khứ)
+かいた　kaita: viết (quá khứ)
+はなす　hanasu: nói
+はなして hanashite: nói (て form)
+はなした　hanashita: nói (quá khứ)
+はしった　hashitta: chạy (quá khứ)
+とべた tobeta: ăn (quá khứ)
+みた mita: nhìn (quá khứ)
+した shita: làm (quá khứ)
+きた kita: mặc/đến (quá khứ)
+きった kitta: cắt (quá khứ)
+おきる okiru: thức dậy
+おきた okita: thức dậy (quá khứ)
+たべさせる tabesaseru: ăn (sai khiến)
+たべられる taberareru: ăn (bị động)
+Chuyển về bị động cho động từ nhóm 1: thay u　う bằng areru　あれる (kaku　かく -> kakareru　かかれる)
+Chuyển về bị động cho động từ nhóm 2: thay ru る　bằng rareru られる　(taberu たべる-> taberareru　たべられる)
+Chuyển về sai khiến cho động từ nhóm 1: thay u　う bằng aseru あせる　(kaku かく　-> kakaseru　かかせる)
+Chuyển về sai khiến cho động từ nhóm 2: thay ru　る bằng saseru させる　(taberu たべる　-> tabesaseru　たべさせる)
+Chuyển về sai khiến bị động cho động từ nhóm 1: thay u　う bằng aserareru あせられる　(nomu のむ　-> nomaserareru　のませられる)
+Chuyển về sai khiến bị động cho động từ nhóm 2: thay ru る　bằng saserareru させられる　(taberu -> tabesaserareru　たべさせられる)
+のませられる nomaserareru: uống (sai khiến bị động)
+させる saseru: làm (dạng bắt làm)
+される sareru: làm (bị động)
+せかい sekai: thế giới
+ぶんか　bunka: văn hóa
+テレビ terebi : television
+ホテル  hoteru : khách sạn
+スポーツ supōtsu : thể thao
+させられる　saserareru: làm (sai khiến bị động)
+うまれた　umareta: được sinh ra, chào đời (dạng quá khứ)
+にほんご　nihongo: tiếng Nhật
+えいご　eigo: tiếng Anh
+ちゅうごく chūgoku: Trung Quốc
+ちゅうごくじん　chūgokujin: người Trung Quốc
+かんこく Kankoku: Hàn Quốc
+アメリカ Amerika: nước Mỹ, Hoa Kỳ
+イギリス Igirisu: nước Anh, Vương quốc Anh
+イギリス人 Igirisujin: người Anh
+ちゅうごくご　chūgokugo: tiếng Trung
+かんこくご　kankokugo: tiếng Hàn
+べとなむご　betonamugo: tiếng Việt
+ご　go: ngôn ngữ, tiếng
+あかちゃん　が　うまれました。 | Aka-chan ga umaremashita : A baby was born
+おんな  onna: female (đời thường, informal)
+おんなのこ　onnanoko: bé gái, cô bé
+おとこ  otoko: male (đời thường, informal)
+おとこのこ  otokonoko: bé trai, cậu bé
+ところ　tokoro: nơi, chỗ, địa điểm/ khoảng thời gian
+Vる　+ ところ tokoro: lúc sắp V
+Vる　+ ところ tokoro　＋　だ da: sắp V
+Vている + ところ tokoro: đúng lúc đang V
+Vた　+ ところ　tokoro: vừa mới V
+しずか　shizuka: yên tĩnh
+おんなのこ　は　いま　から　ねる　ところ　だ　| Onnanoko wa ima kara neru tokoro da : The girl is about to sleep
+Thời điểm + から　kara: từ thời điểm, bắt đầu (since)
+ばつ batsu：hình phạt
+ろうか rōka：hành lang (hallway)
+たつ　tatsu: đứng
+たって　tatte: đứng (て form)
+たたれる tatareru: đứng (bị động)
+たたせる tataseru: đứng (sai khiến)
+たたせられる tataserareru: đứng (sai khiến bị động)
+たたせられた　tataserareta: đứng (sai khiến bị động quá khứ)
+ばつ　と　して、　おとこのこ　は　ろうか　に　たたされた　| Batsu to shite, otokonoko wa rōka ni tatasareta : The boy was put in the hallway as punishment
+N + toshite として: Với tư cách là N
+がくせい gakusei: student
+うれしい　ureshii：　happy
+かなしい kanashii： sad
+チョコレート chokorēto：chocolate
+もらって moratte：nhận (て form)
+Dạng động từ để kết nối 2 vế (vì, rồi, và, ...): dạng te て
+チョコレート　を　もらって　うれしい　| Chokorēto o moratte ureshii : I'm happy to get a chocolate
+わかもの wakamono: người trẻ, thanh niên
+ひとり hitori: một người/ một mình
+ふたり futari: hai người 
+すわって suwatte: ngồi (て form)
+すわる　suwaru: ngồi
+Các âm cuối để chuyển て・た form cho động từ nhóm 1 thành っ(て・た):　う　つ　る
+Các âm cuối để chuyển て・た form cho động từ nhóm 1 thành ん(で・だ):　む　ぶ　ぬ
+Các âm cuối để chuyển て・た form cho động từ nhóm 1 thành い(て・た):　く
+Các âm cuối để chuyển て・た form cho động từ nhóm 1 thành い(で・だ):　ぐ
+Các âm cuối để chuyển て・た form cho động từ nhóm 1 thành し(て・た):　す
+かなしい　かお　で　kanashii kao de V: V với vẻ mặt buồn
+ひとり　で　hitori de: V một mình
+かなしい　かお　で　わかもの　が　ひとり、　すわって　いる　| Kanashii kao de wakamono ga hitori, suwatte iru: The sad teenager is sitting alone
+およぐ oyogu: bơi
+およいで oyoide: bơi (て form)
+なに　nani: cái gì
+おこって okotte：giận (Te form)
+おこる　okoru: giận
+なに nani: cái gì
+だれ　dare: ai
+いつ　itsu: khi nào
+なぜ　naze: tại sao (trang trọng hơn)
+なんで　nande: tại sao (phổ biến)
+どう　dō: thế nào, như thế nào
+どうしますか？| Dō shimasu ka?: Bạn sẽ làm thế nào?
+なに　か nanika: cái gì đó
+誰と行きますか | Dare to ikimasu ka: Bạn đi với ai?
+これは何ですか？| Kore wa nani desu ka?: Cái này là gì?
+どこに住んでいますか？| Doko ni sunde imasu ka?: Bạn sống ở đâu?
+いつ寝ますか？| Itsu nemasu ka : Bạn ngủ khi nào?
+なに　か　おこって　る | nani ka okotte iru: Bạn đang giận điều gì?
+ふうあい fūai：chất, cảm giác đặc trưng của chất liệu, thường dùng với vải, da, gỗ, ...
+この　ふく　は　ふうあい　が　いい | kono fuku wa fūai ga ii: This item of clothing has a nice texture　
+くつ kutsu: giày
+くつ　は　ごそく　あります| Kutsu ga gosoku arimasu: There are five pairs of shoes
+くつした kutsushita: tất (để đi)
+さんーぞく san-zoku: 3 đôi (kutsu / kutsushita)
+この　くつした　は、　さん－ぞく　で　せん－えん　です| Kono kutsushita wa san-zoku de sen-en desu: These socks cost a thousand yen for three pairs
+したぎ shitagi: underwear
+タンス tansu: tủ quần áo
+うえ ue: bên trên
+した　shita: bên dưới
+いちばん　ichiban: số 1, nhất, đứng đầu
+いちばん　うえ　ichiban ue: trên cùng
+ひきだし hikidashi: ngăn kéo
+いちばん おいしい ichiban oishii: ngon nhất
+わたし　の　くつした　と　したぎ　は、　たんす　の　いちばｎ　うえ　の　ひきだし　に　あります | Watashi no kutsushita to shitagi wa, tansu no ichiban ue no hikidashi ni arimasu: My socks and underwear are in the top drawer of my dresser
+はなす hanasu: talk
+オペレーター operētā: nhân viên tổng đài
+オペレーター　が　きゃく　と　はなす| Operētā ga kyaku to hanasu: The operator talks with a customers
+trợ từ と　to: với
+ともだち　と　はなす | tomodachi to hanasu: nói chuyện với bạn
+あげる ageru: cho, tặng
+えいが eiga: phim điện ảnh
+チケット chiketto: ticket
+えいが　の　チケット　を　あげる | Eiga no chiketto o ageru: I'll give you a movie ticket
+ひくい hikui: thấp, trầm
+たかい　takai: cao
+いつも itsumo: luôn luôn
+いつも　べんきょう　します　｜　Itsumo benkyō shimasu: Tôi luôn học
+こえ koe: giọng, tiếng nói
+はなします hanashimasu: nói (dạng lịch sự)
+かれ　が　いつも　ひくい　こえ　で　はなします | Kare ga itsumo hikui koe de hanashimasu: He always speaks in a low voice
+かなり kanari: khá, tương đối, đáng kể
+とう tō: tòa tháp
+あの　とう　は　かなり　たかい　です | Ano tō wa kanari takai desu: That tower is pretty high
+フルーツ furūtsu: fruit
+マンゴー mangō: xoài
+ひがし higashi:　phía Đông
+にし nishi:　phía Tây
+みなみ minami: phía Nam
+きた　kita (n): phía Bắc
+くに kuni: đất nước
+dạng thân mật của desu です： da だ
+マンゴー　は、　みなみ　の　くに　の　フルーツ　だ | Mangō wa, minami no kuni no furūtsu da: Mango is a fruit from southern countries
+たこ tako: bạch tuộc
+うみ umi: biển
+たこ　が　うみ　を　およいで　いる | Tako ga umi o oyoide iru: The octopus is swimming in the ocean
+さめ same: shark
+でて dete: ra, đi ra, xuất hiện (Te form)
+ゆめ yume: giấc mơ
+ゆめ　を　みる　| yume o miru：　nằm mơ
+でる　deru: ra, đi ra, xuất hiện
+でて　くる　dete kuru: xuất hiện trước mắt người nói
+さめ　が　でて　くる　ゆめ　を　みた | Same ga dete kuru yume o mita: I had a dream about a shark
+くじら kujira: whale
+ほにゅうるい honyūrui: động vật có vú
+にゆう　nyū: sữa
+るい　rui: loại nhóm, chủng loại
+くじら　は　ほにゅうるい　です | Kujira wa honyūrui desu: Whales are mammals
+
+5/9/2026
+みなさん minasan: mọi người
+thêm sau tên người để thể hiện lịch sự: san　さん
+quy tắc đọc ん: 1. Nếu âm đứng ngay sau thuộc hàng か・が hoặc cuối câu -> đọc là ng, 2. nếu là ま・は・ば -> đọc là m, 3. n cho các trường hợp còn lại
+曇る kumoru： cloudy
+外（そと）soto: ngoài, bên ngoài
+そと は 曇って きて います| Soto wa kumotte kite imasu: It's getting cloudy outside
+涼しい すずしい suzushii: mát mẻ, se lạnh dễ chịu
+サンダル sandaru: sandal
+はく haku: mặc (đồ ở phía dưới cơ thể)
+サンダル を はく と、あし が 涼しい | Sandaru o haku to, ashi ga suzushii: When I wear a sandals, my feet feel cool
+きゅうり kyūri: cucumber
+よく yoku: thường xuyên
+生 nama: raw
+きゅうり は よく 生 で 食べられる | Kyūri wa yoku nama de taberareru: Cucumbers are often eaten raw
+ピーマン bīman: bell pepper, ớt chuông xanh
+嫌い kirai: ghét, ko thích
+子供 kodomo: trẻ em
+多い おおい ōi: nhiều, đông
+少ない sukunai: ít
+ピーマン が きらい な 子供 は おおい | Bīman ga kirai na kodomo wa ōi: A lot of kids don't like bell peppers
+ブロッコリー burokkorī: broccoli
+緑 midori: green
+ブロッコリー は、緑 の やさい です| Burokkorī wa midori no yasai desu: Broccoli is a green vegetable
+バナナ banana: banana
+好き suki: thích
+サル saru: con khỉ                                                                                          
+サルはバナナが好きだ。| Saru wa banana ga suki da: Monkeys like bananas
+いくら ikura: bao nhiêu tiền
+このりんごは、 いくら です か | Kono ringo wa, ikura desu ka: How much is this apple?
+ぶどう budō: grape
+皮 kawa: da, vỏ
+つく tsuku: đến nơi, tới đích
+ついた tsuita: đến nơi, tới đích (quá khứ)
+つく tsuku: dính vào
+ついた tsuita: đã dính vào
+Vた ＋ まま mama: giữ nguyên trạng thái, cứ để nguyên
+も mo: cũng (also)
+皮がついたままぶどうを食べる人もいる| Kawa ga tsuita mama budō o taberu hito mo iru: Some people eat grapes unpeeled
+スイカ suika: dưa hấu
+スイカが好きです| Suika ga suki desu: I like watermelon
+鳥 tori: bird
+鶏 niwatori: chicken
+四季 shiki: 4 seasons
+春 haru: spring 
+夏 natsu: summer
+秋 aki: authumn
+冬 fuyu: winter
+越す kosu: vượt qua
+その 鳥は、南の国で冬を越す| Sono tori wa, minami no kuni de fuyu o kosu: That bird survives winter in southern countries
+ネズミ nezumi: mouse
+ネズミがぶどうを食べている。|: The mouse is eating a grape
+太陽 taiyō: sun
+月 tsuki: moon
+まぶしい mabushii: chói
+太陽がまぶしい。| Taiyō ga mabushii: The sun is bright
+天気 tenki: thời tiết 
+今日のてんきはどうですか。|Kyō no tenki wa dō desu ka: How is the weather today?
+度 do： degree
+最低 saitei: thấp nhất, tệ nhất
+気温 kion: nhiệt độ không khí
+今日 kyō: today
+今日の最低気温は０度だ| Kyō no saitei kion wa rei-do da: Today's lowest temperature will be 0 degrees.
+女（の人）onna (no hito): woman
+飲む nomu: drink
+女の人がコーヒーを飲んでいる|Onna no hito ga kōhī o nonde iru: A woman is drinking coffee.
+男（の人） otoko (no hito): man
+私 watashi: Tôi
+友達 tomodachi: friend
+似て nite: giống (Te form)
+似る niru: giống
+あの男の人は、私の友達に似ている| Ano otoko no hito wa, watashi no tomodachi ni nite iru: That man looks like my friend
+彼女 kanojo: girlfriend, she
+会う au: gặp
+僕 boku:  đại từ xưng hô ngôi 1 cho nam (tôi, mình) (thân mật hơn 私)
+僕には彼女がいません。| Boku ni wa kanojo ga imasen: I don't have a girlfriend
+彼氏 kareshi: boyfriend 
+彼 kare: he
+疑う utagau: nghi ngờ
+疑って utagatte: nghi ngờ (Te form)
+行動 kōdō: hành động, hành vi
+彼氏の行動を疑っている| Kareshi no kōdō o utagatte iru: I doubt my boy friend's behavior
+電車 densha: train
+今朝 kesa: sáng nay
+昼 hiru: buổi trưa, ban ngày
+夕方 yūgata: chiều tối
+夜 yoru: buổi tối, ban đêm
+朝 asa: sáng
+遅れた okureta: late (past)
+遅れる okureru: late
+今朝は電車が遅れた。| Kesa wa densha ga okureta: The train was late this morning
+飛行機 hikōki: airplane
+飛ぶ tobu: fly
+飛んで tonde: fly (Te form)
+空 sora: bầu trời
+飛行機が空を飛んでいる| Hikōki ga sora o tonde iru: The airplane is flying in the sky
+バス basu: bus
+駅 eki: nhà ga, ga tàu
+行くiku: đi, đến
+銀行 ginkō: bank
+通ります tōrimasu: pass (polite form)
+通る tōru: pass
+このバスは駅を通ります| Kono basu wa eki o tōrimasu: This bus passes by the station
+タクシー takushī: taxi
+呼んで yonde: call (Te form)
+呼ぶ yobu: call
+タクシーを呼んでください| Takushī o yonde kudasai: Please call me a taxi
+ほうれん草 hōrensō: spinach
+体 karada: body
+体にいい karada ni ii: tốt cho sức khỏe
+ほうれん草は体にいい | Hōrensō wa karada ni ii: Spinach makes your body healthy
+いるか iruka: dolphin
+海 umi: sea, ocean
+泳ぐ oyogu: swim
+いるかが海を泳いでいる | Iruka ga umi o oyoide iru: The dolphin is swimming in the ocean
+いか ika: squid
+さんご礁 sangoshō: rạn san hô
+近く chikaku: khu vực gần (n)
+いかがさんご礁の近くにを泳いでいる| Ika ga sangoshō no chikaku o oyoide iru: The squid are swimming near the coral reef
+勉強 benkyō: việc học
+長い nagai: long
+舌 shita: tongue
+干す hosu: dry
+牛肉 gyūniku: thịt bò
+耳 ｍimi: ear
+目 ｍe: eye
+口 kuchi: mouth
+鼻 hana: nose
+見る miru: see

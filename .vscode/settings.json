@@ -1,0 +1,8 @@
+{
+  "editor.fontFamily": "'Microsoft YaHei', 'Microsoft YaHei UI', Consolas, monospace",
+  "editor.fontSize": 16,
+  "editor.lineHeight": 1.6,
+  "[markdown]": {
+    "files.autoSave": "onFocusChange"
+  }
+}

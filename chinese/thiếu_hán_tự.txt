@@ -1,0 +1,560 @@
+# Danh sách 549 từ trong chinese.txt chỉ có pinyin, chưa có chữ Hán
+# (tạo tự động ngày 23/11/2026, không bao gồm các mẫu ngữ pháp 'x + y' và ký hiệu bộ thủ)
+
+## 18/8/2026
+róngyì: dễ
+yīyuàn: bệnh viện
+yú: cá
+ěr: tai
+bǐ: bút
+māo: cat
+dǎo: island
+huā: flower
+jī: chicken
+xié: shoes
+xuě: snow
+kāfēi: coffee
+kělè: cocacola
+hē: drink
+kǎo: roast
+yā: duck
+kǎoyā: roasted duck
+huǒ: fire
+guō: pot
+huǒguō: lẩu
+dìtú: map
+fēi: fly
+jī: machine
+fēijī: plane
+máo: feather
+bǐ: pen
+máobǐ: feather pen
+ěrjī: headphone
+shàng kè: lên lớp
+xià kè: tan học
+xiūxi: relax
+hēi: black
+bǎn: board
+hēi bǎn: black board
+dú: read
+gēn: cùng với/ theo (gēn + sb + do st)
+gēn wǒ dú: đọc cùng tôi
+piě: nét phẩy
+diǎn: nét chấm/ giờ
+nà: nét mác
+shù: nét sổ
+héng: nét ngang
+zhé: nét gập
+gōu: nét móc
+tiān: sky, today
+yún: cloud
+xīng: star
+yuán: tệ (chinese currency unit)
+chuán: boat
+chuáng: bed
+rè: hot
+lěng: cold
+shuǐ: water
+shéi: who
+bīng: ice
+xiāng: box, container
+bīngxiāng: fridge, refrigerator
+jī: chicken
+dàn: egg
+jīdàn: chicken egg
+sī: control
+sījī: driver
+zú: feet
+qiú: ball
+zúqiú: ball
+jīchǎng: airport
+pá: climb
+pá shān: climb mountain
+biǎo: watch
+shǒubiǎo: wristwatch
+dǎkāi: open
+guān: close
+shēng: sound
+qǐng dà shēng dú: please read out loud
+biàn: lượng từ chỉ một lần thực hiện trọn vẹn một hành động
+zài dú yí biàn: read again one more time
+diàn shì: ti vi
+wèn: hỏi
+wèntí: câu hỏi
+jiàn: gặp, nhìn thấy
+jūnzǐ: quân tử
+néng: có thể (có khả năng, điều kiện)
+huì: có thể (biết làm, có kỹ năng)
+xiǎng: want
+xíng: được, ok
+wò: nằm
+xīn: trái tim
+nǎ: nào
+tóng: cùng, giống, đồng
+tóngxué: bạn học
+tóngshì: đồng nghiệp
+běn: quyển
+bǎifēnzhī: phần trăm
+hé: và
+xiǎohái: trẻ con
+## 20/8/2026
+yì bǎi: hundred
+yuán: nhân dân tệ (chung)
+A fēnzhī B: B/A
+bǎifēnzhī N: N %
+sānkǒurén: 6 người
+nǚ'ér: con gái
+érzi: con trai
+suì: age
+jǐ suì: mấy tuổi
+duō dà: bao nhiêu tuổi
+qùnián: năm ngoái
+niǎo: bird
+nǎo: brain
+fànguǎn: restaurant
+xiāng: thơm
+xiāngshuǐ: perfume
+yòu: dùng khi một hành động/trạng thái đã xảy ra hoặc đang xảy ra lại
+yòu wàng le: lại quên rồi
+wàng: quên
+Hànzì: chữ Hán
+xiě: write
+cài: món ăn, rau
+zuò: do, make, cook
+hǎochī: delicious
+zěnme: how
+shénme: what
+wèishénme: why
+tā wèishénme bù chī: tại sao anh ấy ko ăn?
+zěnme zuò: làm thế nào?
+nǎ/ nǎlǐ: where
+nǐ qù nǎlǐ: where do u go?
+nǎ: which
+nǎ běn shū: which book?
+zì: chữ
+gōngsī: company
+guānxīn: quan tâm
+wǒ guānxīn nǐ: tôi quan tâm bạn
+dǎ: đánh
+qián: tiền
+dōng: eastern
+xī: western
+nán: southern
+běi: northern
+bian: phía, hướng
+Fáyǔ: French
+Rìyǔ: Japanese
+hào: ngày mấy trong tháng
+tiān: ngày (đơn vị thời gian)
+rì: ngày (văn viết)
+qǐngwèn: mời hỏi
+jǐ hào: ngày mấy
+zuò shénma: làm gì
+xīngqīrì: chủ nhật
+shù: cây
+mǐ: gạo
+mǐfàn: cơm trắng
+bēizi: cup
+chá: tea
+duōshao: how much
+duōshao qián: bao nhiêu tiền
+ge: cái
+kǒu: miệng, lượng từ chỉ số lượng người
+shǒuzhuó: vòng tay
+shǒutào: găng tay
+shǎo: ít
+duō: nhiều
+dōu: đều
+gāo: cao
+ǎi: thấp (short) (dùng cho người, vật)
+bān: lớp
+yǐzi: ghế
+zhuōzi: bàn
+miàn: bên, phía
+xiàmiàn: bên dưới
+shàngmiàn: bên trên
+qiánmiàn: phía trước
+hòumiàn: phía sau
+lǐmiàn: bên trong
+wàimiàn: bên ngoài
+nàr: chỗ đó
+zài nǎr gōngzuò: làm việc ở đâu
+ne ở cuối câu: ở đâu
+miànbāo: bánh mỳ
+miàntiáo: mì sợi
+diànhuà: điện thoại
+diàn: electric
+fángjiān: căn phòng
+## 22/8/2026
+xiànzài: now
+nàlǐ: ở đó
+zhèlǐ: ở đây
+zuò: sit
+néng (ngoài có thể, có khả năng): được phép
+pánzi: đĩa
+kùzi: quần
+shíhou: lúc (thời gian)
+shénma shíhou: lúc nào, khi nào
+huí: trở về, đi về
+diànyǐng: phim điện ảnh
+zhù: live
+Xingqĩ wủ qián: trước thứ 6
+yě: cũng
+dōngxi: đồ vật
+Lǎozǐ: Lão Tử
+mǎi: buy
+mài: sell
+zǎofàn: breakfast
+shuǐguǒ: fruit
+xiàyǔ: trời mưa
+xiàxuě: tuyết rơi
+qíngtiān: trời nắng
+tiānqì: weather
+zěnmeyàng: thế nào
+Jīntiān huì xiàyǔ ma: hôm nay có mưa không?
+xiǎojiě: cô gái, tiểu thư
+yóuyǒng: swim
+huì (ngoài có thể, biết làm): sẽ (vd: huì xiàyǔ)
+ài: yêu, thích
+yìdiǎn: một chút (mức độ)
+yíxià: một chút (thời gian)
+bīngjīlíng: kem
+qīngjiégōng: nhân viên vệ sinh
+qīngjié: vệ sinh, làm sạch
+měi: every
+jièshào: giới thiệu
+zhuōmícáng: trò chơi trốn tìm
+cáng: trốn
+mí: mê
+zhuō: bắt
+píngguǒ: apple
+jiānádà: Canada
+jiǎo: chân/ bàn chân
+gāojiǎobei: ly có chân
+duī: đắp, đắp thành đống
+duīxuěrén: đắp người tuyết
+yǔsǎn: umbrella
+guā: dưa
+xīguā: dưa hấu
+hāmìguā: dưa lưới
+jīqìrén: người máy
+bōlànggǔ: trống lắc đồ chơi
+gǔ: trống
+yīwùshì: phòng y tế
+shì: phòng
+so sánh shì và fángjiàn: shì thường ở trong từ ghép để thể hiện chức năng của căn phòng, còn fángjiàn có xu hướng chỉ 1 căn phòng, không gian chung chung)
+qì: khí
+yǐn: uống (thường dùng trong từ ghép hoặc văn viết)
+hǎokàn: đẹp, hay (dùng cho diànyǐng)
+shuìjiào: sleep
+dǎ diànhuà: gọi điện thoại
+zài (ngoài ở): đang
+zài dǎ diànhuà: đang gọi điện thoại
+ne: nhấn mạnh hành động đang xảy ra
+hóng: red
+lǜ: green
+sè: color
+huáng: yellow
+bái: white
+lán: blue
+zǐ: purple
+giới từ ba: đứng cuối câu, thể hiện lời đề nghị nhẹ nhàng (nhé/ đi)
+wèi: A lô
+méi zài: không đang
+yāo: 1 (trong số điện thoại)
+diànhuà hàomǎ: số điện thoại
+hào: số
+yánjiūshēng: nghiên cứu sinh
+yánjiū: nghiên cứu
+gāng: thép
+qín: đàn
+gāngqín: đàn dương cầmcf
+tán gāngqín: chơi dương cầm
+túshūguǎn: thư viện
+wéishēngsù: vitamin
+wéi: duy trì
+wéishēng: duy trì sự sống
+sù: chất
+jínháng: bank
+jínhángjiā: chủ ngân hàng
+Hánguó: Korea
+Hánguó yǔ: tiếng Hàn Quốc
+rénmín: nhân dân
+mín: dân
+bì: tiền (trong từ ghép là chính)
+rénmínbì: nhân dân tệ
+yī: quần áo
+yóuyǒngyī: đồ bơi
+chí: hồ, bể (bé, chứa nước)
+hú: hồ tự nhiên
+yóuyǒngchí: hồ bơi, bể bơi
+niú: con bò
+niúnǎi: sữa bò
+nǎi: sữa
+niúzǎi: cowboy
+niúzǎikù: quần bò
+móshù: ảo thuật
+móshùshī: ảo thuật gia
+yuán: nhân viên
+fúwùyuán: nhân viên phục vụ
+fúwù: phục vụ
+bówùguǎn: bảo tàng
+bó: rộng, phong phú
+wù: vật
+dòngwù: động vật
+zhíwù: thực vật
+dòng: động
+míngxìnpiàn: bưu thiếp
+xìn: thư
+piàn: tấm, lát
+yǎnjing: mắt
+bízi: nose
+zuǐba: mouth
+ěrduō: ears
+tóu: head
+mù: mắt (xuất hiện trong từ ghép)
+shíjiān: thời gian
+méiyǒu shíjiān: không có thời gian
+## 25/8/2026
+chē: xe
+yīfu: quần áo
+shūdiàn: hiệu sách
+kànjiàn: nhìn thấy
+xiānsheng: ông (xưng hô lịch sự cho nam giới)
+kāi: lái
+huílái: quay trở về
+fēnzhōng: phút (lượng từ)
+zhōngtóu: giờ (lượng từ)
+shì a: đúng vậy (tự nhiên)
+bùshǎo: khá nhiều (ko dùng duō)
+zhèxiē: những thứ này
+xǐyījī: máy giặt
+xǐ: giặt giũ
+pǔtōng rén: người bình thường
+zǒngjīnglǐ: tổng giám đốc
+jīnglǐ: giám đốc, quản lý
+fù jīnglǐ: phó giám đốc
+fù: phó
+zǒng: tổng (tổng giám đốc)
+huǒchē: train
+piào: ticket
+shǐ: lịch sử
+shǐxuéjiā: nhà sử học
+jǐngchájú: đồn cảnh sát
+jǐngchá: cảnh sát
+jú: cơ quan, đơn vị
+měinánzǐ: mĩ nam
+měiróngyuàn: salon làm đẹp, thẩm mĩ viện
+róng: dung mạo
+měi: đẹp (trong từ ghép)
+biǎoyǎn: biểu diễn
+biǎoyǎnjiā: nghệ sĩ biểu diễn
+yǎnyuán: diễn viên
+MǐLǎo shǔ: chuột Mickey
+shǔ: chuột
+yǎnchàng: biểu diễn, hát
+chàng: hát
+yǎnchànghuì: buổi hòa nhạc
+dǎzì: đánh chữ
+dǎzìjī: máy đánh chữ
+pǎobù: chạy bộ
+pǎobùxié: giày chạy bộ
+měishù: mỹ thuật
+měishùguǎn: bảo tàng mỹ thuật
+pàng: béo
+shòu: gầy
+zhǎo: tìm
+zū: thuê
+chūzū chē: taxi (xe cho thuê)
+fàndiàn: nhà hàng (nghĩa rộng, đôi khi còn là khách sạn)
+cāntīng: nhà hàng, phòng ăn (khá thông dụng)
+tīng: nghe
+jiǔ: rượu
+jiǔdiàn: khách sạn
+shì ... de: cấu trúc nhấn mạnh sự việc ở giữa đã xảy ra
+èr líng èr liù nián: năm 2026
+yì bǎi líng yī: 101
+qiān: nghìn
+wàn: vạn
+yì: vạn vạn
+huàn qián: đổi tiền
+huàn: đổi, thay
+wàibì: ngoại tệ
+zuò chūzūchē: đi taxi
+## 26/8/2026
+dànshì: nhưng
+## 28/8/2026
+dànshì: nhưng
+jiànshēn: tập thể dục, rèn luyện cơ thể
+jiànshēnfáng: phòng gym
+shēntǐ: cơ thể/ sức khỏe
+bàngōngshì: văn phòng
+guógē: quốc
+gē: bài hát
+kàn zúqiú: xem bóng đá
+kuàngquánshuǐ: nước khoáng
+quán: suối
+shuànyángròu: thịt cừu nhúng lẩu
+yáng: cừu
+ròu: thịt
+zhū: lợn
+mìmǎxiāng: va li có mật mã
+mìmǎ: mật mã, mật khẩu
+qìguǎnyán: viêm khí quản
+qìguǎn: khí quản
+yán: viêm
+dàshǐguǎn: đại sứ quán
+dàshǐ: đại sứ
+mièhuǒqì: bình chữa cháy
+qì: dụng cụ, thiết bị
+miè: dập (lửa), tiêu diệt, tắt
+zhàoxiàngjī: máy ảnh
+zhàopiàn: bức ảnh (được chụp)
+zhàoxiàng: chụp ảnh
+zànzhù: tài trợ
+zànzhùrén: nhà tài trợ
+xìngfú: hạnh phúc
+diànhuàkǎ: thẻ/sim điện thoại
+kǎ: thẻ
+Àoyùnhuì: Thế vận hội
+huì (n): sự kiện, hội
+chū: đi ra, ra
+chūqù: đi ra
+chūmén: ra khỏi nhà
+jìn: đi vào, vào
+jìnqù: đi vào trong
+jìnmén: vào nhà
+ān: an, yên, ổn định
+ānquán: an toàn
+ānxīn: yên tâm, an tâm
+shuō: nói
+shuō Hànyǔ: nói tiếng Trung
+kāishǐ: bắt đầu
+méi guānxi: không sao đâu
+guānxi: mối quan hệ, liên quan
+kěyǐ: có thể, được phép
+zhùyì: chú ý
+Měiguó dàshǐguǎn: đại sứ quán Mỹ
+shuàn: nhúng nhanh vào nước nóng
+## 31/8/2026
+lǚyóu: du lịch
+yùndòng: vận động, chơi thể thao
+juéde: cảm thấy, thấy rằng, nghĩ rằng
+tī zúqiú: đá bóng
+tī: đá (động từ)
+yào bu yào: có cần ... ko
+sān diǎn duō: lúc 3 giờ hơn
+liù ge duō yuē dà: hơn 6 tháng tuổi
+shí jǐ ge rén: mười mấy người
+jǐ shí ge rén: mấy chục người
+bāngzhù: giúp đỡ
+dărǎo: làm phiền
+bāng: giúp
+kěnéng: có khả năng xảy ra, có thể, có lẽ
+kǎoshì: thi, kỳ thi
+chuānghu: cửa sổ
+luóbo: củ cải
+húluóbo: cà rốt
+zhěntou: cái gối
+shūfu: thoải mái, dễ chịu
+qiáng: mạnh
+ruò: yếu
+gùshi: câu chuyện
+tí: nét hất
+huà: lời nói
+chǎng: sân
+qiúchǎng: sân bóng
+zuì xǐhuān: thích nhất
+zuì bù xǐhuān: không thích nhất
+u đọc thành ü khi nào: j, q, x, y
+qǐchuáng: thức dậy
+chī yào: uống thuốc
+yào (n): thuốc
+bìng: bệnh
+shēngbìng: bị bệnh
+chū yuàn: xuất viện
+hǎo duō le: khỏe hơn nhiều
+duō gāo: cao bao nhiêu
+mǐ: mét
+yì mǐ bā jǐ: 1m8 mấy
+zhīdào: biết thông tin, sự việc
+rènshi: quen biết
+nàme: như thế
+lèi: mệt
+zhè jǐ tiān: mấy ngày hôm nay
+nà: vậy, thế thì
+tīngshuō: nghe nói
+shōu: thu, nhận
+yīn: âm thanh
+shōuyīnjī: máy thu âm
+yīnyuè: âm nhạc
+Xīnjiāpō: Singapore
+Hǎoláiwù: Hollywood
+diànshìjù: phim truyền hình, phim bộ
+xǐjù: hài
+dòngzuòpiān: phim hành động
+àiqíngpiān: phim tình cảm
+kǒngbùpiān: phim kinh dị
+kēhuànpiān: phim khoa học viễn tưởng
+dònghuàpiān: phim hoạt hình
+fànzuìpiān: phim tội phạm
+jí: tập phim
+húli: hồ ly (cáo)
+lǎo húli: cáo già (có cả nghĩa bóng)
+máo háizi: thú cưng
+shénme de: vân vân
+guàibude: bảo sao, thảo nào
+gūniang: phụ nữ (hơi truyền thống)
+hǎo zhe ne: vẫn tốt mà
+wān: cong
+zhèn: trận, đợt, cơn, tràng
+lánzi: cái giỏ
+lánqiú: bóng rổ
+chuī: thổi
+fēng: gió
+bàozhǐ: báo, tờ báo
+zhǐ: giấy
+zhàngfu: chồng (trung tính)
+lǎogōng: chồng (thân mật)
+qīzi: vợ (trung tính)
+lǎopo: vợ (thân mật)
+fūqī: vợ chồng
+zuǒ: trái
+yòu: phải
+zuǒbian: bên trái
+yòubian: bên phải
+zhōngjiān: giữa
+pángbiān: bên cạnh
+sòng bàozhǐ: giao báo
+sòng bàozhǐ de: người giao báo
+sòng: giao, tặng
+mài shuǐguǒ de: người bán hoa quả
+zhēn: thật
+fěnhóngsè: màu hồng
+fěnsè: màu hồng (ngắn gọn)
+yánsè: color
+gěi nǐ: cho bạn này
+gōnggòng: công cộng
+qìchē: ô tô
+sù: tốc độ
+jiāsù: tăng tốc
+jiǎnsù: giảm tốc
+gāosù: cao tốc
+gōnglù: đường bộ
+gāosù gōnglù: đường cao tốc
+míngshèng: danh lam thắng cảnh
+yǒumíng: có tiếng
+gǔjì: di tích lịch sử
+jì: dấu tích
+xié: nghiêng
+zhàng: trượng (1 trượng = 3.33 mét)
+zǒu: đi, rời khỏi 1 nơi
+pié zǒu: đừng đi
+dào: đến (nhấn mạnh địa điểm, kết quả)
+lái: đến (nhấn mạnh hướng đi)
+shēngrì: sinh nhật
+gāoxìng: vui
+kuàilè: vui vẻ, hạnh phúc
+duì: đúng
+## 4/9/2026
+chǒu: xấu

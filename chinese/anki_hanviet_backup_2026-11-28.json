@@ -1,0 +1,752 @@
+[
+ {
+  "id": 1787233805489,
+  "Front": "kuài",
+  "Back": "nhân dân tệ (văn nói)"
+ },
+ {
+  "id": 1788193014490,
+  "Front": "要 yào (v)",
+  "Back": "sẽ, muốn, cần"
+ },
+ {
+  "id": 1788193018037,
+  "Front": "帮忙 bāngmáng",
+  "Back": "giúp một tay"
+ },
+ {
+  "id": 1788192994385,
+  "Front": "片 piān",
+  "Back": "phim (từ ghép)"
+ },
+ {
+  "id": 1788192967059,
+  "Front": "快 kuài",
+  "Back": "nhanh, mau"
+ },
+ {
+  "id": 1788192940059,
+  "Front": "块 kuài",
+  "Back": "lượng từ cho dạng miếng/ đồng hồ"
+ },
+ {
+  "id": 1795339244882,
+  "Front": "老板 lǎobǎn",
+  "Back": "ông chủ"
+ },
+ {
+  "id": 1795339267147,
+  "Front": "外 wài",
+  "Back": "bên ngoài"
+ },
+ {
+  "id": 1795339206118,
+  "Front": "生 shēng",
+  "Back": "sống, sinh sống"
+ },
+ {
+  "id": 1795339208195,
+  "Front": "嫌 xián",
+  "Back": "ghét, ko thích"
+ },
+ {
+  "id": 1795339217789,
+  "Front": "共 gòng",
+  "Back": "cùng, chung"
+ },
+ {
+  "id": 1795339227862,
+  "Front": "多 duō",
+  "Back": "nhiều"
+ },
+ {
+  "id": 1795339242726,
+  "Front": "少 shǎo",
+  "Back": "ít"
+ },
+ {
+  "id": 1795339223445,
+  "Front": "录 lù",
+  "Back": "ghi chép, thu âm, quay lại"
+ },
+ {
+  "id": 1795339307832,
+  "Front": "鸟/鳥 niǎo",
+  "Back": "bird"
+ },
+ {
+  "id": 1795339210208,
+  "Front": "鸡 jī",
+  "Back": "chicken"
+ },
+ {
+  "id": 1795339211297,
+  "Front": "鸭 yā",
+  "Back": "duck"
+ },
+ {
+  "id": 1795339225608,
+  "Front": "鹅 é",
+  "Back": "ngỗng"
+ },
+ {
+  "id": 1795339263903,
+  "Front": "鸽 gē",
+  "Back": "chim bồ câu"
+ },
+ {
+  "id": 1795339213436,
+  "Front": "东/東 dōng",
+  "Back": "Eastern"
+ },
+ {
+  "id": 1795339311950,
+  "Front": "西 xī",
+  "Back": "Western"
+ },
+ {
+  "id": 1795339228900,
+  "Front": "南 nán",
+  "Back": "Southern"
+ },
+ {
+  "id": 1795339248087,
+  "Front": "北 běi",
+  "Back": "Northern"
+ },
+ {
+  "id": 1795339240389,
+  "Front": "四 sì",
+  "Back": "4"
+ },
+ {
+  "id": 1795339255002,
+  "Front": "夏 xià",
+  "Back": "summer"
+ },
+ {
+  "id": 1795339250228,
+  "Front": "秋 qiū",
+  "Back": "authumn"
+ },
+ {
+  "id": 1795339253012,
+  "Front": "冬 dōng",
+  "Back": "winter"
+ },
+ {
+  "id": 1795339234903,
+  "Front": "春天 chūntiān",
+  "Back": "mùa xuân"
+ },
+ {
+  "id": 1795339265006,
+  "Front": "季 jì",
+  "Back": "mùa (formal hơn)"
+ },
+ {
+  "id": 1795339218722,
+  "Front": "四季 sìjì",
+  "Back": "4 season"
+ },
+ {
+  "id": 1795339269433,
+  "Front": "天 tiān",
+  "Back": "day, sky, season (nếu sau 春/夏/秋/冬）"
+ },
+ {
+  "id": 1795339272868,
+  "Front": "昨天 zuótiān",
+  "Back": "yesterday"
+ },
+ {
+  "id": 1795339306856,
+  "Front": "今天 jīntiān",
+  "Back": "today"
+ },
+ {
+  "id": 1795339215621,
+  "Front": "明天 míngtiān",
+  "Back": "tomorrow"
+ },
+ {
+  "id": 1795339277168,
+  "Front": "星期 xīngqī",
+  "Back": "week"
+ },
+ {
+  "id": 1795339296013,
+  "Front": "周 zhōu",
+  "Back": "week"
+ },
+ {
+  "id": 1795180383595,
+  "Front": "周末",
+  "Back": "weekend (zhōumò)"
+ },
+ {
+  "id": 1795339201077,
+  "Front": "月 yuè",
+  "Back": "moon, month"
+ },
+ {
+  "id": 1795339239238,
+  "Front": "年 nián",
+  "Back": "year"
+ },
+ {
+  "id": 1795339302089,
+  "Front": "去年 qǜnián",
+  "Back": "last year"
+ },
+ {
+  "id": 1795339289235,
+  "Front": "今年 jīnnián",
+  "Back": "this year"
+ },
+ {
+  "id": 1795339275032,
+  "Front": "明年 míngnián",
+  "Back": "next year"
+ },
+ {
+  "id": 1795339283735,
+  "Front": "天气 tiānqì",
+  "Back": "thời tiết"
+ },
+ {
+  "id": 1795339262799,
+  "Front": "朋友 péngyou",
+  "Back": "friend"
+ },
+ {
+  "id": 1795339308705,
+  "Front": "男 nán",
+  "Back": "male"
+ },
+ {
+  "id": 1795339230745,
+  "Front": "他 tā",
+  "Back": "he"
+ },
+ {
+  "id": 1795339276002,
+  "Front": "她 tā",
+  "Back": "she"
+ },
+ {
+  "id": 1795339235983,
+  "Front": "会 huì",
+  "Back": "biết làm, có khả năng sẽ (thời tiết)"
+ },
+ {
+  "id": 1795339259566,
+  "Front": "电车 diànchē",
+  "Back": "xe điện"
+ },
+ {
+  "id": 1795339288042,
+  "Front": "手机 shǒujī",
+  "Back": "điện thoại"
+ },
+ {
+  "id": 1795339229856,
+  "Front": "早上 zǎoshang",
+  "Back": "morning"
+ },
+ {
+  "id": 1795339203232,
+  "Front": "中午 zhōngwǔ",
+  "Back": "buổi trưa"
+ },
+ {
+  "id": 1795339257078,
+  "Front": "午 wǔ",
+  "Back": "noon"
+ },
+ {
+  "id": 1795339279194,
+  "Front": "晚 wǎn",
+  "Back": "tối (trong từ ghép)"
+ },
+ {
+  "id": 1795339298772,
+  "Front": "晚上 wǎnshang",
+  "Back": "buổi tối"
+ },
+ {
+  "id": 1795339304578,
+  "Front": "到 dào",
+  "Back": "come (emphasize result, destination)"
+ },
+ {
+  "id": 1795339301137,
+  "Front": "飞机 fēijī",
+  "Back": "plane"
+ },
+ {
+  "id": 1795339284936,
+  "Front": "去 qù",
+  "Back": "đi"
+ },
+ {
+  "id": 1795339253980,
+  "Front": "学校 xuéxiào",
+  "Back": "trường học"
+ },
+ {
+  "id": 1795339232763,
+  "Front": "我 wǒ",
+  "Back": "tôi"
+ },
+ {
+  "id": 1795339303462,
+  "Front": "叫 jiào",
+  "Back": "call"
+ },
+ {
+  "id": 1795339292472,
+  "Front": "草 cǎo",
+  "Back": "grass"
+ },
+ {
+  "id": 1795339280413,
+  "Front": "身体 shēntǐ",
+  "Back": "body"
+ },
+ {
+  "id": 1795339290296,
+  "Front": "海 hǎi",
+  "Back": "sea"
+ },
+ {
+  "id": 1795339266022,
+  "Front": "牛肉 niúròu",
+  "Back": "thịt bò"
+ },
+ {
+  "id": 1795339224509,
+  "Front": "奶牛 nainiu",
+  "Back": "bò sữa"
+ },
+ {
+  "id": 1795526189406,
+  "Front": "您好 nínhǎo",
+  "Back": "chào ông/bà (lễ phép)"
+ },
+ {
+  "id": 1795526230484,
+  "Front": "们 mēn",
+  "Back": "nhiều người (thường đi với 我，你，他，。。。）"
+ },
+ {
+  "id": 1795526212165,
+  "Front": "对 duì",
+  "Back": "đúng"
+ },
+ {
+  "id": 1795526206589,
+  "Front": "起 qǐ",
+  "Back": "thức dậy"
+ },
+ {
+  "id": 1795526141941,
+  "Front": "没 méi",
+  "Back": "không"
+ },
+ {
+  "id": 1795526171378,
+  "Front": "关 guān",
+  "Back": "đóng"
+ },
+ {
+  "id": 1795526198758,
+  "Front": "没关系 mēiguānxi",
+  "Back": "không sao đâu"
+ },
+ {
+  "id": 1795526145624,
+  "Front": "衣 yī",
+  "Back": "quần áo"
+ },
+ {
+  "id": 1795526135053,
+  "Front": "今 jīn",
+  "Back": "nay"
+ },
+ {
+  "id": 1795526204408,
+  "Front": "零 líng",
+  "Back": "0"
+ },
+ {
+  "id": 1795526229330,
+  "Front": "五 wǔ",
+  "Back": "5"
+ },
+ {
+  "id": 1795526213411,
+  "Front": "七 qī",
+  "Back": "7"
+ },
+ {
+  "id": 1795526138517,
+  "Front": "九 jiǔ",
+  "Back": "9"
+ },
+ {
+  "id": 1795526140786,
+  "Front": "百 bǎi",
+  "Back": "hundred"
+ },
+ {
+  "id": 1795526183418,
+  "Front": "亿 yì",
+  "Back": "trăm triệu"
+ },
+ {
+  "id": 1795526153508,
+  "Front": "鱼 yú",
+  "Back": "cá"
+ },
+ {
+  "id": 1795526133942,
+  "Front": "毛 máo",
+  "Back": "lông"
+ },
+ {
+  "id": 1795526177312,
+  "Front": "猫 māo",
+  "Back": "mèo"
+ },
+ {
+  "id": 1795526149123,
+  "Front": "狗 gǒu",
+  "Back": "chó"
+ },
+ {
+  "id": 1795526131739,
+  "Front": "鞋 xié",
+  "Back": "giày"
+ },
+ {
+  "id": 1795526151310,
+  "Front": "加 jiā",
+  "Back": "tăng"
+ },
+ {
+  "id": 1795526199917,
+  "Front": "可 kě",
+  "Back": "có thể"
+ },
+ {
+  "id": 1795526179954,
+  "Front": "可乐 kělè",
+  "Back": "nước ngọt"
+ },
+ {
+  "id": 1795526232422,
+  "Front": "考 kǎo",
+  "Back": "thi cử"
+ },
+ {
+  "id": 1795526143281,
+  "Front": "老 lǎo",
+  "Back": "già"
+ },
+ {
+  "id": 1795526217079,
+  "Front": "板 bǎn",
+  "Back": "bảng"
+ },
+ {
+  "id": 1795339244882,
+  "Front": "老板 lǎobǎn",
+  "Back": "ông chủ"
+ },
+ {
+  "id": 1795526196378,
+  "Front": "烤 kǎo",
+  "Back": "nướng"
+ },
+ {
+  "id": 1795526220449,
+  "Front": "河 hé",
+  "Back": "sông"
+ },
+ {
+  "id": 1795526170319,
+  "Front": "泉 quán",
+  "Back": "suối"
+ },
+ {
+  "id": 1795526207682,
+  "Front": "锅 guō",
+  "Back": "nồi"
+ },
+ {
+  "id": 1795526163488,
+  "Front": "火锅 huǒguō",
+  "Back": "lẩu"
+ },
+ {
+  "id": 1795526203242,
+  "Front": "也 yě",
+  "Back": "cũng"
+ },
+ {
+  "id": 1795526166962,
+  "Front": "图 tú",
+  "Back": "bức tranh"
+ },
+ {
+  "id": 1795526184546,
+  "Front": "地图 dìtú",
+  "Back": "bản đồ"
+ },
+ {
+  "id": 1795526190598,
+  "Front": "父 fù",
+  "Back": "bố (trong từ ghép)"
+ },
+ {
+  "id": 1795526174708,
+  "Front": "巴 bā",
+  "Back": "mong ngóng, bám dính, mong chờ (giống con rắn)"
+ },
+ {
+  "id": 1795526202071,
+  "Front": "爸爸 bàba",
+  "Back": "bố"
+ },
+ {
+  "id": 1795526161016,
+  "Front": "妈妈 māma",
+  "Back": "mẹ"
+ },
+ {
+  "id": 1795526150121,
+  "Front": "哥哥 gēge",
+  "Back": "anh trai"
+ },
+ {
+  "id": 1795526218327,
+  "Front": "弟弟 dìdi",
+  "Back": "em trai"
+ },
+ {
+  "id": 1795526214448,
+  "Front": "且 qiě",
+  "Back": "vừa, lại"
+ },
+ {
+  "id": 1795526191748,
+  "Front": "姐姐 jiějie",
+  "Back": "chị gái"
+ },
+ {
+  "id": 1795526182200,
+  "Front": "未 wèi",
+  "Back": "chưa"
+ },
+ {
+  "id": 1795526210821,
+  "Front": "妹妹 mèimei",
+  "Back": "em gái"
+ },
+ {
+  "id": 1795526231485,
+  "Front": "手表 shǒubiǎo",
+  "Back": "đồng hồ"
+ },
+ {
+  "id": 1795526200979,
+  "Front": "伞 sǎn",
+  "Back": "ô, dù"
+ },
+ {
+  "id": 1795526197504,
+  "Front": "课 kè",
+  "Back": "lớp học"
+ },
+ {
+  "id": 1795526144472,
+  "Front": "休息 xiūxi",
+  "Back": "nghỉ ngơi"
+ },
+ {
+  "id": 1795526158614,
+  "Front": "黑 hēi",
+  "Back": "đen"
+ },
+ {
+  "id": 1795526172433,
+  "Front": "黄 huáng",
+  "Back": "yellow"
+ },
+ {
+  "id": 1795526164726,
+  "Front": "红 hóng",
+  "Back": "red"
+ },
+ {
+  "id": 1795526137309,
+  "Front": "绿 lǜ",
+  "Back": "green"
+ },
+ {
+  "id": 1795526208645,
+  "Front": "监 jiān",
+  "Back": "nhà tù"
+ },
+ {
+  "id": 1795526219451,
+  "Front": "蓝 lán",
+  "Back": "blue"
+ },
+ {
+  "id": 1795526148001,
+  "Front": "此 cǐ",
+  "Back": "here (more in writing)"
+ },
+ {
+  "id": 1795526169181,
+  "Front": "那 nà",
+  "Back": "that"
+ },
+ {
+  "id": 1795526223957,
+  "Front": "哪 nǎ",
+  "Back": "which"
+ },
+ {
+  "id": 1795526186931,
+  "Front": "色 sè",
+  "Back": "color"
+ },
+ {
+  "id": 1795618102226,
+  "Front": "喝 hē",
+  "Back": "uống"
+ },
+ {
+  "id": 1795618115343,
+  "Front": "壴 zhù",
+  "Back": "trống"
+ },
+ {
+  "id": 1795618117246,
+  "Front": "喜欢 xǐhuan",
+  "Back": "thích"
+ },
+ {
+  "id": 1795618118307,
+  "Front": "有 yǒu",
+  "Back": "có"
+ },
+ {
+  "id": 1795618111184,
+  "Front": "想 xiǎng",
+  "Back": "muốn"
+ },
+ {
+  "id": 1795618122206,
+  "Front": "一下 yíxià",
+  "Back": "một lát"
+ },
+ {
+  "id": 1795618101262,
+  "Front": "点 diǎn",
+  "Back": "giờ"
+ },
+ {
+  "id": 1795618112310,
+  "Front": "一点 yīdiǎn",
+  "Back": "một chút"
+ },
+ {
+  "id": 1795618103148,
+  "Front": "丸 wán",
+  "Back": "viên"
+ },
+ {
+  "id": 1795618109100,
+  "Front": "热 rè",
+  "Back": "nóng"
+ },
+ {
+  "id": 1795618104042,
+  "Front": "冷 lěng",
+  "Back": "lạnh"
+ },
+ {
+  "id": 1795618099020,
+  "Front": "钟 zhōng",
+  "Back": "chuông"
+ },
+ {
+  "id": 1795618120258,
+  "Front": "分钟 fēnzhōng",
+  "Back": "phút"
+ },
+ {
+  "id": 1795618107037,
+  "Front": "吃 chī",
+  "Back": "ăn"
+ },
+ {
+  "id": 1795618096989,
+  "Front": "一起 yīqǐ",
+  "Back": "cùng nhau"
+ },
+ {
+  "id": 1795618121215,
+  "Front": "号 hào",
+  "Back": "ngày"
+ },
+ {
+  "id": 1795618105071,
+  "Front": "页 yè",
+  "Back": "trang"
+ },
+ {
+  "id": 1795618096116,
+  "Front": "颜色 yánsè",
+  "Back": "màu sắc"
+ },
+ {
+  "id": 1795703517842,
+  "Front": "老师 lǎoshī",
+  "Back": "giáo viên"
+ },
+ {
+  "id": 1795703515978,
+  "Front": "呢 ne",
+  "Back": "đấy, thế, nhỉ, đâu"
+ },
+ {
+  "id": 1795703507482,
+  "Front": "什么 shénme",
+  "Back": "cái gì"
+ },
+ {
+  "id": 1795789476513,
+  "Front": "东西 dōngxī",
+  "Back": "đồ đạc"
+ },
+ {
+  "id": 1795789453376,
+  "Front": "书／書 shū",
+  "Back": "sách"
+ },
+ {
+  "id": 1795789466788,
+  "Front": "考试 kǎoshì",
+  "Back": "bài kiểm tra"
+ },
+ {
+  "id": 1795789484037,
+  "Front": "中间 zhōngjiān",
+  "Back": "ở giữa"
+ }
+]
