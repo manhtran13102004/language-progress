@@ -1418,6 +1418,8 @@ chǒu: xấu
 炎 yán: viêm, viêm, nóng rực
 毯 tǎn: thảm, tấm thảm
 焚 fén: phần, đốt
+
+09/12/2026
 烟/煙 yān: yên, khói
 吕/呂 lǚ: lữ, họ Lữ
 营/營 yíng: doanh, kinh doanh, doanh trại
@@ -1540,26 +1542,41 @@ chǒu: xấu
 雇 gù: cố, thuê
 呆 dāi: ngốc, ngớ ngẩn
 保 bǎo: bảo, bảo vệ
-佥 qiān: thiêm, 
-险/険 xiǎn
-雇用保険
-固
-固定値
-準
-基準日
-文言
-省
-略
-省略
-利用区分
-根
-拠
-根拠
-確
-確認
-被
-扶
-養
+佥 qiān: thiêm, tất cả
+险/険 xiǎn: hiểm, nguy hiểm
+保险 bǎoxiǎn: bảo hiểm
+固 gù: cố, kiên cố
+固定 gùdìng: cố định
+值/値 zhí: trị, giá trị
+淮 huái: hoài, sông Hoài
+准/準 zhǔn: chuẩn, chuẩn xác
+标准 biāozhǔn: tiêu chuẩn
+省 shěng: tỉnh, tiết kiệm
+略 lüè: lược, lược bỏ
+省略 shěnglüè: tỉnh lược, lược bỏ
+吏 lì: lại, quan lại
+官吏 guānlì: quan lại
+使 shǐ: sử, sử dụng
+使用 shǐyòng: sử dụng
+根 gēn: căn, rễ cây
+根本 gēnběn: căn bản
+据/拠 jù: cứ, dựa vào
+处/処 chǔ: xử, xử lý
+根据/根拠 gēnjù: căn cứ, dựa vào
+角 jiǎo: giác, góc, sừng
+石 shí: thạch, đá
+石头 shítou: thạch đầu, hòn đá
+隺 hè: hạc, chim hạc
+确/確  què: xác, chắc chắn, chuẩn xác
+确认 quèrèn: xác nhận
+皮 pí: bì, da, vò
+被 bèi: bị, dùng trong câu bị động
+被动 bèidòng: bị động
+扶 fú: phù, giúp đỡ
+介 jiè: giới, trung gian
+中介 zhōngjiè: trung giới, môi giới
+养/養 yǎng: dưỡng, nuôi dưỡng
+扶养 fúyǎng: phù dưỡng, nuôi dưỡng
 被扶養者
 変
 更
@@ -1735,5 +1752,17 @@ chǒu: xấu
 形
 形式
 尔
+确定/確定 quèdìng: xác định, chắc chắn
+准确 zhǔnquè: chuẩn xác, chính xác
+确保/確保 quèbǎo: xác bảo, đảm bảo
+角度 jiǎodù: giác độ, góc độ, góc nhìn
+保养/保養 bǎoyǎng: bảo dưỡng, giữ gìn
+养老/養老 yǎnglǎo: dưỡng lão
+用处 yòngchu: dụng xứ, công dụng
+到处 dàochù: đáo xứ, khắp nơi
+判处 pànchǔ: phán xử, tuyên án
+被告 bèigào: bị cáo
+皮包 píbāo: bì bao, túi da
+皮鞋 píxié: bì hài, giày da
 
 
