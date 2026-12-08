@@ -1401,13 +1401,12 @@ chǒu: xấu
 
 06/12/2026
 ...的时候: Khi...
-听到
-集約
-反射
-反映
-反应
-网站
-知识
+听到 tīngdào: thính đáo, nghe thấy 
+反射 fǎnshè: phản xạ
+反映 fǎnyìng: phản ánh (phản ánh thực trạng)
+反应 fǎnyìng: phản ứng
+网站 wǎngzhàn: võng trạm, trang web
+知识 zhīshi: tri thức, kiến thức
 李 lǐ: họ Lý, hành lý
 移 yí: di, di dời
 囚 qiú: tù, tù giam
@@ -1430,69 +1429,119 @@ chǒu: xấu
 青 qīng: thanh, xanh
 请/請 qǐng: thỉnh, mời
 请求 qǐngqiú: thỉnh cầu, đề nghị
-申請
-業
-業務
-答
-回答
-称
-名称
-日付
-対応表
-例
-決
-決定
-変
-変換
-骨
-組
-骨組
-列
-挙
-列挙
-類
-種類
-変
-連
-記
-連記式
-届
-届書
-結
-結果
-吉
-参
-照
-参照
-紐
-付
-紐付け
-承
-認
-承認
-成果物
-位
-置
-位置
-覧
-一覧
-表示
-中身
-列
-照
-照会
-仕
-仕様書
-象
-対象
-範
-囲
-範囲
-得
-取得
-雇
-保
-険
+李 lǐ: họ Lý, hành lý
+移 yí: di, di dời
+囚 qiú: tù, tù giam
+歹 dǎi: đãi, xấu ác
+死 sǐ: tử, chết
+因 yīn: nhân, nguyên nhân
+困 kùn: khốn, khốn khổ
+皇 huáng: hoàng, hoàng đế
+炎 yán: viêm, viêm, nóng rực
+毯 tǎn: thảm, tấm thảm
+焚 fén: phần, đốt
+烟/煙 yān: yên, khói
+吕/呂 lǚ: lữ, họ Lữ
+营/營 yíng: doanh, kinh doanh, doanh trại
+愁 chóu: sầu, buồn
+必 bì: tất, nhất định, chắc chắn
+制/製 zhì: chế, chế tạo
+度 dù: độ, mức độ, độ đo
+申 shēn: thân, trình bày, khai báo
+青 qīng: thanh, xanh
+请/請 qǐng: thỉnh, mời
+请求 qǐngqiú: thỉnh cầu, đề nghị
+申请/申請 shēnqǐng: thân thỉnh, nộp đơn
+申请书 shēnqǐngshū: thân thỉnh thư, đơn xin
+业/業 yè: nghiệp, sự nghiệp
+业务/業務 yèwù: nghiệp vụ, công việc
+答 dá: đáp, hồi đáp
+回答 huídá: hồi đáp
+问答 wèndá: hỏi đáp
+尔 ěr: nhĩ, đại từ nhân xưng ngôi thứ 2
+称 chēng: xưng, danh xưng
+名称 míngchēng: danh xưng, tên gọi
+列 liè: liệt, liệt kê
+例 lì: lệ, trường hợp
+先例 xiānlì: tiên lệ, tiền lệ
+决/決 jué: quyết, quyết đoán
+决定 juédìng: quyết định
+决心 juéxīn: quyết tâm
+亦 yì: diệc, cũng (văn viết)
+変 biàn: biến, biến đổi
+变化 biànhuà: biến hóa, thay đổi
+变动 biàndòng: biến động
+变换/変換 biànhuàn: biến hoán, thay đổi, chuyển đổi
+则/則 zé: tắc, quy tắc
+规则 guīzé: quy tắc
+月(⺼) ròu: nhục, thịt (biến thể)
+冎 guǎ: quả, xương đã lọc thịt
+骨 gǔ: cốt, xương
+组/組 zǔ: tổ, nhóm
+与/與 yǔ: dữ, trao cho
+兴 xìng: hứng, hứng thú
+举/挙 jǔ: cử, giơ tay
+列举/列挙 lièjǔ: liệt kê
+类/類 lèi: loại, loài
+人类 rénlèi: nhân loại, loài người
+种类 zhǒnglèi: chủng loại, các loại
+连/連 lián: liên, liên tục
+连续 liánxù: liên tục
+记/記 jì: ký, viết
+吉 jí: cát, tốt lành
+结 jié: kết, gắn kết
+结合 jiéhé: kết hợp
+结果 jiéguǒ: kết quả
+参 cān: tham, tham gia
+参加 cānjiā: tham gia
+召 zhào: triệu, triệu tập
+召集 zhàojí: triệu tập
+昭 zhāo: chiêu, sáng rõ
+昭示 zhāoshì: chiêu thị, tỏ rõ
+照 zhào: chiếu, chiếu sáng
+照明 zhàomíng: chiếu minh, chiếu sáng
+照片 zhàopiàn: chiếu phiến, ảnh chụp
+对照 duìzhào: đối chiếu
+参照 cānzhào: tham chiếu
+观 guān: quan sát
+观观 cānguān: tham quan
+观点 guāndiǎn: quan điểm
+对应 duìyìng: đối ứng, tương ứng
+承 chéng: thừa, nhận lấy
+承认/承認 chéngrèn: thừa nhận
+功 gōng: công, công lao
+成功 chénggōng: thành công
+功夫 gōngfu: công phu
+位 wèi: vị, vị trí
+置 zhì: trí, đặt
+位置 wèizhi: vị trí
+设置覧 shèzhì: thiết trí, cài đặt
+览/覧 lǎn: lãm, xem
+一览/一覧 yīlǎn: nhất lãm, xem tổng thể
+表示 biǎoshì: biểu thị
+内容 nèiróng: nội dung
+社会 shèhuì: xã hội
+士 shì: sĩ, học trò, quan
+仕 shì: sĩ, làm quan
+象 xiàng: tượng, con voi
+想象 xiǎngxiàng: tưởng tượng
+対象 duìxiàng: đối tượng
+兔 tù: thỏ, con thỏ
+氾/汎 fán: phiếm, nước tràn, lan rộng
+范/範 fàn: phạm, khuôn mẫu
+示范 shìfàn: thị phạm, làm mẫu
+㐄 kuà: khóa, sải bước
+韦/韋 wéi: vi, da thú đã thuộc mềm, họ Vi
+围/圍/囲 wéi: vi, vây quanh
+范围/範囲 fànwéi: phạm vi
+人工 réngōng: nhân công, nhân tạo
+得 dé: đắc, đạt được
+取得 qǔdé: thủ đắc, đạt được
+雇 gù: cố, thuê
+呆 dāi: ngốc, ngớ ngẩn
+保 bǎo: bảo, bảo vệ
+佥 qiān: thiêm, 
+险/険 xiǎn
 雇用保険
 固
 固定値
@@ -1564,40 +1613,6 @@ chǒu: xấu
 形
 形式
 尔
-李 lǐ: họ Lý, hành lý
-移 yí: di, di dời
-囚 qiú: tù, tù giam
-歹 dǎi: đãi, xấu ác
-死 sǐ: tử, chết
-因 yīn: nhân, nguyên nhân
-困 kùn: khốn, khốn khổ
-皇 huáng: hoàng, hoàng đế
-炎 yán: viêm, viêm, nóng rực
-毯 tǎn: thảm, tấm thảm
-焚 fén: phần, đốt
-烟/煙 yān: yên, khói
-吕/呂 lǚ: lữ, họ Lữ
-营/營 yíng: doanh, kinh doanh, doanh trại
-愁 chóu: sầu, buồn
-必 bì: tất, nhất định, chắc chắn
-制/製 zhì: chế, chế tạo
-度 dù: độ, mức độ, độ đo
-申 shēn: thân, trình bày, khai báo
-青 qīng: thanh, xanh
-请/請 qǐng: thỉnh, mời
-请求 qǐngqiú: thỉnh cầu, đề nghị
-申請
-業
-業務
-答
-回答
-称
-名称
-日付
-対応表
-例
-決
-決定
 変
 変換
 骨
