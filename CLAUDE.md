@@ -27,4 +27,4 @@ Ví dụ định dạng:
 >
 > **书** (sách) — ⚠ JP dùng phồn thể **書** · đọc: しょ / かく (viết)
 > - 書く（かく）: viết — *lưu ý: tiếng Nhật 書 thiên về nghĩa "viết"*
-> - 図書館（としょかん）: thư viện
+> - 図書館（としょかん）: thư viện.
