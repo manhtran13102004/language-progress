@@ -39,6 +39,7 @@ GRAMMAR = re.compile(r"\+|\b(A|B|N|V|O|Number|sb|st)\b")
 OVERRIDES = {
     "氵: radical water（left position）": "shuǐ",
     "太。。。了：quá + ...": None,
+    "...的时候: Khi...": None,
 }
 
 

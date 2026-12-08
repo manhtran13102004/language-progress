@@ -1470,7 +1470,7 @@ chǒu: xấu
 决定 juédìng: quyết định
 决心 juéxīn: quyết tâm
 亦 yì: diệc, cũng (văn viết)
-変 biàn: biến, biến đổi
+变/変 biàn: biến, biến đổi
 变化 biànhuà: biến hóa, thay đổi
 变动 biàndòng: biến động
 变换/変換 biànhuàn: biến hoán, thay đổi, chuyển đổi
@@ -1506,7 +1506,7 @@ chǒu: xấu
 对照 duìzhào: đối chiếu
 参照 cānzhào: tham chiếu
 观 guān: quan sát
-观观 cānguān: tham quan
+参观 cānguān: tham quan
 观点 guāndiǎn: quan điểm
 对应 duìyìng: đối ứng, tương ứng
 承 chéng: thừa, nhận lấy
@@ -1516,8 +1516,8 @@ chǒu: xấu
 功夫 gōngfu: công phu
 位 wèi: vị, vị trí
 置 zhì: trí, đặt
-位置 wèizhi: vị trí
-设置覧 shèzhì: thiết trí, cài đặt
+位置 wèizhì: vị trí
+设置/設置 shèzhì: thiết trí, cài đặt
 览/覧 lǎn: lãm, xem
 一览/一覧 yīlǎn: nhất lãm, xem tổng thể
 表示 biǎoshì: biểu thị
@@ -1527,7 +1527,7 @@ chǒu: xấu
 仕 shì: sĩ, làm quan
 象 xiàng: tượng, con voi
 想象 xiǎngxiàng: tưởng tượng
-対象 duìxiàng: đối tượng
+对象/対象 duìxiàng: đối tượng
 兔 tù: thỏ, con thỏ
 氾/汎 fán: phiếm, nước tràn, lan rộng
 范/範 fàn: phạm, khuôn mẫu
@@ -1567,7 +1567,7 @@ chǒu: xấu
 石 shí: thạch, đá
 石头 shítou: thạch đầu, hòn đá
 隺 hè: hạc, chim hạc
-确/確  què: xác, chắc chắn, chuẩn xác
+确/確 què: xác, chắc chắn, chuẩn xác
 确认 quèrèn: xác nhận
 皮 pí: bì, da, vò
 被 bèi: bị, dùng trong câu bị động
