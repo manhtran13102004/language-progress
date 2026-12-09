@@ -1407,17 +1407,6 @@ chǒu: xấu
 反应 fǎnyìng: phản ứng
 网站 wǎngzhàn: võng trạm, trang web
 知识 zhīshi: tri thức, kiến thức
-李 lǐ: họ Lý, hành lý
-移 yí: di, di dời
-囚 qiú: tù, tù giam
-歹 dǎi: đãi, xấu ác
-死 sǐ: tử, chết
-因 yīn: nhân, nguyên nhân
-困 kùn: khốn, khốn khổ
-皇 huáng: hoàng, hoàng đế
-炎 yán: viêm, viêm, nóng rực
-毯 tǎn: thảm, tấm thảm
-焚 fén: phần, đốt
 
 09/12/2026
 烟/煙 yān: yên, khói
@@ -1442,17 +1431,6 @@ chǒu: xấu
 炎 yán: viêm, viêm, nóng rực
 毯 tǎn: thảm, tấm thảm
 焚 fén: phần, đốt
-烟/煙 yān: yên, khói
-吕/呂 lǚ: lữ, họ Lữ
-营/營 yíng: doanh, kinh doanh, doanh trại
-愁 chóu: sầu, buồn
-必 bì: tất, nhất định, chắc chắn
-制/製 zhì: chế, chế tạo
-度 dù: độ, mức độ, độ đo
-申 shēn: thân, trình bày, khai báo
-青 qīng: thanh, xanh
-请/請 qǐng: thỉnh, mời
-请求 qǐngqiú: thỉnh cầu, đề nghị
 申请/申請 shēnqǐng: thân thỉnh, nộp đơn
 申请书 shēnqǐngshū: thân thỉnh thư, đơn xin
 业/業 yè: nghiệp, sự nghiệp
@@ -1578,7 +1556,6 @@ chǒu: xấu
 养/養 yǎng: dưỡng, nuôi dưỡng
 扶养 fúyǎng: phù dưỡng, nuôi dưỡng
 被扶養者
-変
 更
 変更
 適
@@ -1589,7 +1566,6 @@ chǒu: xấu
 元号
 拡
 拡張
-必
 須
 区分
 必須区分
@@ -1610,6 +1586,7 @@ chǒu: xấu
 送
 信
 送信
+異
 关異
 異動
 既
@@ -1630,17 +1607,14 @@ chǒu: xấu
 形
 形式
 尔
-変
 変換
 骨
 組
 骨組
-列
 挙
 列挙
 類
 種類
-変
 連
 記
 連記式
@@ -1650,13 +1624,10 @@ chǒu: xấu
 結果
 吉
 参
-照
 参照
 紐
-付
 紐付け
 承
-認
 承認
 成果物
 位
@@ -1666,8 +1637,6 @@ chǒu: xấu
 一覧
 表示
 中身
-列
-照
 照会
 仕
 仕様書
@@ -1699,59 +1668,6 @@ chǒu: xấu
 被
 扶
 養
-被扶養者
-変
-更
-変更
-適
-適用
-資
-格
-資格取得届
-元号
-拡
-拡張
-必
-須
-区分
-必須区分
-則
-規則
-給
-与
-給与
-実
-装
-実装
-補
-候補
-担
-当
-担当
-決
-送
-信
-送信
-关異
-異動
-既
-存
-既存
-違
-違反
-韋
-意
-制
-一意制約
-処
-理
-処理
-理由
-質問
-最大
-形
-形式
-尔
 确定/確定 quèdìng: xác định, chắc chắn
 准确 zhǔnquè: chuẩn xác, chính xác
 确保/確保 quèbǎo: xác bảo, đảm bảo
@@ -1764,5 +1680,20 @@ chǒu: xấu
 被告 bèigào: bị cáo
 皮包 píbāo: bì bao, túi da
 皮鞋 píxié: bì hài, giày da
+連
+志
+念
+忽
+恍
+怫/愂
+恤
+恒
+恧
+丈
+奴
+孯
+更
+恐
+串
 
 
