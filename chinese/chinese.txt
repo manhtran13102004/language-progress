@@ -1437,7 +1437,7 @@ chǒu: xấu
 业务/業務 yèwù: nghiệp vụ, công việc
 答 dá: đáp, hồi đáp
 回答 huídá: hồi đáp
-问答 wèndá: hỏi đáp
+问答 wèndá: vấn đáp
 尔 ěr: nhĩ, đại từ nhân xưng ngôi thứ 2
 称 chēng: xưng, danh xưng
 名称 míngchēng: danh xưng, tên gọi
@@ -1461,7 +1461,9 @@ chǒu: xấu
 与/與 yǔ: dữ, trao cho
 兴 xìng: hứng, hứng thú
 举/挙 jǔ: cử, giơ tay
-列举/列挙 lièjǔ: liệt kê
+列举/列挙 lièjǔ: liệt cử, liệt kê
+
+10/12/2026
 类/類 lèi: loại, loài
 人类 rénlèi: nhân loại, loài người
 种类 zhǒnglèi: chủng loại, các loại
