@@ -1509,9 +1509,10 @@ chǒu: xấu
 想象 xiǎngxiàng: tưởng tượng
 对象/対象 duìxiàng: đối tượng
 兔 tù: thỏ, con thỏ
-氾/汎 fán: phiếm, nước tràn, lan rộng
+泛/氾/汎 fán: phiếm, nước tràn, lan rộng
 范/範 fàn: phạm, khuôn mẫu
 示范 shìfàn: thị phạm, làm mẫu
+...
 㐄 kuà: khóa, sải bước
 韦/韋 wéi: vi, da thú đã thuộc mềm, họ Vi
 围/圍/囲 wéi: vi, vây quanh
