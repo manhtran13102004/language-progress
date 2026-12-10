@@ -1512,7 +1512,6 @@ chǒu: xấu
 泛/氾/汎 fán: phiếm, nước tràn, lan rộng
 范/範 fàn: phạm, khuôn mẫu
 示范 shìfàn: thị phạm, làm mẫu
-...
 㐄 kuà: khóa, sải bước
 韦/韋 wéi: vi, da thú đã thuộc mềm, họ Vi
 围/圍/囲 wéi: vi, vây quanh
@@ -1541,14 +1540,15 @@ chǒu: xấu
 使用 shǐyòng: sử dụng
 根 gēn: căn, rễ cây
 根本 gēnběn: căn bản
-据/拠 jù: cứ, dựa vào
 处/処 chǔ: xử, xử lý
+据/拠 jù: cứ, dựa vào
 根据/根拠 gēnjù: căn cứ, dựa vào
 角 jiǎo: giác, góc, sừng
 石 shí: thạch, đá
 石头 shítou: thạch đầu, hòn đá
 隺 hè: hạc, chim hạc
 确/確 què: xác, chắc chắn, chuẩn xác
+___
 确认 quèrèn: xác nhận
 皮 pí: bì, da, vò
 被 bèi: bị, dùng trong câu bị động
@@ -1700,3 +1700,45 @@ chǒu: xấu
 串
 
 
+10/12/2026 (Chữ Nho tự học - bài 8: chữ 176-200)
+只/隻 zhī: chích, con (lượng từ)
+双/雙 shuāng: song, đôi, cặp
+双亲/雙親 shuāngqīn: song thân, cha mẹ
+尹 yǐn: doãn, chức quan cao thời cổ
+君 jūn: quân, vua, ông
+君主 jūnzhǔ: quân chủ, vua chúa
+彗 huì: tuệ, cái chổi
+彗星 huìxīng: tuệ tinh, sao chổi
+慧 huì: tuệ, thông minh, sáng suốt
+智慧 zhìhuì: trí tuệ
+惠 huì: huệ, nhân ái, ơn huệ
+恩惠 ēnhuì: ân huệ
+秉 bǐng: bỉnh, cầm, nắm
+兼任 jiānrèn: kiêm nhiệm
+聂/聶 niè: nhiếp, nói thầm (ba chữ 耳)
+耻/恥 chǐ: sỉ, xấu hổ
+无耻/無恥 wúchǐ: vô sỉ, không biết xấu hổ
+耻辱/恥辱 chǐrǔ: sỉ nhục
+争取/爭取 zhēngqǔ: tranh thủ
+取消 qǔxiāo: thủ tiêu, hủy bỏ
+娶 qǔ: thú, lấy vợ
+嫁娶 jiàqǔ: giá thú, cưới gả
+车/車 chē: xa, xe
+马车/馬車 mǎchē: mã xa, xe ngựa
+重 chóng: trùng, lặp lại (âm khác của 重 zhòng)
+重病 zhòngbìng: trọng bệnh, bệnh nặng
+重逢 chóngféng: trùng phùng, gặp lại
+轰/轟 hōng: oanh, ầm ầm
+轰动/轟動 hōngdòng: oanh động, gây chấn động
+军/軍 jūn: quân, quân đội
+军队/軍隊 jūnduì: quân đội
+半斤八两/半斤八兩 bànjīn-bāliǎng: bán cân bát lạng, ngang nhau
+斩/斬 zhǎn: trảm, chém
+斩首/斬首 zhǎnshǒu: trảm thủ, chém đầu
+析 xī: tích, chẻ, tách
+分析 fēnxī: phân tích
+闭门/閉門 bìmén: bế môn, đóng cửa
+正门/正門 zhèngmén: chính môn, cổng chính
+疑问/疑問 yíwèn: nghi vấn
+问安/問安 wèn'ān: vấn an, hỏi thăm sức khỏe
+咨询/諮詢 zīxún: tư vấn
