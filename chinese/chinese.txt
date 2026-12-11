@@ -1600,25 +1600,33 @@ chǒu: xấu
 阳光 yángguāng: dương quang, ánh nắng
 恍 huǎng: hoảng, mơ màng
 弗 fú: phất, không
-怫/愂: phật, tức, uất ức
-___
-恤
-恒
-恧
-丈
-奴
-孯
-更
-恐
-串
-被扶養者
-更
-変更
-適
-適用
+怫 fú: phật, tức, uất ức
+恤 xù: tuất, thương xót
+亘/亙 gèn: cắng, xuyên suốt, không ngừng
+恒 héng: hằng, lâu dài, bền bỉ
+永恒 yǒnghéng: vĩnh hằng, vĩnh cửu
+而 ér: nhi, mà
+恧 nǜ: nục, xấu hổ
+丈 zhàng: trượng, đv đo độ dài (3,33m), người đàn ông đáng kính
+奴 nú: nô, nô lệ
+隶/隷 lì: lệ, nô lệ
+奴隶 núlì: nô lệ
+更 gēng: canh, thay đổi
+凡 fán: phàm, bình thường
+平凡 píngfán: bình thường
+巩/鞏 gǒng: củng, củng cố
+巩固 gǒnggù: củng cố
+恐 kǒng: khủng, sợ hãi
+串 chuàn: xuyến, xiên
+舌 shé: thiệt, lưỡi
+适/適 shì: thích, thích hợp
+适合 shìhé: thích hợp
+
+12/12/2026
 資
 格
 資格取得届
+吾
 元号
 拡
 拡張
