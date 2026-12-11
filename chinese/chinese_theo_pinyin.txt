@@ -1,5 +1,5 @@
 # Toàn bộ từ vựng trong chinese.txt, sắp xếp theo pinyin (a→z, theo từng âm tiết, cùng âm thì thanh 1→4, thanh nhẹ sau cùng)
-# Cập nhật ngày 8/12/2026 — 1521 từ vựng + 30 mẫu ngữ pháp/ghi chú; bỏ qua các dòng chưa có pinyin
+# Cập nhật ngày 10/12/2026 — 1553 từ vựng + 30 mẫu ngữ pháp/ghi chú; bỏ qua các dòng chưa có pinyin
 
 ## A
 ǎi: thấp (short) (dùng cho người, vật)
@@ -27,6 +27,7 @@ bǎn: board
 版 bǎn: bản, phiên bản
 半 bàn: bán, nửa
 bàngōngshì: văn phòng
+半斤八两/半斤八兩 bànjīn-bāliǎng: bán cân bát lạng, ngang nhau
 bāng: giúp
 帮忙 bāngmáng: bang mang, giúp một tay
 bāngzhù: giúp đỡ
@@ -59,7 +60,7 @@ bì: tiền (trong từ ghép là chính)
 敝 bì: tệ, rách nát
 币/幣 bì: tệ, tiền (trong từ ghép)
 必 bì: tất, nhất định, chắc chắn
-必 bì: tất, nhất định, chắc chắn
+闭门/閉門 bìmén: bế môn, đóng cửa
 边 biān: biên, bên
 biàn: lượng từ chỉ một lần thực hiện trọn vẹn một hành động
 釆 biàn: biện, phân biệt
@@ -80,6 +81,7 @@ bīng: ice
 冰:   radical ice (bīng)
 bīngjīlíng: kem
 bīngxiāng: fridge, refrigerator
+秉 bǐng: bỉnh, cầm, nắm
 bìng: bệnh
 bōlànggǔ: trống lắc đồ chơi
 bó: rộng, phong phú
@@ -117,6 +119,7 @@ chàng: hát
 唱 chàng: xướng, hát
 chē: xe
 车: radical car, vehicle (chē)
+车/車 chē: xa, xe
 屮 chè: triệt, mầm cây
 臣 chén: thần, bề tôi
 称 chēng: xưng, danh xưng
@@ -131,11 +134,14 @@ chí: hồ, bể (bé, chứa nước)
 迟/遲 chí: trì, late
 迟到 chídào: trì đáo, đến muộn
 尺 chǐ: xích, thước (1/3 mét)
+耻/恥 chǐ: sỉ, xấu hổ
+耻辱/恥辱 chǐrǔ: sỉ nhục
 彳:   radical step (chì)
 彳chì: xích, bước chân trái
 虫: radical insect (chóng)
 虫/蟲 chóng: trùng, côn trùng
-愁 chóu: sầu, buồn
+重 chóng: trùng, lặp lại (âm khác của 重 zhòng)
+重逢 chóngféng: trùng phùng, gặp lại
 愁 chóu: sầu, buồn
 chǒu: xấu
 丑/醜 chǒu: sửu, xấu xí
@@ -150,6 +156,7 @@ chū yuàn: xuất viện
 chūzū chē: taxi (xe cho thuê)
 出租车 chūzūchē: xuất tô xa, taxi
 处/処 chǔ: xử, xử lý
+处理/処理 chǔlǐ: xử lý
 亍 chù: xúc, bước chân phải
 川/巛 chuān: xuyên, sông (từ ghép+văn viết)
 chuán: boat
@@ -182,7 +189,6 @@ dàshǐ: đại sứ
 dàshǐguǎn: đại sứ quán
 呆 dāi: ngốc, ngớ ngẩn
 歹 dǎi: đãi, xấu ác
-歹 dǎi: đãi, xấu ác
 单/單/単 dān: đơn, một mình
 单独/單獨 dāndú: đơn độc, riêng
 dàn: egg
@@ -198,7 +204,6 @@ dǎo: island
 dào: đến (nhấn mạnh địa điểm, kết quả)
 到 dào: đáo, come (emphasize result, destination)
 道 dào: đạo, đường
-到处 dàochù: đáo xứ, khắp nơi
 得 dé: đắc, đạt được
 的 de: đích, của
 低 dī: đê, thấp (low) (dùng cho vị trí, mức độ, nhiệt độ, giá)
@@ -247,7 +252,6 @@ dú: read
 独自 dúzì: độc tự, tự mình, một mình
 度 dù: độ
 度 dù: độ, mức độ, độ đo
-度 dù: độ, mức độ, độ đo
 短 duǎn: đoản, ngắn
 断 duàn: đoán, phán đoán
 duī: đắp, đắp thành đống
@@ -269,6 +273,7 @@ duōshao qián: bao nhiêu tiền
 
 ## E
 鹅 é: nga, ngỗng
+恩惠 ēnhuì: ân huệ
 儿:   radical leg, human (ér)
 儿/兒 ér: nhi, trẻ con
 érzi: con trai
@@ -282,7 +287,7 @@ duōshao qián: bao nhiêu tiền
 ## F
 Fáyǔ: French
 番 fān: phiên, lượt
-氾/汎 fán: phiếm, nước tràn, lan rộng
+泛/氾/汎 fán: phiếm, nước tràn, lan rộng
 反 fǎn: phản
 反射 fǎnshè: phản xạ
 反映 fǎnyìng: phản ánh (phản ánh thực trạng)
@@ -304,9 +309,9 @@ fēi: fly
 fēijī: plane
 飞机 fēijī: phi cơ, plane
 分 fēn: phân chia
+分析 fēnxī: phân tích
 fēnzhōng: phút (lượng từ)
 分钟 fēnzhōng: phân chung, phút
-焚 fén: phần, đốt
 焚 fén: phần, đốt
 fěnhóngsè: màu hồng
 fěnsè: màu hồng (ngắn gọn)
@@ -443,6 +448,8 @@ hēi bǎn: black board
 很 hěn: ngận, rất
 héng: nét ngang
 横/橫 héng: hoành, ngang
+轰/轟 hōng: oanh, ầm ầm
+轰动/轟動 hōngdòng: oanh động, gây chấn động
 hóng: red
 红 hóng: hồng, red
 侯 hóu: hầu, người có quyền quý
@@ -470,7 +477,6 @@ huàn qián: đổi tiền
 huáng: yellow
 黄 huáng: hoàng, yellow
 皇 huáng: hoàng, hoàng đế
-皇 huáng: hoàng, hoàng đế
 灰 huī: hôi, xám, tro
 huí: trở về, đi về
 回 huí: hồi, về, quay về
@@ -478,8 +484,12 @@ huí: trở về, đi về
 huílái: quay trở về
 huì: có thể (biết làm, có kỹ năng)
 会 huì: hội, biết làm, có khả năng sẽ (thời tiết)
+彗 huì: tuệ, cái chổi
+慧 huì: tuệ, thông minh, sáng suốt
+惠 huì: huệ, nhân ái, ơn huệ
 huì (n): sự kiện, hội
 huì (ngoài có thể, biết làm): sẽ (vd: huì xiàyǔ)
+彗星 huìxīng: tuệ tinh, sao chổi
 huǒ: fire
 火: radical fire （huǒ)
 灬: radical fire（bottom position)（huǒ)
@@ -519,12 +529,14 @@ jì: dấu tích
 jiānádà: Canada
 jiāsù: tăng tốc
 甲 jiǎ: giáp, vỏ
+嫁娶 jiàqǔ: giá thú, cưới gả
 兼 jiān: kiêm
 监 jiān: giám, nhà tù
 戋 jiān: tàn, nhỏ bé, ít ỏi
 间 jiān: gian, khoảng không gian
 尖 jiān: tiêm, nhọn
 奸/姦 jiān: gian, gián trá, độc ác
+兼任 jiānrèn: kiêm nhiệm
 jiǎnsù: giảm tốc
 jiàn: gặp, nhìn thấy
 见:   radical see (jiàn)
@@ -547,6 +559,7 @@ jiǎo: chân/ bàn chân
 结合 jiéhé: kết hợp
 姐姐 jiějie: thư thư, chị gái
 介 jiè: giới, trung gian
+届 jiè: giới, kỳ
 jièshào: giới thiệu
 金: radical gold，metal (jīn)
 钅: radical gold，metal (jīn) (left position)
@@ -589,6 +602,10 @@ jú: cơ quan, đơn vị
 juéde: cảm thấy, thấy rằng, nghĩ rằng
 决定 juédìng: quyết định
 决心 juéxīn: quyết tâm
+君 jūn: quân, vua, ông
+军/軍 jūn: quân, quân đội
+军队/軍隊 jūnduì: quân đội
+君主 jūnzhǔ: quân chủ, vua chúa
 jūnzǐ: quân tử
 
 ## K
@@ -634,7 +651,6 @@ kùzi: quần
 kuàilè: vui vẻ, hạnh phúc
 kuàngquánshuǐ: nước khoáng
 困 kùn: khốn, khốn khổ
-困 kùn: khốn, khốn khổ
 
 ## L
 lái: đến (nhấn mạnh hướng đi)
@@ -664,8 +680,9 @@ lěng: cold
 冷 lěng: lãnh, lạnh
 里:   radical village, mile (lǐ)
 李 lǐ: họ Lý, hành lý
-李 lǐ: họ Lý, hành lý
+理 lǐ: lý, lý lẽ
 lǐmiàn: bên trong
+理由 lǐyóu: lý do
 力: radical power, force (lì)
 立:   radical stand (lì)
 利 lì: lợi, lợi ích
@@ -680,7 +697,7 @@ lǐmiàn: bên trong
 两/兩 liǎng: lưỡng, 2
 亮 liàng: lượng, xinh
 列 liè: liệt, liệt kê
-列举/列挙 lièjǔ: liệt kê
+列举/列挙 lièjǔ: liệt cử, liệt kê
 林 lín: lâm, rừng
 零 líng: linh, 0
 令 lìng: lệnh
@@ -690,7 +707,6 @@ liù ge duō yuē dà: hơn 6 tháng tuổi
 录 lù: lục, ghi chép, thu âm, quay lại
 luóbo: củ cải
 吕/呂 lǚ: lữ, họ Lữ
-吕/呂 lǚ: lữ, họ Lữ
 lǚyóu: du lịch
 lǜ: green
 绿 lǜ: lục, green
@@ -699,6 +715,7 @@ lǜ: green
 ## M
 妈妈 māma: ma ma, mẹ
 马: radical horse (mǎ)
+马车/馬車 mǎchē: mã xa, xe ngựa
 mǎi: buy
 买 mǎi: mãi, mua
 買 mǎi: mãi, mua (phồn thể)
@@ -749,7 +766,6 @@ mìmǎxiāng: va li có mật mã
 宀: radical roof　(mián)
 宀 mián: miên, mái nhà
 免 miǎn: miễn
-勉强 miǎnqiǎng: miễn cưỡng, cố gắng
 miàn: bên, phía
 面 miàn: diện, mặt
 miànbāo: bánh mỳ
@@ -811,6 +827,7 @@ nǐ qù nǎlǐ: where do u go?
 niǎo: bird
 鸟:   radical bird (niǎo)
 鸟/鳥 niǎo: điểu, bird
+聂/聶 niè: nhiếp, nói thầm (ba chữ 耳)
 您好 nínhǎo: nâm hảo, chào ông/bà (lễ phép)
 佞 nìng: nịnh, nịnh hót
 niú: con bò
@@ -858,6 +875,7 @@ pié zǒu: đừng đi
 piě: nét phẩy
 撇/撆 piě: phiết, nét phẩy | vứt đi
 品 pǐn: phẩm, sản phẩm
+品质 pǐnzhì: phẩm chất
 平 píng: bình, cân bằng
 píngguǒ: apple
 苹果 píngguǒ: táo
@@ -900,14 +918,11 @@ qiáng: mạnh
 qín: đàn
 青:   radical green/blue (qīng)
 青 qīng: thanh, xanh
-青 qīng: thanh, xanh
 qīngjié: vệ sinh, làm sạch
 qīngjiégōng: nhân viên vệ sinh
 qíngtiān: trời nắng
 请/請 qǐng: thỉnh, mời
-请/請 qǐng: thỉnh, mời
 qǐng dà shēng dú: please read out loud
-请求 qǐngqiú: thỉnh cầu, đề nghị
 请求 qǐngqiú: thỉnh cầu, đề nghị
 qǐngwèn: mời hỏi
 秋 qiū: thu, authumn
@@ -915,11 +930,12 @@ qiú: ball
 求 qiú: cầu, cầu xin
 球 qiú: cầu, quả cầu
 囚 qiú: tù, tù giam
-囚 qiú: tù, tù giam
 qiúchǎng: sân bóng
 区 qū: khu, vùng
 取 qǔ: thủ, lấy, rút
+娶 qǔ: thú, lấy vợ
 取得 qǔdé: thủ đắc, đạt được
+取消 qǔxiāo: thủ tiêu, hủy bỏ
 去 qù: khứ, đi
 qùnián: năm ngoái
 quán: suối
@@ -992,7 +1008,6 @@ shǎo: ít
 shéi: who
 谁 shéi: thùy, ai
 身 shēn: thân, thân thể
-申 shēn: thân, trình bày, khai báo
 申 shēn: thân, trình bày, khai báo
 申请/申請 shēnqǐng: thân thỉnh, nộp đơn
 申请书 shēnqǐngshū: thân thỉnh thư, đơn xin
@@ -1080,6 +1095,8 @@ shù: cây
 数 shù: số, con số
 shuàn: nhúng nhanh vào nước nóng
 shuànyángròu: thịt cừu nhúng lẩu
+双/雙 shuāng: song, đôi, cặp
+双亲/雙親 shuāngqīn: song thân, cha mẹ
 shuǐ: water
 水: radical water（shuǐ)
 氵: radical water（left position）
@@ -1095,7 +1112,6 @@ sī: control
 厶:   radical private (sī)
 丝/絲 sī: ty, tơ
 sījī: driver
-死 sǐ: tử, chết
 死 sǐ: tử, chết
 四 sì: tứ, 4
 巳 sì: tị, rắn
@@ -1119,7 +1135,6 @@ tā wèishénme bù chī: tại sao anh ấy ko ăn?
 台 tái: đài, lượng từ cho máy móc
 太阳 tàiyáng: thái dương, sun
 tán gāngqín: chơi dương cầm
-毯 tǎn: thảm, tấm thảm
 毯 tǎn: thảm, tấm thảm
 tī: đá (động từ)
 踢 tī: thích, đá
@@ -1180,8 +1195,11 @@ wéi: duy trì
 为 wéi: vi, làm
 韦/韋 wéi: vi, da thú đã thuộc mềm, họ Vi
 围/圍/囲 wéi: vi, vây quanh
+违/違 wéi: vi, vi phạm
+违反  wéifǎn: vi phạm
 wéishēng: duy trì sự sống
 wéishēngsù: vitamin
+违约 wéiyuē: vi ước, vi phạm hợp đồng
 尾 wěi: vĩ, đuôi
 委 wěi: ủy, ủy quyền
 wèi: A lô
@@ -1194,12 +1212,14 @@ wèishénme: why
 文 wén: văn, tiếng
 wèn: hỏi
 问/問 wèn: vấn, hỏi
-问答 wèndá: hỏi đáp
+问安/問安 wèn'ān: vấn an, hỏi thăm sức khỏe
+问答 wèndá: vấn đáp
 wèntí: câu hỏi
 我 wǒ: ngã, I
 wǒ guānxīn nǐ: tôi quan tâm bạn
 wò: nằm
 无/無 wú: vô, không
+无耻/無恥 wúchǐ: vô sỉ, không biết xấu hổ
 午 wǔ: ngọ, noon
 五 wǔ: ngũ, 5
 wù: vật
@@ -1213,6 +1233,7 @@ xī: western
 西 xī: tây, Western
 息 xī: tức, hơi thở
 夕 xī: tịch, chiều tối
+析 xī: tích, chẻ, tách
 xīguā: dưa hấu
 习/習 xí: tập, tập luyện
 xǐ: giặt giũ
@@ -1274,12 +1295,15 @@ xīng: star
 xīngqīrì: chủ nhật
 xíng: được, ok
 行 xíng: hành, đi, làm
+形 xíng: hình, hình dạng
 行动 xíngdòng: hành động
 行动 xíngdòng: hành động, đi lại
+形式 xíngshì: hình thức
 幸 xìng: hạnh, hạnh phúc
 性 xìng: tính, tính cách
 兴 xìng: hứng, hứng thú
 xìngfú: hạnh phúc
+性质 xìngzhì: tính chất
 凶/㐫 xiōng: hung, hung ác
 兄 xiōng: huynh, anh trai
 xiūxi: relax
@@ -1301,12 +1325,10 @@ xuě: snow
 yā: duck
 鸭 yā: áp, duck
 烟/煙 yān: yên, khói
-烟/煙 yān: yên, khói
 yán: viêm
 讠: radical speech（left　position）　（yán)
 訁: radical speech （yán)
 颜 yán: nhan, nhan sắc
-炎 yán: viêm, viêm, nóng rực
 炎 yán: viêm, viêm, nóng rực
 yánjiū: nghiên cứu
 yánjiūshēng: nghiên cứu sinh
@@ -1355,7 +1377,7 @@ yīfu: quần áo
 yīwùshì: phòng y tế
 yīyuàn: bệnh viện
 移 yí: di, di dời
-移 yí: di, di dời
+疑问/疑問 yíwèn: nghi vấn
 yíxià: một chút (thời gian)
 一下 yíxià: nhất hạ, một lát
 以/㠯 yǐ: dĩ, sở dĩ, bởi vì
@@ -1372,14 +1394,15 @@ yì: vạn vạn
 易 yì: dị, dễ dàng
 义/義 yì: nghĩa, nghĩa khí
 亦 yì: diệc, cũng (văn viết)
+意 yì: ý, ý nghĩ
 yì bǎi: hundred
 yì bǎi líng yī: 101
 yìdiǎn: một chút (mức độ)
 yì mǐ bā jǐ: 1m8 mấy
+意义 yìyì: ý nghĩa
 yīn: âm thanh
 阴 yīn: âm
 音 yīn: âm, âm thanh
-因 yīn: nhân, nguyên nhân
 因 yīn: nhân, nguyên nhân
 yīnyuè: âm nhạc
 银 yín: ngân, bạc
@@ -1387,7 +1410,7 @@ yīnyuè: âm nhạc
 银行 yínháng: ngân hàng
 yǐn: uống (thường dùng trong từ ghép hoặc văn viết)
 廴 yǐn: dẫn, bước dài
-营/營 yíng: doanh, kinh doanh, doanh trại
+尹 yǐn: doãn, chức quan cao thời cổ
 营/營 yíng: doanh, kinh doanh, doanh trại
 影 yǐng: ảnh, bóng，điện ảnh
 映 yìng: ánh, chiếu
@@ -1395,7 +1418,6 @@ yǐn: uống (thường dùng trong từ ghép hoặc văn viết)
 永 yǒng: vĩnh, vĩnh cửu
 泳 yǒng: vịnh, lặn dưới nước
 用 yòng: dụng, dùng
-用处 yòngchu: dụng xứ, công dụng
 由 yóu: do
 游 yóu: du, bơi dưới nước
 yóuyǒng: swim
@@ -1456,6 +1478,8 @@ zěnme: how
 zěnmeyàng: thế nào
 zěnme zuò: làm thế nào?
 乍 zhà: xạ, đột nhiên
+斩/斬 zhǎn: trảm, chém
+斩首/斬首 zhǎnshǒu: trảm thủ, chém đầu
 站 zhàn: trạm, station
 占 zhàn: chiếm
 站 zhàn: trạm
@@ -1484,8 +1508,11 @@ zhèxiē: những thứ này
 zhēn: thật
 zhěntou: cái gối
 zhèn: trận, đợt, cơn, tràng
+争取/爭取 zhēngqǔ: tranh thủ
+正门/正門 zhèngmén: chính môn, cổng chính
 知 zhī: tri, biết
 支 zhī: chi, hỗ trợ
+只/隻 zhī: chích, con (lượng từ)
 zhīdào: biết thông tin, sự việc
 知道 zhīdào: tri đạo, biết
 知识 zhīshi: tri thức, kiến thức
@@ -1499,8 +1526,10 @@ zhǐ: giấy
 夂 zhǐ: truy, đi sau
 只/戠 zhǐ: chỉ, mỗi/ con (lượng từ)
 制/製 zhì: chế, chế tạo
-制/製 zhì: chế, chế tạo
 置 zhì: trí, đặt
+质/質 zhì: chất, chất lượng
+智慧 zhìhuì: trí tuệ
+质问 zhìwèn: chất vấn
 中 zhōng: trung
 钟 zhōng: chung, chuông
 zhōngjiān: giữa
@@ -1511,6 +1540,7 @@ zhōngtóu: giờ (lượng từ)
 种/種 zhǒng: chủng, loại
 种类 zhǒnglèi: chủng loại, các loại
 重 zhòng: trọng, nặng
+重病 zhòngbìng: trọng bệnh, bệnh nặng
 舟:   radical boat (zhōu)
 周 zhōu: chu, week (informal)
 周末 zhōumò: chu mạt, weekend
@@ -1530,6 +1560,7 @@ zhuō: bắt
 桌 zhuō: trác, bàn
 zhuōmícáng: trò chơi trốn tìm
 zhuōzi: bàn
+咨询/諮詢 zīxún: tư vấn
 zǐ: purple
 子:   radical child, seed (zǐ)
 子 zǐ: tử, con cái

@@ -820,7 +820,6 @@ chǒu: xấu
 章鱼 zhāngyú: chương ngư, octopus
 近 jìn: cận, near
 学习 xuéxí: học tập, learn, study
-勉强 miǎnqiǎng: miễn cưỡng, cố gắng
 舌头 shétou: thiệt đầu, tongue
 牛肉 niúròu: ngưu nhục, thịt bò
 牛奶 niunai: ngưu nãi, sữa bò
@@ -1548,7 +1547,6 @@ chǒu: xấu
 石头 shítou: thạch đầu, hòn đá
 隺 hè: hạc, chim hạc
 确/確 què: xác, chắc chắn, chuẩn xác
-___
 确认 quèrèn: xác nhận
 皮 pí: bì, da, vò
 被 bèi: bị, dùng trong câu bị động
@@ -1558,6 +1556,48 @@ ___
 中介 zhōngjiè: trung giới, môi giới
 养/養 yǎng: dưỡng, nuôi dưỡng
 扶养 fúyǎng: phù dưỡng, nuôi dưỡng
+违/違 wéi: vi, vi phạm
+违反  wéifǎn: vi phạm
+违约 wéiyuē: vi ước, vi phạm hợp đồng
+意 yì: ý, ý nghĩ
+意义 yìyì: ý nghĩa
+理 lǐ: lý, lý lẽ
+理由 lǐyóu: lý do
+处理/処理 chǔlǐ: xử lý
+质/質 zhì: chất, chất lượng
+品质 pǐnzhì: phẩm chất
+性质 xìngzhì: tính chất
+质问 zhìwèn: chất vấn
+形 xíng: hình, hình dạng
+形式 xíngshì: hình thức
+届 jiè: giới, kỳ
+确定/確定 quèdìng: xác định, chắc chắn
+准确 zhǔnquè: chuẩn xác, chính xác
+确保/確保 quèbǎo: xác bảo, đảm bảo
+角度 jiǎodù: giác độ, góc độ, góc nhìn
+保养/保養 bǎoyǎng: bảo dưỡng, giữ gìn
+养老/養老 yǎnglǎo: dưỡng lão
+判处 pànchǔ: phán xử, tuyên án
+被告 bèigào: bị cáo
+皮包 píbāo: bì bao, túi da
+皮鞋 píxié: bì hài, giày da
+
+11/12/2026
+連
+志
+念
+忽
+恍
+怫/愂
+恤
+恒
+恧
+丈
+奴
+孯
+更
+恐
+串
 被扶養者
 更
 変更
@@ -1595,112 +1635,6 @@ ___
 既
 存
 既存
-違
-違反
-韋
-意
-制
-一意制約
-処
-理
-処理
-理由
-質問
-最大
-形
-形式
-尔
-変換
-骨
-組
-骨組
-挙
-列挙
-類
-種類
-連
-記
-連記式
-届
-届書
-結
-結果
-吉
-参
-参照
-紐
-紐付け
-承
-承認
-成果物
-位
-置
-位置
-覧
-一覧
-表示
-中身
-照会
-仕
-仕様書
-象
-対象
-範
-囲
-範囲
-得
-取得
-雇
-保
-険
-雇用保険
-固
-固定値
-準
-基準日
-文言
-省
-略
-省略
-利用区分
-根
-拠
-根拠
-確
-確認
-被
-扶
-養
-确定/確定 quèdìng: xác định, chắc chắn
-准确 zhǔnquè: chuẩn xác, chính xác
-确保/確保 quèbǎo: xác bảo, đảm bảo
-角度 jiǎodù: giác độ, góc độ, góc nhìn
-保养/保養 bǎoyǎng: bảo dưỡng, giữ gìn
-养老/養老 yǎnglǎo: dưỡng lão
-用处 yòngchu: dụng xứ, công dụng
-到处 dàochù: đáo xứ, khắp nơi
-判处 pànchǔ: phán xử, tuyên án
-被告 bèigào: bị cáo
-皮包 píbāo: bì bao, túi da
-皮鞋 píxié: bì hài, giày da
-連
-志
-念
-忽
-恍
-怫/愂
-恤
-恒
-恧
-丈
-奴
-孯
-更
-恐
-串
-
-
-10/12/2026 (Chữ Nho tự học - bài 8: chữ 176-200)
 只/隻 zhī: chích, con (lượng từ)
 双/雙 shuāng: song, đôi, cặp
 双亲/雙親 shuāngqīn: song thân, cha mẹ
