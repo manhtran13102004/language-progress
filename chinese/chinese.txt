@@ -1583,12 +1583,25 @@ chǒu: xấu
 皮鞋 píxié: bì hài, giày da
 
 11/12/2026
-連
-志
-念
-忽
-恍
-怫/愂
+志 zhì: chí, ý chí
+意志 yìzhì: ý chí
+同志 tóngzhì: đồng chí
+念 niàn: niệm, ý niệm
+想念 xiǎngniàn: tưởng niệm, nhớ nhung
+观念 guānniàn: quan niệm
+信 xìn: tín, tin
+相信 xiāngxìn: tương tín, tin tưởng
+忽 hū:  hốt, bất ngờ
+任 rèn: nhiệm, trách nhiệm
+任务 rènwu: nhiệm vụ
+信任 xìnrèn: tín nhiệm, tin cậy
+兀 wù: ngột, đột ngột
+光 guāng: quang, sáng
+阳光 yángguāng: dương quang, ánh nắng
+恍 huǎng: hoảng, mơ màng
+弗 fú: phất, không
+怫/愂: phật, tức, uất ức
+___
 恤
 恒
 恧
@@ -1627,7 +1640,6 @@ chǒu: xấu
 担当
 決
 送
-信
 送信
 異
 关異
