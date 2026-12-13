@@ -937,7 +937,7 @@ chǒu: xấu
 执 zhí: chấp, cầm, giữ
 热 rè: nhiệt, nóng
 冷 lěng: lãnh, lạnh
-分 fēn: phân chia
+分 fēn: phân, phân chia
 中 zhōng: trung
 钟 zhōng: chung, chuông
 分钟 fēnzhōng: phân chung, phút
@@ -975,7 +975,7 @@ chǒu: xấu
 乍 zhà: xạ, đột nhiên
 作 zuò: tác, sáng tác (phổ biến văn viết, thiên về sáng tạo)
 怎 zěn: chẩm, thế nào
-为 wéi: vi, làm
+为 wèi: vị, vì
 为什么 wèishénme: tại sao
 
 27/11/2026
@@ -1112,7 +1112,7 @@ chǒu: xấu
 求 qiú: cầu, cầu xin
 球 qiú: cầu, quả cầu
 足 zú: túc, chân
-踢足球 tīzúqiú: thích cầu, đá bóng
+踢足球 tīzúqiú: thích túc cầu, đá bóng
 聿/肀 yù: duật, tay cầm bút
 廴 yǐn: dẫn, bước dài
 建 jiàn: kiến, xây dựng
@@ -1613,7 +1613,7 @@ chǒu: xấu
 奴隶 núlì: nô lệ
 更 gēng: canh, thay đổi
 凡 fán: phàm, bình thường
-平凡 píngfán: bình thường
+平凡 píngfán: bình phàm, bình thường
 巩/鞏 gǒng: củng, củng cố
 巩固 gǒnggù: củng cố
 恐 kǒng: khủng, sợ hãi
@@ -1622,7 +1622,86 @@ chǒu: xấu
 适/適 shì: thích, thích hợp
 适合 shìhé: thích hợp
 
-12/12/2026
+13/12/2026
+要 yào: yếu, muốn, cần (mạnh hơn 想)
+已 yǐ: dĩ, đã
+圣 shèng: thánh, thần thánh
+经/経 jīng: kinh, trải qua
+已经 yǐjīng: dĩ kinh, đã, rồi
+带/帯 dài: đới, mang theo
+牙 yá: nha, răng
+穿 chuān: xuyên, mặc
+穿衣服 chuānyīfu: xuyên y phục, mặc quần áo
+活 huó: hoạt, sống
+生活 shēnghuó: sinh hoạt, cuộc sống
+活动 huódòng: hoạt động
+戶 hù: hộ, gia đình (biến thể)
+所 suǒ: sở, nơi chốn, địa điểm
+所以 suǒyǐ: sở dĩ, cho nên, do đó
+因为 yīnwèi: nhân vị, bởi vì
+怕 pà: phạ, sợ hãi
+害怕 hàipà: hại phạ, sợ hãi
+友 yǒu: hữu, bạn bè
+癶 bō: bát, dáng chân chữ bát
+发/発 fā: phát, phát ra
+发现 fāxiàn: phát hiện
+发生/発生 fāshēng: phát sinh, xảy ra
+故事 gùshi: cố sự, câu chuyện
+圭 guī: khuê, ngọc khuê
+封 fēng: phong, đóng kín, niêm phong
+信 xìn (đi với 封): tín, thư
+一封信 yīfēngxìn: nhất phong tín, một bức thư
+亲 qīn: thân, thân thiết
+亲人 qīnrén: thân nhân, người thân
+新 xīn: tân, mới
+新年 xīnnián: tân niên, năm mới
+快 kuài: khoái, nhanh, vui vẻ
+公 gōng: công, chung
+公开 gōngkāi: công khai
+公共 gōnggòng: công cộng
+司 sī: ti, quản lý, điều hành
+公司 gōngsī: công ty
+司机 sījī: ti cơ, tài xế
+公司的新项目 gōngsī de xīn xiàngmù: dự án mới của công ty
+丙 bǐng: bính, can Bính
+病 bìng: bệnh
+生病 shēngbìng: sinh bệnh, mắc bệnh
+管 guǎn: quản, quản lý
+管理 guǎnlǐ: quản lý
+气管炎 qìguǎn yán: khí quản viêm, viêm khí quản
+第 dì: đệ, thứ
+第一 dìyī: đệ nhất, thứ nhất
+第一次 dìyīcì: đệ nhất thứ, lần đầu tiên
+犬 quǎn: khuyển, con chó
+然 rán: nhiên, như vậy, tự nhiên
+自然 zìrán: tự nhiên, thiên nhiên
+龙/竜 lóng: long, rồng
+恐龙 kǒnglóng: khủng long
+尤 yóu: vưu, đặc biệt, nhất là
+尤其 yóuqí: vưu kỳ, đặc biệt là
+就 jiù: tựu, ngay, liền 
+如果 rúguǒ: như quả, nếu
+刑 xíng: hình, hình phạt
+死刑 sǐxíng: tử hình
+刑事 xíngshì: hình sự, liên quan đến tội phạm
+学 xué: học, học hành
+重要 zhòngyào: trọng yếu, quan trọng
+同意 tóngyì: đồng ý
+报/報 bào: báo, báo tin
+报告 bàogào: báo cáo 
+人生 rénshēng: nhân sinh, cuộc đời
+有时 yǒushí: hữu thời, thỉnh thoảng
+
+14/12/2026
+友情
+小时
+美元
+以上
+报告/報告
+人生
+死
+死刑
+校
 資
 格
 資格取得届
@@ -1696,3 +1775,9 @@ chǒu: xấu
 疑问/疑問 yíwèn: nghi vấn
 问安/問安 wèn'ān: vấn an, hỏi thăm sức khỏe
 咨询/諮詢 zīxún: tư vấn
+体
+租
+龙
+句
+一只狗 yīzhígǒu: nhất chỉ cẩu, một con chó
+三角 sānjiǎo: tam giác

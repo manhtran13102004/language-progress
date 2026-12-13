@@ -1,5 +1,5 @@
 # Toàn bộ từ vựng trong chinese.txt, sắp xếp theo pinyin (a→z, theo từng âm tiết, cùng âm thì thanh 1→4, thanh nhẹ sau cùng)
-# Cập nhật ngày 11/12/2026 — 1590 từ vựng + 30 mẫu ngữ pháp/ghi chú; bỏ qua các dòng chưa có pinyin
+# Cập nhật ngày 12/12/2026 — 1590 từ vựng + 30 mẫu ngữ pháp/ghi chú; bỏ qua các dòng chưa có pinyin
 
 ## A
 ǎi: thấp (short) (dùng cho người, vật)
@@ -1219,7 +1219,6 @@ wàn: vạn
 wàng: quên
 wéi: duy trì
 囗:   radical enclosure (wéi)
-为 wéi: vi, làm
 韦/韋 wéi: vi, da thú đã thuộc mềm, họ Vi
 围/圍/囲 wéi: vi, vây quanh
 违/違 wéi: vi, vi phạm
@@ -1231,6 +1230,7 @@ wéishēngsù: vitamin
 委 wěi: ủy, ủy quyền
 wèi: A lô
 未 wèi: vị, chưa
+为 wèi: vị, vì
 為 wèi: vị,  vì (phồn thể)
 位 wèi: vị, vị trí
 wèishénme: why
