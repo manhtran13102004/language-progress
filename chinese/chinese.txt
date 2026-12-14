@@ -1484,7 +1484,7 @@ chǒu: xấu
 照片 zhàopiàn: chiếu phiến, ảnh chụp
 对照 duìzhào: đối chiếu
 参照 cānzhào: tham chiếu
-观 guān: quan sát
+观 guān: quan, quan sát
 参观 cānguān: tham quan
 观点 guāndiǎn: quan điểm
 对应 duìyìng: đối ứng, tương ứng
@@ -1660,7 +1660,7 @@ chǒu: xấu
 公开 gōngkāi: công khai
 公共 gōnggòng: công cộng
 司 sī: ti, quản lý, điều hành
-公司 gōngsī: công ty
+公司 gōngsī: công 
 司机 sījī: ti cơ, tài xế
 公司的新项目 gōngsī de xīn xiàngmù: dự án mới của công ty
 丙 bǐng: bính, can Bính
@@ -1694,7 +1694,7 @@ chǒu: xấu
 
 14/12/2026
 情 qíng: tình, tình cảm
-亲情 qíngbào: thân tình, tình thân
+亲情 qīnqíng: thân tình, tình thân
 友情 yǒuqíng: hữu tình, tình bạn
 情报 qíngbào: tình báo
 小时 xiǎoshí: tiểu thời, giờ (khoảng thời gian)
@@ -1708,7 +1708,7 @@ chǒu: xấu
 戊 wù: mậu, thiên can thứ 5
 戌 xū: tuất, địa chi thứ 11
 天干 tiāngān: thiên can
-校 xué: hiệu, trường học
+校 xiào: hiệu, trường học
 资/資 zī: tư, vốn
 格 gé: cách, cách thức
 性格 xìnggé: tính cách
@@ -1745,7 +1745,8 @@ chǒu: xấu
 异常 yìcháng: dị thường, bất thường
 旡 jì: vô, nghẹn
 既 jì: ký, đã
-___
+
+15/12/2026
 存
 既存
 只/隻 zhī: chích, con (lượng từ)
