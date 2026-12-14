@@ -1669,7 +1669,7 @@ chǒu: xấu
 管 guǎn: quản, quản lý
 管理 guǎnlǐ: quản lý
 气管炎 qìguǎn yán: khí quản viêm, viêm khí quản
-第 dì: đệ, thứ ___
+第 dì: đệ, thứ
 第一 dìyī: đệ nhất, thứ nhất
 第一次 dìyīcì: đệ nhất thứ, lần đầu tiên
 犬 quǎn: khuyển, con chó
@@ -1693,45 +1693,59 @@ chǒu: xấu
 有时 yǒushí: hữu thời, thỉnh thoảng
 
 14/12/2026
-友情
-小时
-美元
-以上
-报告/報告
-人生
-死
-死刑
-校
-資
-格
-資格取得届
-吾
-元号
-拡
-拡張
-須
-区分
-必須区分
-則
-規則
-給
-与
-給与
-実
-装
-実装
-補
-候補
-担
-当
-担当
-決
-送
-送信
-異
-关異
-異動
-既
+情 qíng: tình, tình cảm
+亲情 qíngbào: thân tình, tình thân
+友情 yǒuqíng: hữu tình, tình bạn
+情报 qíngbào: tình báo
+小时 xiǎoshí: tiểu thời, giờ (khoảng thời gian)
+美 měi: mỹ, đẹp
+美女 měinǚ: mỹ nữ, người đẹp
+完美 wánměi: hoàn mỹ, hoàn hảo
+美元 měiyuán: mỹ nguyên, đô la Mỹ
+以上 yǐshàng: dĩ thượng, trở lên
+以下 yǐxià: dĩ hạ, trở xuống
+岁/歳 suì: tuế, năm, tuổi
+戊 wù: mậu, thiên can thứ 5
+戌 xū: tuất, địa chi thứ 11
+天干 tiāngān: thiên can
+校 xué: hiệu, trường học
+资/資 zī: tư, vốn
+格 gé: cách, cách thức
+性格 xìnggé: tính cách
+吾 wú: ngô, ta, tôi (Hán cổ)
+扩/拡 kuò: khuếch, khuếch đại
+扩大 kuòdà: khuếch đại
+张/張 zhāng: trương, mở ra, trương ra
+扩张/拡張 kuòzhāng: khuếch trương, mở rộng
+须/須 xū: tu, cần phải
+必须 bìxū: tất tu, bắt buộc
+给 gěi: cấp, cho, cung cấp
+实/実 shí: thực, thật
+其实 qíshí: kỳ thực, thực ra
+丬/爿 pán: tường, tấm gỗ
+壮 zhuàng: tráng, cường tráng
+强壮 qiángzhuàng: cường tráng
+装 zhuāng: trang, trang phục
+服装 fúzhuāng: phục trang, trang phục
+补/補 bǔ: bổ, bổ sung
+补课 bǔkè: bổ khóa, học bù
+担 dān: đảm, đảm nhận
+担任 dānrèn: đảm nhiệm, đảm nhiệm chức vụ
+当 dāng: đương, đảm đương
+当然 dāngrán: đương nhiên
+当时 dāngshí: đương thời, lúc đó
+担当 dāndāng: đảm đương
+送 sòng: tống, gửi, tiễn
+异/異 yì: dị, khác biệt
+差 chā: sai, sai lệch
+差异 chāyì: sai dị, sự khác biệt
+文化差异 wénhuà chāyì: văn hóa sai dị, khác biệt văn hóa
+吊 diào: điếu, treo
+常 cháng: thường, thông thường
+异常 yìcháng: dị thường, bất thường
+旡 jì: vô, nghẹn
+既 jì: ký, đã
+___
 存
 既存
 只/隻 zhī: chích, con (lượng từ)
@@ -1781,3 +1795,123 @@ chǒu: xấu
 句
 一只狗 yīzhígǒu: nhất chỉ cẩu, một con chó
 三角 sānjiǎo: tam giác
+提
+送
+待
+審
+査
+審査中
+進捗
+差戻し
+上長確認待ち
+ステータスを更新
+申請案件通知
+公文
+到達番号
+基本の情報
+申請書類
+再依頼する (nhờ xác nhận lại)
+修正を保存
+削除
+取り下げる
+手続終了
+全角
+加入
+闲 xián: nhàn, rảnh rỗi
+安闲 ānxián: an nhàn, yên ổn nhàn nhã
+农闲 nóngxián: nông nhàn, thời kỳ rảnh việc của nhà nông
+闷 mèn: muộn, buồn phiền, lo lắng (mēn: ngột ngạt, bí)
+愁闷 chóumèn: sầu muộn, buồn phiền
+烦闷 fánmèn: phiền muộn, buồn phiền
+排忧解闷 páiyōu jiěmèn: bài ưu giải muộn, xua tan lo lắng buồn phiền
+闰 rùn: nhuận, nhuận (tháng/ngày/năm thừa ra)
+闰日 rùnrì: nhuận nhật, ngày 29/2 dương lịch
+闰月 rùnyuè: nhuận nguyệt, tháng nhuận (âm lịch)
+闰年 rùnnián: nhuận niên, năm nhuận
+闻 wén: văn, nghe, nghe thấy | tri thức, hiểu biết
+传闻 chuánwén: truyền văn, nghe đồn
+耳闻目睹 ěrwén mùdǔ: nhĩ văn mục đổ, tai nghe mắt thấy
+博学多闻 bóxué duōwén: bác học đa văn, học rộng nghe nhiều
+闩 shuān: xoan, then cài cửa
+门闩 ménshuān: môn xoan, then cài cửa
+民间 mínjiān: dân gian, trong dân gian
+升 shēng: thăng, lên, bay lên (cũng là đơn vị đong = 1/10 đấu)
+升旗 shēngqí: thăng kỳ, kéo cờ
+升级 shēngjí: thăng cấp, lên cấp
+直升机 zhíshēngjī: trực thăng, máy bay trực thăng
+开门 kāimén: khai môn, mở cửa
+开学 kāixué: khai học, khai giảng
+开幕 kāimù: khai mạc, mở màn
+开路 kāilù: khai lộ, mở đường
+欢喜 huānxǐ: hoan hỷ, vui mừng
+喜事 xǐshì: hỷ sự, việc vui
+大喜 dàxǐ: đại hỷ, niềm vui lớn
+恭喜 gōngxǐ: cung hỷ, chúc mừng
+竹帛 zhúbó: trúc bạch, thẻ tre và lụa trắng (chỉ sách vở, sử sách)
+竹帘 zhúlián: trúc liêm, rèm làm bằng tre
+算 suàn: toán, tính toán
+计算 jìsuàn: kế toán, tính toán
+笔算 bǐsuàn: bút toán, tính bằng giấy bút
+预算 yùsuàn: dự toán, tính trước, ngân sách
+右手 yòushǒu: hữu thủ, tay phải
+水手 shuǐshǒu: thủy thủ
+高手 gāoshǒu: cao thủ, người tài cao
+人手一册 rénshǒu yí cè: nhân thủ nhất sách, mỗi người một cuốn sách
+才 cái: tài, tài năng | mới, vừa mới
+天才 tiāncái: thiên tài, người có tài bẩm sinh
+英才 yīngcái: anh tài, người tài hoa
+贤才 xiáncái: hiền tài, người có đức hạnh và tài giỏi
+人才 réncái: nhân tài
+他今年才五岁 tā jīnnián cái wǔ suì: năm nay nó mới 5 tuổi
+看花 kànhuā: khán hoa, ngắm hoa
+看书 kànshū: khán thư, xem sách, đọc sách
+看家 kānjiā: khán gia, trông nhà (kān: trông coi)
+折 zhé: chiết, bẻ, bẻ gãy
+折花 zhéhuā: chiết hoa, bẻ hoa
+折桂 zhéguì: chiết quế, bẻ cành quế (nghĩa bóng: thi đỗ)
+折腰 zhéyāo: chiết yêu, bẻ lưng, khom lưng cúi luồn
+夭折 yāozhé: yểu chiết, chết non
+闭 bì: bế, đóng, khép
+闭目 bìmù: bế mục, nhắm mắt
+闭幕 bìmù: bế mạc, hạ màn, kết thúc
+闭塞 bìsè: bế tắc, bị nghẽn, không thông
+举足 jǔzú: cử túc, cất bước chân
+顿足 dùnzú: đốn túc, dậm chân
+画蛇添足 huàshé tiānzú: họa xà thêm túc, vẽ rắn thêm chân (thừa thãi)
+满足 mǎnzú: mãn túc, đầy đủ, thỏa mãn
+丰足 fēngzú: phong túc, giàu có đầy đủ
+充足 chōngzú: sung túc, đầy đủ
+捉 zhuō: tróc, bắt giữ, nắm chặt
+捉拿 zhuōná: tróc nã, truy bắt (tội phạm)
+捉老鼠 zhuō lǎoshǔ: bắt chuột
+活捉 huózhuō: hoạt tróc, bắt sống
+跌 diē: điệt, ngã, té
+跌伤 diēshāng: điệt thương, ngã đau
+跌倒 diēdǎo: điệt đảo, ngã nhào
+文身 wénshēn: văn thân, xăm mình
+甲骨文 jiǎgǔwén: giáp cốt văn, chữ viết trên mai rùa/xương thú
+金文 jīnwén: kim văn, chữ khắc/đúc trên đồ đồng
+碑文 bēiwén: bi văn, chữ khắc trên bia
+文化 wénhuà: văn hóa
+文明 wénmíng: văn minh
+吝 lìn: lận, keo kiệt, tiếc rẻ
+悔吝 huǐlìn: hối lận, hối tiếc, ăn năn
+高级 gāojí: cao cấp, bậc cao
+高原 gāoyuán: cao nguyên
+高人 gāorén: cao nhân, người học thức vượt hẳn người thường
+高山流水 gāoshān liúshuǐ: cao sơn lưu thủy, núi cao nước chảy (cảnh đẹp thiên nhiên)
+毛巾 máojīn: mao cân, khăn lông
+浴巾 yùjīn: dục cân, khăn tắm
+头巾 tóujīn: đầu cân, khăn quấn đầu
+
+
+
+
+
+
+
+
+
+
+
+
