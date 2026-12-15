@@ -1747,48 +1747,109 @@ chǒu: xấu
 既 jì: ký, đã
 
 15/12/2026
-存
-既存
+仔 zǎi: tử, con non
+猪仔 zhūzǎi: trư tử, lợn con
+存 cún: tồn, tồn tại
+存在 cúnzài: tồn tại
+生存 shēngcún: xinh tồn
 只/隻 zhī: chích, con (lượng từ)
-双/雙 shuāng: song, đôi, cặp
-双亲/雙親 shuāngqīn: song thân, cha mẹ
-尹 yǐn: doãn, chức quan cao thời cổ
-君 jūn: quân, vua, ông
-君主 jūnzhǔ: quân chủ, vua chúa
+只有 zhǐyǒu: chỉ hữu, chỉ có
+一只猫 yī zhǐ māo: nhất chích miêu, một con mèo
+双 shuāng: song, đôi, cặp
+一双鞋 yīshuāng xié: nhất song hài, một đôi giày
+双方 shuāngfāng: song phương, hai bên
+親 qīn: thân, thân thiết (phồn thể)
+双亲 shuāngqīn: song thân, cha mẹ (văn viết)
+父母 fùmǔ: phụ mẫu, cha mẹ
+尹 yǐn: doãn, cai quản, họ Doãn
+君 jūn: quân, vua
+君主 jūnzhǔ: quân chủ, vua
+君子 jūnzǐ: quân tử
 彗 huì: tuệ, cái chổi
 彗星 huìxīng: tuệ tinh, sao chổi
-慧 huì: tuệ, thông minh, sáng suốt
+慧 huì: tuệ, thông minh
+智 zhì: trí, trí tuệ
+理智 lǐzhì: lý trí
 智慧 zhìhuì: trí tuệ
-惠 huì: huệ, nhân ái, ơn huệ
+惠 huì: huệ, ân huệ, lợi ích
+忧/憂 yōu: ưu, lo lắng, buồn phiền
+忧愁 yōuchóu: ưu sầu, buồn rầu
+优/優 yōu: ưu, giỏi, xuất sắc
+优点 yōudiǎn: ưu điểm
+优先/優先 yōuxiān: ưu tiên
+优惠 yōuhuì: ưu huệ, ưu đãi
+恩 ēn: ân, ơn
 恩惠 ēnhuì: ân huệ
+能 néng: năng, có thể
+能力 nénglì: năng lực
+可能 kěnéng: khả năng, có thể
+不能 bù néng: bất năng, không thể
+本能 běnnéng: bản năng
 秉 bǐng: bỉnh, cầm, nắm
+兼 jiān: kiêm, đồng thời
 兼任 jiānrèn: kiêm nhiệm
-聂/聶 niè: nhiếp, nói thầm (ba chữ 耳)
+聂/聶 niè: nhiếp, thì thầm
 耻/恥 chǐ: sỉ, xấu hổ
 无耻/無恥 wúchǐ: vô sỉ, không biết xấu hổ
+辰 chén: thần, thìn, địa chi thứ 5
+辱 rǔ: nhục, nhục nhã
 耻辱/恥辱 chǐrǔ: sỉ nhục
-争取/爭取 zhēngqǔ: tranh thủ
+争 zhēng: tranh, tranh giành
+争取 zhēngqǔ: tranh thủ, cố gắng lấy được
+肖 xiào: tiếu, giống
+消 xiāo: tiêu, tiêu tan
 取消 qǔxiāo: thủ tiêu, hủy bỏ
 娶 qǔ: thú, lấy vợ
+嫁 jià: giá, lấy chồng
+出嫁 chūjià: xuất giá, đi lấy chồng
 嫁娶 jiàqǔ: giá thú, cưới gả
 车/車 chē: xa, xe
+马/馬 mǎ: mã, ngựa
 马车/馬車 mǎchē: mã xa, xe ngựa
 重 chóng: trùng, lặp lại (âm khác của 重 zhòng)
-重病 zhòngbìng: trọng bệnh, bệnh nặng
+重病 zhòngbìng: trọng bệnh, bệnh nặng ___
+夆 féng: phùng, gặp gỡ
+逢 féng: phùng, gặp gỡ
+相逢 xiāngféng: tương phùng, gặp gỡ nhau
 重逢 chóngféng: trùng phùng, gặp lại
 轰/轟 hōng: oanh, ầm ầm
 轰动/轟動 hōngdòng: oanh động, gây chấn động
 军/軍 jūn: quân, quân đội
+军事 jūnshì: quân sự
+队 duì: đội
+球队 qiúduì: cầu đội, đội bóng
 军队/軍隊 jūnduì: quân đội
-半斤八两/半斤八兩 bànjīn-bāliǎng: bán cân bát lạng, ngang nhau
+半斤八两: bán cân bát lạng, ngang nhau
 斩/斬 zhǎn: trảm, chém
 斩首/斬首 zhǎnshǒu: trảm thủ, chém đầu
 析 xī: tích, chẻ, tách
 分析 fēnxī: phân tích
+才 cái: tài, tài năng
+人才 réncái: nhân tài
+才能 cáinéng: tài năng
+闭 bì: bế, đóng
+关闭 guānbì: quan bế, đóng, tắt
 闭门/閉門 bìmén: bế môn, đóng cửa
+正 zhèng: chính, ngay thẳng
+正常 zhèngcháng: chính thường, bình thường
+正直 zhèngzhí: chính trực
+正确 zhèngquè: chính xác
+正式 zhèngshì: chính thức
 正门/正門 zhèngmén: chính môn, cổng chính
-疑问/疑問 yíwèn: nghi vấn
-问安/問安 wèn'ān: vấn an, hỏi thăm sức khỏe
+真 zhēn: chân, thật
+真正 zhēnzhèng: chân chính, thực sự
+真心 zhēnxīn: chân tâm, thật lòng
+真理 zhēnlǐ: chân lý
+真相 zhēnxiàng: chân tướng, sự thật của sự việc
+歪 wāi: oai, nghiêng, lệch, siêu vẹo
+疑 yí: nghi, nghi ngờ
+可疑 kěyí: khả nghi, đáng ngờ
+疑问 yíwèn: nghi vấn
+题/題 tí: đề, đề bài
+问题 wèntí: vấn đề, câu hỏi
+标题 biāotí: tiêu đề
+___
+咨/諮 zī: tư, hỏi ý kiến, tham vấn
 咨询/諮詢 zīxún: tư vấn
 体
 租
@@ -1904,6 +1965,878 @@ chǒu: xấu
 毛巾 máojīn: mao cân, khăn lông
 浴巾 yùjīn: dục cân, khăn tắm
 头巾 tóujīn: đầu cân, khăn quấn đầu
+網
+筆
+熱
+頭
+	島
+師
+塊
+週
+聖
+億
+傘
+傷
+興
+	冊
+農
+	劇
+	漢
+遊
+	強
+	銀
+館
+飛
+魚
+鍋
+聞
+	陽
+預
+	陰
+執
+個
+	箇
+瞭
+	乾
+昇
+弔
+喫
+裏
+	採
+係
+穀
+	鐘
+	誌
+煩
+市 shì: thị, chợ
+城市 chéngshì: thành thị, thành phố
+市镇/市鎮 shìzhèn: thị trấn
+市场/市場 shìchǎng: thị trường, chợ
+都市 dūshì: đô thị
+布 bù: bố, vải | sắp đặt, bày ra
+棉布 miánbù: miên bố, vải bông
+布置 bùzhì: bố trí, sắp đặt
+布局 bùjú: bố cục
+布告 bùgào: bố cáo, thông báo
+斗/鬥 dòu: đấu, đánh nhau, tranh đấu
+战斗/戰鬥 zhàndòu: chiến đấu
+斗争/鬥爭 dòuzhēng: đấu tranh
+斗鸡/鬥雞 dòujī: đấu kê, chọi gà
+斗智/鬥智 dòuzhì: đấu trí
+闹/鬧 nào: náo, ồn ào
+热闹/熱鬧 rènao: nhiệt náo, náo nhiệt
+喧闹/喧鬧 xuānnào: huyên náo, ồn ào
+闹事/鬧事 nàoshì: náo sự, gây rối
+帚 zhǒu: chửu, cái chổi
+竹帚 zhúzhǒu: trúc chửu, chổi tre
+扫/掃 sǎo: tảo, quét
+扫墓/掃墓 sǎomù: tảo mộ, quét dọn mồ mả
+扫荡/掃蕩 sǎodàng: tảo đãng, quét sạch
+扫清/掃清 sǎoqīng: tảo thanh, quét sạch
+洒扫/灑掃 sǎsǎo: sái tảo, rưới nước quét nhà
+妇/婦 fù: phụ, phụ nữ, vợ
+妇女/婦女 fùnǚ: phụ nữ
+妇教/婦教 fùjiào: phụ giáo, giáo dục phụ nữ
+妇德/婦德 fùdé: phụ đức, đức hạnh của phụ nữ
+少妇/少婦 shàofù: thiếu phụ, người đàn bà trẻ
+力 lì: lực, sức
+无力/無力 wúlì: vô lực, bất lực
+体力/體力 tǐlì: thể lực
+勇力 yǒnglì: dũng lực, sức mạnh
+自力 zìlì: tự lực
+加工 jiāgōng: gia công, làm cho tốt đẹp thêm
+加入 jiārù: gia nhập
+加恩 jiā'ēn: gia ân, làm ơn, ban ơn
+三加五等于八/三加五等於八 sān jiā wǔ děngyú bā: 3 + 5 = 8
+劦 xié: hiệp, ba chữ 力 ghép lại, hợp sức
+协/協 xié: hiệp, hợp sức
+协力/協力 xiélì: hiệp lực, chung sức
+同心协力/同心協力 tóngxīn xiélì: đồng tâm hiệp lực
+协定/協定 xiédìng: hiệp định
+协约/協約 xiéyuē: hiệp ước
+不动/不動 bùdòng: bất động, không nhúc nhích
+移动/移動 yídòng: di động, di chuyển
+自动/自動 zìdòng: tự động
+幺儿/幺兒 yāo'ér: yêu nhi, đứa con út
+幼 yòu: ấu, nhỏ, trẻ
+幼年 yòunián: ấu niên, tuổi nhỏ
+幼学/幼學 yòuxué: ấu học, việc học của trẻ nhỏ
+幼稚 yòuzhì: ấu trĩ, non nớt, ngây thơ
+老幼 lǎoyòu: lão ấu, người già và trẻ nhỏ
+贝壳/貝殼 bèiké: bối xác, vỏ sò, vỏ ngao
+宝贝/寶貝 bǎobèi: bảo bối, vật quý
+贞/貞 zhēn: trinh, trong sạch, ngay thẳng
+坚贞/堅貞 jiānzhēn: kiên trinh, giữ vững tiết tháo
+贞女/貞女 zhēnnǚ: trinh nữ
+贞操/貞操 zhēncāo: trinh tháo, sự trong trắng
+鼎 dǐng: đỉnh, cái vạc
+一员大将/一員大將 yì yuán dàjiàng: nhất viên đại tướng, một viên đại tướng
+教员/教員 jiàoyuán: giáo viên
+公务员/公務員 gōngwùyuán: công vụ viên, công chức
+会员/會員 huìyuán: hội viên
+贺/賀 hè: hạ, chúc mừng
+祝贺/祝賀 zhùhè: chúc hạ, chúc mừng
+恭贺/恭賀 gōnghè: cung hạ, kính mừng
+庆贺/慶賀 qìnghè: khánh hạ, mừng
+事实/事實 shìshí: sự thật
+实情/實情 shíqíng: thực tình, tình hình thực tế
+真才实学/真才實學 zhēncái shíxué: chân tài thực học, có tài và học thực sự
+老实/老實 lǎoshi: lão thực, thật thà
+殷实/殷實 yīnshí: ân thực, giàu có sung túc
+本质/本質 běnzhì: bản chất
+质量/質量 zhìliàng: chất lượng
+资质/資質 zīzhì: tư chất
+田 tián: điền, ruộng
+田土 tiántǔ: điền thổ, ruộng đất
+公田 gōngtián: công điền, ruộng công của quốc gia
+恩田 ēntián: ân điền, ruộng phước (Phật giáo: chỉ việc phụng dưỡng cha mẹ)
+自由 zìyóu: tự do
+由北到西 yóu běi dào xī: từ Bắc đến Tây
+畺/疆 jiāng: cương, ranh giới đất đai (畺: hai chữ 田 ngăn bởi ba nét ngang)
+思 sī: tư, suy nghĩ | nhớ
+相思 xiāngsī: tương tư, nhớ nhau
+思亲/思親 sīqīn: tư thân, nhớ cha mẹ
+三思而后行/三思而後行 sān sī ér hòu xíng: tam tư nhi hậu hành, suy nghĩ ba lần rồi mới làm
+学而不思则罔/學而不思則罔 xué ér bù sī zé wǎng: học mà không suy nghĩ thì mờ tối
+思而不学则殆/思而不學則殆 sī ér bù xué zé dài: suy nghĩ mà không học thì nguy hại
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
