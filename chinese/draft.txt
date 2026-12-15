@@ -1,52 +1,101 @@
-tình, tình cảm
-thân tình, tình thân
-hữu tình, tình bạn
-tình báo
-tiểu thời, giờ (khoảng thời gian)
-mỹ, đẹp
-mỹ nữ, người đẹp
-hoàn mỹ, hoàn hảo
-mỹ nguyên, đô la Mỹ
-dĩ thượng, trở lên
-dĩ hạ, trở xuống
-tuế, năm, tuổi
-mậu, thiên can thứ 5
-tuất, địa chi thứ 11
-thiên can
-hiệu, trường học
-tư, vốn
-cách, cách thức
-tính cách
-ngô, ta, tôi (Hán cổ)
-khuếch, khuếch đại
-khuếch đại
-trương, mở ra, trương ra
-khuếch trương, mở rộng
-tu, cần phải
-tất tu, bắt buộc
-cấp, cho, cung cấp
-thực, thật
-kỳ thực, thực ra
-tường, tấm gỗ
-tráng, cường tráng
-cường tráng
-trang, trang phục
-phục trang, trang phục
-bổ, bổ sung
-bổ khóa, học bù
-đảm, đảm nhận
-đảm nhiệm, đảm nhiệm chức vụ
-đương, đảm đương
-đương nhiên
-đương thời, lúc đó
-đảm đương
-tống, gửi, tiễn
-dị, khác biệt
-sai, sai lệch
-sai dị, sự khác biệt
-văn hóa sai dị, khác biệt văn hóa
-điếu, treo
-thường, thông thường
-dị thường, bất thường
-vô, nghẹn
-ký, đã
+chính xác zhèngquè
+ưu sầu, buồn rầu yōuchóu
+trư tử, lợn con chūzǐ
+quân sự jūnshì
+nhất song hài, một đôi giày yìzhuāngxié
+nghi vấn yíwèn
+bỉnh, cầm, nắm bǐng 
+tuệ tinh, sao chổi huìxīng
+trùng phùng, gặp lại chóngféng
+bế môn, đóng cửa bìmén
+năng lực nénglì
+tồn tại cúnzài
+chân tâm, thật lòng zhēnxīn
+giá, lấy chồng jià
+oanh động, gây chấn động hōngdòng
+phụ mẫu, cha mẹ fùmǔ
+tích, chẻ, tách xī
+ưu tiên yōuxiān
+quân tử jūnzǐ
+chỉ hữu, chỉ có chǐyǒu
+chính thức zhèngshì
+sỉ nhục chǐrǔ
+mã xa, xe ngựa mǎchē
+ân, ơn ēn
+khả nghi, đáng ngờ kěyí
+tiêu, tiêu tan xiāo
+song phương, hai bên shuāngfāng
+tài năng cáinéng
+chích, con (lượng từ) zhī
+trọng bệnh, bệnh nặng zhòngbìng
+trí tuệ zhìhuì
+bán cân bát lạng, ngang nhau bànjīnbāliǎng
+thân, thân thiết (phồn thể) qīn
+quân đội jūnduì
+đề, đề bài tí
+nhiếp, thì thầm niè
+xuất giá, đi lấy chồng chūjià
+chân, thật zhēn
+kiêm nhiệm jiānrèn
+tử, con non zǐ
+ưu điểm yōudiǎn
+tranh thủ, cố gắng lấy được zhēngqǔ
+phùng, gặp gỡ féng
+chính thường, bình thường zhēngcháng
+nhục, nhục nhã rǔ
+lý trí lǐzhì
+xa, xe chē
+tuệ, thông minh huì
+bất năng, không thể bùnéng
+tiêu đề biāotí
+song thân, cha mẹ (văn viết) shuāngqīn
+trảm thủ, chém đầu zhǎnshǒu
+ưu, giỏi, xuất sắc yōu
+tương phùng, gặp gỡ nhau xiāngféng
+chính môn, cổng chính zhèngmén
+tồn, tồn tại cún
+huệ, ân huệ, lợi ích
+thú, lấy vợ
+cầu đội, đội bóng
+chân lý
+kiêm, đồng thời
+xinh tồn
+quan bế, đóng, tắt
+doãn, cai quản, họ Doãn
+tranh, tranh giành
+năng, có thể
+chân tướng, sự thật của sự việc
+quân chủ, vua
+oai, nghiêng, lệch, siêu vẹo
+ân huệ
+nhất chích miêu, một con mèo
+trùng, lặp lại (âm khác của 重 zhòng)
+phân tích
+vô sỉ, không biết xấu hổ
+song, đôi, cặp
+quân, quân đội
+chân chính, thực sự
+tài, tài năng
+thần, thìn, địa chi thứ 5
+ưu huệ, ưu đãi
+mã, ngựa
+nghi, nghi ngờ
+tuệ, cái chổi
+giá thú, cưới gả
+khả năng, có thể
+chính trực
+oanh, ầm ầm
+nhân tài
+sỉ, xấu hổ
+phùng, gặp gỡ
+trí, trí tuệ
+bế, đóng
+quân, vua
+thủ tiêu, hủy bỏ
+ưu, lo lắng, buồn phiền
+đội
+trảm, chém
+tiếu, giống
+bản năng
+chính, ngay thẳng
+vấn đề, câu hỏi

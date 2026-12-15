@@ -1751,12 +1751,12 @@ chǒu: xấu
 猪仔 zhūzǎi: trư tử, lợn con
 存 cún: tồn, tồn tại
 存在 cúnzài: tồn tại
-生存 shēngcún: xinh tồn
+生存 shēngcún: sinh tồn
 只/隻 zhī: chích, con (lượng từ)
 只有 zhǐyǒu: chỉ hữu, chỉ có
-一只猫 yī zhǐ māo: nhất chích miêu, một con mèo
+一只猫 yì zhī māo: nhất chích miêu, một con mèo
 双 shuāng: song, đôi, cặp
-一双鞋 yīshuāng xié: nhất song hài, một đôi giày
+一双鞋 yìshuāng xié: nhất song hài, một đôi giày
 双方 shuāngfāng: song phương, hai bên
 親 qīn: thân, thân thiết (phồn thể)
 双亲 shuāngqīn: song thân, cha mẹ (văn viết)
@@ -1807,7 +1807,7 @@ chǒu: xấu
 马/馬 mǎ: mã, ngựa
 马车/馬車 mǎchē: mã xa, xe ngựa
 重 chóng: trùng, lặp lại (âm khác của 重 zhòng)
-重病 zhòngbìng: trọng bệnh, bệnh nặng ___
+重病 zhòngbìng: trọng bệnh, bệnh nặng 
 夆 féng: phùng, gặp gỡ
 逢 féng: phùng, gặp gỡ
 相逢 xiāngféng: tương phùng, gặp gỡ nhau
@@ -1819,7 +1819,7 @@ chǒu: xấu
 队 duì: đội
 球队 qiúduì: cầu đội, đội bóng
 军队/軍隊 jūnduì: quân đội
-半斤八两: bán cân bát lạng, ngang nhau
+半斤八两 bànjīn bāliǎng: bán cân bát lạng, ngang nhau
 斩/斬 zhǎn: trảm, chém
 斩首/斬首 zhǎnshǒu: trảm thủ, chém đầu
 析 xī: tích, chẻ, tách
@@ -1848,7 +1848,8 @@ chǒu: xấu
 题/題 tí: đề, đề bài
 问题 wèntí: vấn đề, câu hỏi
 标题 biāotí: tiêu đề
-___
+
+16/12/2026
 咨/諮 zī: tư, hỏi ý kiến, tham vấn
 咨询/諮詢 zīxún: tư vấn
 体
