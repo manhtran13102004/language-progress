@@ -2101,15 +2101,113 @@ chǒu: xấu
 学而不思则罔/學而不思則罔 xué ér bù sī zé wǎng: học mà không suy nghĩ thì mờ tối
 思而不学则殆/思而不學則殆 sī ér bù xué zé dài: suy nghĩ mà không học thì nguy hại
 khai trương
-
-
-
-
-
-
-
-
-
+部
+部分補正
+択
+選択
+録
+提出の記録
+提
+思 sì/sāi: tứ, ý nghĩ (đọc sì trong 诗思/文思) | sāi: (đọc trong 于思)
+诗思 shīsì: thi tứ, ý thơ
+文思 wénsì: văn tứ, mạch văn, ý văn
+于思 yúsāi: vu tai, râu ria rậm rạp
+男女 nánnǚ: nam nữ, đàn ông và đàn bà
+男人 nánrén: nam nhân, đàn ông
+长男/長男 zhǎngnán: trưởng nam, con trai đầu
+次男 cìnán: thứ nam, con trai thứ
+奋/奮 fèn: phấn, hăng hái, ra sức
+兴奋/興奮 xīngfèn: hưng phấn, phấn khích
+振奋 zhènfèn: chấn phấn, phấn chấn
+奋斗/奮鬥 fèndòu: phấn đấu
+奋起/奮起 fènqǐ: phấn khởi, vùng lên
+畐 fú: phúc, bình rượu đầy
+福 fú: phúc, phước lành
+富 fù: phú, giàu có
+富户/富戶 fùhù: phú hộ, nhà giàu
+富贵/富貴 fùguì: phú quý, giàu sang
+土 tǔ: thổ, đất
+水土 shuǐtǔ: thủy thổ, đất đai và khí hậu
+动土/動土 dòngtǔ: động thổ, bắt đầu xây dựng
+风土/風土 fēngtǔ: phong thổ, khí hậu và phong tục địa phương
+正在 zhèngzài: chính tại, đang
+所在 suǒzài: sở tại, nơi chốn
+在家 zàijiā: tại gia, ở nhà
+意在言外 yì zài yán wài: ý tại ngôn ngoại, ý nằm ngoài lời nói
+存亡 cúnwáng: tồn vong, còn và mất
+生死存亡 shēngsǐ cúnwáng: sinh tử tồn vong, sống chết còn mất
+里 lǐ: lý, làng | dặm (500m) | (giản thể còn dùng thay 裡: bên trong)
+里长/里長 lǐzhǎng: lý trưởng, người đứng đầu làng
+乡里/鄉里 xiānglǐ: hương lý, làng xóm
+邻里/鄰里 línlǐ: lân lý, hàng xóm láng giềng
+千里 qiānlǐ: thiên lý, nghìn dặm
+千里马/千里馬 qiānlǐmǎ: thiên lý mã, ngựa tốt
+公里 gōnglǐ: công lý, ki-lô-mét
+埋 mái: mai, chôn, vùi, che lấp
+隐姓埋名/隱姓埋名 yǐnxìng máimíng: ẩn danh, giấu tên họ
+埋伏 máifú: mai phục
+埋葬 máizàng: mai táng, chôn cất
+埋没/埋沒 máimò: mai một, bị vùi lấp
+坐禅/坐禪 zuòchán: tọa thiền, ngồi thiền
+面壁 miànbì: diện bích, quay mặt vào tường
+上座 shàngzuò: thượng tọa, ghế trên (cũng là danh xưng nhà sư)
+圻 qí: kỳ, bờ cõi, biên giới (Bắc Kỳ/Trung Kỳ/Nam Kỳ: 北圻/中圻/南圻)
+灶/竈 zào: táo, bếp
+灶君/竈君 zàojūn: táo quân, thần bếp
+金 jīn: kim, vàng, kim loại
+五金 wǔjīn: ngũ kim, 5 loại kim loại (vàng, bạc, đồng, sắt, thiếc)
+黄金/黃金 huángjīn: hoàng kim, vàng
+金言 jīnyán: kim ngôn, lời vàng ngọc
+千金一笑 qiānjīn yíxiào: thiên kim nhất tiếu, một nụ cười đáng nghìn vàng
+堂 táng: đường, nhà lớn, sảnh
+讲堂/講堂 jiǎngtáng: giảng đường
+学堂/學堂 xuétáng: học đường, trường học
+祠堂 cítáng: từ đường, nhà thờ tổ tiên
+天堂 tiāntáng: thiên đường
+不可 bùkě: bất khả, không thể
+不久 bùjiǔ: bất cửu, không lâu
+不变/不變 bùbiàn: bất biến, không thay đổi
+不均 bùjūn: bất quân, không đều, không công bằng
+否 fǒu: phủ, không, phủ nhận
+否 pǐ: bĩ, xấu, bế tắc (tên một quẻ trong Kinh Dịch)
+否认/否認 fǒurèn: phủ nhận
+否定 fǒudìng: phủ định
+否则/否則 fǒuzé: phủ tắc, nếu không thì
+否极泰来/否極泰來 pǐjí tàilái: bĩ cực thái lai, hết xấu đến tốt
+玉杯 yùbēi: ngọc bôi, chén ngọc
+茶杯 chábēi: trà bôi, chén trà
+交杯 jiāobēi: giao bôi, trao chén rượu (lễ cưới)
+觅/覓 mì: mịch, tìm kiếm
+寻觅/尋覓 xúnmì: tầm mịch, tìm kiếm
+觅食/覓食 mìshí: mịch thực, kiếm ăn
+屯 tún: đồn, tụ tập, đóng quân | zhūn: khó khăn
+屯集 túnjí: đồn tập, tụ tập
+屯兵 túnbīng: đồn binh, đóng quân
+屯田 túntián: đồn điền
+屯粮/屯糧 túnliáng: đồn lương, tích trữ lương thực
+日出 rìchū: nhật xuất, mặt trời mọc
+出仕 chūshì: xuất sĩ, ra làm quan
+出行 chūxíng: xuất hành, đi ra ngoài
+生长/生長 shēngzhǎng: sinh trưởng, sinh ra và lớn lên
+生死 shēngsǐ: sinh tử, sống và chết
+更生 gēngshēng: canh sinh, sống lại, tái sinh
+本性 běnxìng: bản tính
+天性 tiānxìng: thiên tính, tính trời cho
+个性/個性 gèxìng: cá tính
+女性 nǚxìng: nữ tính, phụ nữ
+姓 xìng: tính, họ
+姓名 xìngmíng: tính danh, họ tên
+姓氏 xìngshì: tính thị, họ
+国姓/國姓 guóxìng: quốc tính, họ của vua
+百姓 bǎixìng: bách tính, trăm họ, dân chúng
+苏/蘇 sū: tô, sống lại
+苏醒/蘇醒 sūxǐng: tô tỉnh, tỉnh lại
+复苏/復蘇 fùsū: phục tô, hồi phục
+死而复苏/死而復蘇 sǐ ér fùsū: tử nhi phục tô, tưởng chết mà sống lại
+提
+権限
+待
+審査
 
 
 
