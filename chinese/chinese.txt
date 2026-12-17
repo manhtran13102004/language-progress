@@ -1849,21 +1849,43 @@ chǒu: xấu
 问题 wèntí: vấn đề, câu hỏi
 标题 biāotí: tiêu đề
 
-16/12/2026
+17/12/2026
 咨/諮 zī: tư, hỏi ý kiến, tham vấn
-咨询/諮詢 zīxún: tư vấn
-体
-租
-龙
-句
-一只狗 yīzhígǒu: nhất chỉ cẩu, một con chó
+询 xún: tuân, hỏi ý kiến
+询问 xúnwèn: tuân vấn, hỏi han
+咨询/諮詢 zīxún: tư tuân, tư vấn
+体 tǐ: thể, thân thể
+体力 tǐlì: thể lực
+体质 tǐzhì: thể chất
+个/個 gè/ge: cá, lượng từ chung, cá nhân
+个人 gèrén: cá nhân
+个性 gèxìng: cá tính
+个体 gètǐ: cá thể
+句 jù: cú, câu nói, câu văn
+句子 jùzi: cú tử, câu văn
+句号 jùhào: cú hiệu, dấu chấm câu
+一只狗 yīzhīgǒu: nhất chỉ cẩu, một con chó
 三角 sānjiǎo: tam giác
-提
-送
-待
-審
-査
-審査中
+提 tí: đề, nâng lên, đề xuất
+提高 tígāo: đề cao, nâng cao
+提出 tíchū: đề xuất
+提问 tíwèn: đề vấn, đặt câu hỏi
+话 huà: thoại, lời nói
+说话 shuōhuà: thuyết thoại, nói chuyện
+对话 duìhuà: đối thoại
+词 cí: từ, từ ngữ
+词语 cíyǔ: từ ngữ
+词性 cíxìng: từ tính, từ loại
+待 dài: đãi, đợi, đối xử
+对待 duìdài: đối đãi
+优待 yōudài: ưu đãi, được đối xử tốt hơn bình thường
+审/審 shěn: thẩm, xem xét kỹ
+审问 shěnwèn: thẩm vấn
+查/査 chá: tra, kiểm tra
+查询 cháxún: tra tuân, tra cứu, truy vấn
+查看 chákàn: tra khán, xem (kiểm tra)
+审查 shěnchá: thẩm tra
+捗
 進捗
 差戻し
 上長確認待ち
@@ -2211,3 +2233,110 @@ khai trương
 起床
 鸡蛋
 高兴
+手続終了
+刍/芻 chú: sô, cắt cỏ, cỏ cho gia súc ăn
+刍狗/芻狗 chúgǒu: sô cẩu, chó rơm (cúng xong vứt đi, chỉ vật tầm thường vô dụng)
+天地不仁，以万物为刍狗/天地不仁，以萬物為芻狗 tiāndì bùrén, yǐ wànwù wéi chúgǒu: trời đất bất nhân, coi vạn vật như chó rơm (Đạo Đức Kinh)
+刍牧/芻牧 chúmù: sô mục, cắt cỏ chăn nuôi súc vật
+刍言/芻言 chúyán: sô ngôn, lời nói quê mùa
+苗 miáo: miêu, mầm non, cây mạ | động vật mới sinh
+禾苗 hémiáo: hòa miêu, lúa non
+稻苗 dàomiáo: đạo miêu, mạ non
+鱼苗/魚苗 yúmiáo: ngư miêu, cá giống
+猪苗/豬苗 zhūmiáo: trư miêu, lợn con mới sinh
+芜/蕪 wú: vu, cỏ mọc um tùm, bỏ hoang, lộn xộn
+荒芜/荒蕪 huāngwú: hoang vu
+芜城/蕪城 wúchéng: vu thành, thành bỏ hoang
+文词芜杂/文詞蕪雜 wéncí wúzá: văn từ vu tạp, lời văn lộn xộn
+蕊 ruǐ: nhị/nhụy, nhị hoa
+花蕊 huāruǐ: hoa nhị, nhị hoa
+雄蕊 xióngruǐ: hùng nhị, nhị đực
+雌蕊 círuǐ: thư nhị, nhị cái (nhụy hoa)
+蕙 huì: huệ, hoa huệ
+蕙质兰心/蕙質蘭心 huìzhì lánxīn: huệ chất lan tâm, chất huệ lòng lan (chỉ người cao nhã, thanh khiết)
+芝焚蕙叹/芝焚蕙歎 zhīfén huìtàn: chi phần huệ thán, cỏ chi bị đốt cỏ huệ than thở (thương xót đồng loại)
+卉 huì: hủy, cây cỏ, hoa cỏ nói chung
+花卉 huāhuì: hoa hủy, hoa cỏ nói chung
+奇花异卉/奇花異卉 qíhuā yìhuì: kỳ hoa dị hủy, hoa cỏ kỳ lạ
+花卉店 huāhuì diàn: hoa hủy điếm, tiệm bán hoa
+山川溪谷土地所生卉木丛林/山川谿谷土地所生卉木叢林 shānchuān xīgǔ tǔdì suǒ shēng huìmù cónglín: cỏ cây rừng rậm sinh ra từ núi sông, khe hang, mặt đất (Kinh Pháp Hoa)
+奔 bēn: bôn, chạy gấp, chạy trốn
+奔波 bēnbō: bôn ba, vất vả ngược xuôi
+奔走 bēnzǒu: bôn tẩu, chạy nhanh, chạy trốn
+奔驰/奔馳 bēnchí: bôn trì, rong ruổi
+奔趋/奔趨 bēnqū: bôn xu, hăm hở làm vì sợ thua người
+立 lì: lập, đứng
+立正 lìzhèng: lập chính, đứng nghiêm
+独立/獨立 dúlì: độc lập
+三十而立 sānshí ér lì: tam thập nhi lập, 30 tuổi thì tự lập
+造天立地 zàotiān lìdì: tạo thiên lập địa, tạo dựng trời đất
+地位 dìwèi: địa vị, chỗ đứng trong xã hội
+爵位 juéwèi: tước vị, chức tước vua ban
+各位 gèwèi: các vị, các ông các bà
+并/並 bìng: tịnh, cùng nhau
+并进/並進 bìngjìn: tịnh tiến, cùng nhau tiến lên
+并行/並行 bìngxíng: tịnh hành, cùng đi, cùng thực hiện
+并立/並立 bìnglì: tịnh lập, cùng đứng ngang nhau, cùng tồn tại
+并入/並入 bìngrù: tịnh nhập, sáp nhập
+辛 xīn: tân, cay đắng, vất vả
+新春 xīnchūn: tân xuân, mùa xuân mới, đầu năm âm lịch
+新衣 xīnyī: tân y, áo mới
+更新 gēngxīn: canh tân, đổi mới, cập nhật
+改过自新/改過自新 gǎiguò zìxīn: cải quá tự tân, sửa lỗi để tự đổi mới
+木鱼/木魚 mùyú: mộc ngư, cái mõ
+枯鱼/枯魚 kūyú: khô ngư, cá khô
+金鱼/金魚 jīnyú: kim ngư, cá vàng
+鲸鱼/鯨魚 jīngyú: kình ngư, cá voi
+鲁/魯 lǔ: lỗ, ngu độn, thô lỗ
+粗鲁/粗魯 cūlǔ: thô lỗ
+鲁莽/魯莽 lǔmǎng: lỗ mãng, cẩu thả, hấp tấp
+古鲁/古魯 gǔlǔ: cổ lỗ, thô lỗ và cũ kỹ (nghĩa Hán Việt)
+恶鸟/惡鳥 èniǎo: ác điểu, chim dữ
+玄鸟/玄鳥 xuánniǎo: huyền điểu, chim én
+飞鸟/飛鳥 fēiniǎo: phi điểu, chim đang bay
+百声鸟/百聲鳥 bǎishēngniǎo: bách thanh điểu, chim khướu
+乌/烏 wū: ô, con quạ, màu đen
+金乌/金烏 jīnwū: kim ô, quạ vàng (chỉ mặt trời)
+乌云/烏雲 wūyún: ô vân, mây đen
+乌发/烏髮 wūfà: ô phát, tóc đen
+乌乎/烏乎 wūhū: ô hô, than ôi
+鸣/鳴 míng: minh, (chim) hót, kêu, vang
+鸟鸣/鳥鳴 niǎomíng: điểu minh, chim hót
+雷鸣/雷鳴 léimíng: lôi minh, sấm vang
+鸣锣/鳴鑼 míngluó: minh la, đánh cái la, gõ chiêng
+钟鸣鼎食/鐘鳴鼎食 zhōngmíng dǐngshí: chung minh đỉnh thực, đánh chuông bày vạc mà ăn (chỉ đời sống xa hoa)
+狗马/狗馬 gǒumǎ: cẩu mã, chó ngựa (chỉ bề tôi trung thành)
+骑马/騎馬 qímǎ: kỵ mã, cưỡi ngựa
+车马/車馬 chēmǎ: xa mã, xe và ngựa (chỉ cuộc sống quyền quý)
+牛头马面/牛頭馬面 niútóu mǎmiàn: ngưu đầu mã diện, đầu trâu mặt ngựa
+驭/馭 yù: ngự, cầm cương, điều khiển, chế ngự
+驾驭马车/駕馭馬車 jiàyù mǎchē: giá ngự mã xa, đánh xe ngựa
+驭下/馭下 yùxià: ngự hạ, chế ngự người dưới
+衣 yì: ý, mặc áo (âm khác của 衣 yī)
+衣装/衣裝 yīzhuāng: y trang, quần áo, hành lý
+锦衣/錦衣 jǐnyī: cẩm y, áo gấm
+布衣 bùyī: bố y, áo vải (chỉ người dân thường)
+白衣 báiyī: bạch y, áo trắng (chỉ người không có công danh)
+解衣衣人 jiěyī yìrén: giải y ý nhân, cởi áo mình mặc cho người khác
+衣锦夜行/衣錦夜行 yìjǐn yèxíng: ý cẩm dạ hành, mặc áo gấm đi đêm (có cái tốt đẹp mà không ai biết)
+依 yī: y, dựa vào, nghe theo
+依然 yīrán: y nhiên, vẫn như cũ
+准依/準依 zhǔnyī: chuẩn y, bằng lòng cho đúng như lời xin
+皈依 guīyī: quy y, quy thuận theo (đạo Phật)
+表扬/表揚 biǎoyáng: biểu dương, khen ngợi
+表达/表達 biǎodá: biểu đạt, diễn đạt
+表现/表現 biǎoxiàn: biểu hiện, thể hiện
+表露 biǎolù: biểu lộ, bày ra ngoài
+哀 āi: ai, thương xót, đau buồn
+悲哀 bēi'āi: bi ai, buồn thảm
+哀感 āigǎn: ai cảm, cảm thấy buồn rầu thương xót
+哀矜 āijīn: ai căng, thương xót
+裹 guǒ: khỏa, bọc, gói, quấn quanh
+包裹 bāoguǒ: bao khỏa, gói bọc lại, bưu kiện
+药裹/藥裹 yàoguǒ: dược khỏa, bao thuốc
+裹伤口/裹傷口 guǒ shāngkǒu: khỏa thương khẩu, băng bó vết thương
+裹足 guǒzú: khỏa túc, bó chân, chùn chân không bước tới
+裸 luǒ: lõa/khỏa, để trần, lộ ra
+裸身 luǒshēn: khỏa thân
+裸露 luǒlù: khỏa lộ, để trần, phơi ra
+裸体/裸體 luǒtǐ: khỏa thể, thân thể trần truồng
