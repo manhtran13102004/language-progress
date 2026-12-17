@@ -28,14 +28,16 @@
 **Câu hỏi:**
 
 1. (2đ) Hôm đó là thứ mấy? Thời tiết thế nào? Nhiệt độ bao nhiêu? 上个星期六，
-2. (2đ) Buổi sáng "tôi" làm những việc gì? Chạy bộ bao lâu?
-3. (2đ) Vì sao "tôi" không bơi?
+2. (2đ) Buổi sáng "tôi" làm những việc gì? Chạy bộ bao lâu? 跑步，吃饭。跑步四十分钟。
+3. (2đ) Vì sao "tôi" không bơi?我没有游泳衣。
 4. (2đ) Đúng hay sai?
-   a. 妹妹在水里游泳。
-   b. 他们坐出租车去海边。
-   c. 火锅一共三百十五块。
-   d. 晚上"我"很累，不高兴。
-5. (2đ) Câu 我们家的人都太喜欢吃火锅了 dùng cấu trúc nào đã học? Dịch câu này ra tiếng Việt.
+   a. 妹妹在水里游泳。S
+   b. 他们坐出租车去海边。D
+   c. 火锅一共三百十五块。D
+   d. 晚上"我"很累，不高兴。S
+5. (2đ) Câu 我们家的人都太喜欢吃火锅了 dùng cấu trúc nào đã học? Dịch câu này ra tiếng Việt. 
+-> 2 cấu trúc : A + 的 + B (B của A) và 太 ...了( ...quá)
+cả nhà mình đều thích ăn lẩu nhỉ.
 
 ---
 
@@ -55,12 +57,12 @@
 
 **Câu hỏi:**
 
-1. (2đ) Vì sao tiểu Vương bị ốm? Chép lại câu trong bài nói về nguyên nhân.
-2. (2đ) Bác sĩ nói tiểu Vương bị bệnh gì? Phải nằm viện bao lâu? Mỗi ngày uống thuốc mấy lần?
-3. (2đ) Đồng nghiệp mua gì khi đến thăm?
-4. (2đ) Bác sĩ cấm tiểu Vương làm hai việc gì?
-5. (2đ) Trong bài, 还 xuất hiện 2 lần (还是早上五点去外面跑步、还没好). Mỗi lần nghĩa là gì?
-6. (2đ) Bây giờ tiểu Vương đã thay đổi thế nào?
+1. (2đ) Vì sao tiểu Vương bị ốm? Chép lại câu trong bài nói về nguyên nhân. 天气很累但是外面跑步。（上个月，天气变冷了，可是小王还是早上五点去外面跑步。）
+2. (2đ) Bác sĩ nói tiểu Vương bị bệnh gì? Phải nằm viện bao lâu? Mỗi ngày uống thuốc mấy lần? 气管炎。一个星期。
+3. (2đ) Đồng nghiệp mua gì khi đến thăm? 一些水果和花。
+4. (2đ) Bác sĩ cấm tiểu Vương làm hai việc gì? 吃火锅和喝酒。
+5. (2đ) Trong bài, 还 xuất hiện 2 lần (还是早上五点去外面跑步、还没好). Mỗi lần nghĩa là gì? lần 1 là vẫn, lần 2 là vẫn chưa
+6. (2đ) Bây giờ tiểu Vương đã thay đổi thế nào? 很注意身体，天冷的时候不去外面跑不，去健身房跑步。
 
 ---
 
@@ -84,13 +86,16 @@
 
 **Câu hỏi:**
 
-1. (2đ) Họ đổi bao nhiêu tiền, đổi ở đâu?
-2. (2đ) Họ đến Bắc Kinh lúc mấy giờ? Đi từ ga tàu về khách sạn bằng gì?
-3. (2đ) Câu 你们是从哪里来的？ dùng cấu trúc 是……的. Cấu trúc này nhấn mạnh điều gì?
-4. (2đ) Vì sao họ ở bảo tàng 3 tiếng mà vẫn chưa xem hết?
-5. (2đ) Bữa trưa ăn gì, hết bao nhiêu tiền?
-6. (2đ) Cô bạn gái nói "ngày mai mua ít thôi", nhưng sau đó làm gì? Chữ 又 ở đây nghĩa là gì?
-7. (2đ) Tìm trong bài 2 từ có chữ 照, và 2 từ có chữ 意 hoặc 觉. Giải nghĩa từng từ.
+1. (2đ) Họ đổi bao nhiêu tiền, đổi ở đâu? 一天美元换七天多块人民币，在银行。
+2. (2đ) Họ đến Bắc Kinh lúc mấy giờ? Đi từ ga tàu về khách sạn bằng gì? 到北京的时候是万桑酒店，从火车站坐出租车来酒店。
+3. (2đ) Câu 你们是从哪里来的？ dùng cấu trúc 是……的. Cấu trúc này nhấn mạnh điều gì? nhấn mạnh hành động xảy ra trong quá khứ
+4. (2đ) Vì sao họ ở bảo tàng 3 tiếng mà vẫn chưa xem hết? 因为博物馆很大，很多很老的东西。
+5. (2đ) Bữa trưa ăn gì, hết bao nhiêu tiền? 吃北京烤鸭，两个人一共四百多块钱。
+6. (2đ) Cô bạn gái nói "ngày mai mua ít thôi", nhưng sau đó làm gì? Chữ 又 ở đây nghĩa là gì? 一天以后，她又买了一个皮包和一些皮鞋. 又 là lại, vẫn
+7. (2đ) Tìm trong bài 2 từ có chữ 照, và 2 từ có chữ 意 hoặc 觉. Giải nghĩa từng từ. 
+照 1 là chụp(động từ), 照片 là ảnh chụp (danh từ)
+意义 là ý nghĩa, 觉得 là cảm thấy
+
 
 ---
 
@@ -116,13 +121,13 @@
 
 **Câu hỏi:**
 
-1. (2đ) Công ty của "tôi" làm nghiệp vụ gì? Dự án mới là gì?
-2. (3đ) Bên đối tác đưa ra mấy tiêu chuẩn? Liệt kê (列举) từng cái.
-3. (2đ) Tiểu Lý đề nghị gì? Kết quả ra sao?
-4. (2đ) Nếu sau 2 tháng vẫn chưa xong thì chuyện gì xảy ra? Căn cứ vào đâu?
-5. (2đ) Giám đốc chia nhóm thế nào? Mỗi nhóm làm gì? Thứ mấy phải báo cáo?
-6. (2đ) Câu 我被选为第二组的组长 là câu chủ động hay bị động? Dịch ra tiếng Việt. Chữ 长 trong 组长 đọc là gì? (So với 长 trong 很长.)
-7. (3đ) Ghép từ ở cột A với nghĩa ở cột B (đều có trong bài):
+1. (2đ) Công ty của "tôi" làm nghiệp vụ gì? Dự án mới là gì? 我的公司的业务是网站设计。新项目是给银行设计新网站。
+2. (3đ) Bên đối tác đưa ra mấy tiêu chuẩn? Liệt kê (列举) từng cái. 对方的标准有三个：第一个 -安全，第二个-使用容易，第三个：之可以使用蓝色和白色。
+3. (2đ) Tiểu Lý đề nghị gì? Kết quả ra sao? 效力享有多时间。结果是不同意。
+4. (2đ) Nếu sau 2 tháng vẫn chưa xong thì chuyện gì xảy ra? Căn cứ vào đâu? 公司要付多钱。根据在契约。
+5. (2đ) Giám đốc chia nhóm thế nào? Mỗi nhóm làm gì? Thứ mấy phải báo cáo? 经理分成两个组。第一组设计，第二组做安全。每星期五要报告。
+6. (2đ) Câu 我被选为第二组的组长 là câu chủ động hay bị động? Dịch ra tiếng Việt. Chữ 长 trong 组长 đọc là gì? (So với 长 trong 很长.) => Là câu bị động. Dịch: Tôi được tuyển làm tổ trưởng tổ thứ hai. Chữ đó đọc là chang3. nghĩa là trưởng != với trường (dài)
+7. (3đ) Ghép từ ở cột A với nghĩa ở cột B (đều có trong bài): 1c. 2d. 3a. 4f. 5b. 6e.
 
 | A | B |
 |---|---|
