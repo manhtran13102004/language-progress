@@ -27,7 +27,7 @@
 
 **Câu hỏi:**
 
-1. (2đ) Hôm đó là thứ mấy? Thời tiết thế nào? Nhiệt độ bao nhiêu?
+1. (2đ) Hôm đó là thứ mấy? Thời tiết thế nào? Nhiệt độ bao nhiêu? 上个星期六，
 2. (2đ) Buổi sáng "tôi" làm những việc gì? Chạy bộ bao lâu?
 3. (2đ) Vì sao "tôi" không bơi?
 4. (2đ) Đúng hay sai?
