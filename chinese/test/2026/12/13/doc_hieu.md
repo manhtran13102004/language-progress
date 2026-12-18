@@ -164,13 +164,13 @@ cả nhà mình đều thích ăn lẩu nhỉ.
 
 **Câu hỏi:**
 
-1. (2đ) Đơn xin phải nộp trước lúc nào? Hai thông tin nào trên đơn bắt buộc phải chính xác?
-2. (2đ) Công ty mua bảo hiểm gì cho nhân viên? Nhân viên phải làm gì?
-3. (2đ) Lần đầu dùng máy tính phải làm gì? Có được nói mật khẩu cho người khác không?
-4. (2đ) Muốn đổi chỗ ngồi thì phải làm gì?
-5. (2đ) Giờ làm việc và giờ nghỉ trưa là mấy giờ? Đi muộn bao nhiêu lần thì phải báo lý do với giám đốc?
-6. (2đ) Nếu có thắc mắc, có thể làm gì? (nêu 2 cách)
-7. (2đ) Trong bài, 一览 và 参照 nghĩa là gì? Tìm thêm 2 từ trong bài cũng dùng trong tiếng Nhật.
+1. (2đ) Đơn xin phải nộp trước lúc nào? Hai thông tin nào trên đơn bắt buộc phải chính xác? 第一天中午十二点以前，名称和电话号码。
+2. (2đ) Công ty mua bảo hiểm gì cho nhân viên? Nhân viên phải làm gì? 保险和养老保险。要确认保险的内容。
+3. (2đ) Lần đầu dùng máy tính phải làm gì? Có được nói mật khẩu cho người khác không? 第一次使用电脑要设置密码，不可以告诉别人。
+4. (2đ) Muốn đổi chỗ ngồi thì phải làm gì?向经理申请。
+5. (2đ) Giờ làm việc và giờ nghỉ trưa là mấy giờ? Đi muộn bao nhiêu lần thì phải báo lý do với giám đốc? 休息时间是中午十二点到一点。三次以上。
+6. (2đ) Nếu có thắc mắc, có thể làm gì? (nêu 2 cách) 参照公司的网站还是给人事打电话。
+7. (2đ) Trong bài, 一览 và 参照 nghĩa là gì? Tìm thêm 2 từ trong bài cũng dùng trong tiếng Nhật. =>tổng quan và tham chiếu, đối chiếu. 人事,保险
 
 ---
 
