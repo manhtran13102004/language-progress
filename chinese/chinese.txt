@@ -1,5 +1,4 @@
 18/8/2026
-
 róngyì: dễ
 yīyuàn: bệnh viện
 yú: cá
@@ -98,7 +97,7 @@ yídìng + v: nhất định, chắc chắn làm gì
 bǎifēnzhī: phần trăm
 hé: và
 xiǎohái: trẻ con
-
+----------------------------------------------------------------
 20/8/2026
 yì bǎi: hundred
 块 kuài: khối, nhân dân tệ (văn nói)
@@ -191,7 +190,7 @@ diàn: electric
 sòng + sb: tiễn ai đó
 fángjiān: căn phòng
 địa điểm + shàng/xià/lǐ/wài (+ miàn): Trên/dưới/trong/ngoài địa điểm
-
+----------------------------------------------------------------
 22/8/2026
 xiànzài: now
 nàlǐ: ở đó
@@ -328,7 +327,7 @@ tóu: head
 mù: mắt (xuất hiện trong từ ghép)
 shíjiān: thời gian 
 méiyǒu shíjiān: không có thời gian
-
+----------------------------------------------------------------
 25/8/2026
 chē: xe
 yīfu: quần áo
@@ -395,10 +394,10 @@ huàn qián: đổi tiền
 huàn: đổi, thay
 wàibì: ngoại tệ
 zuò chūzūchē: đi taxi
-
+----------------------------------------------------------------
 26/8/2026
 dànshì: nhưng
-
+----------------------------------------------------------------
 28/8/2026
 dànshì: nhưng
 jiànshēn: tập thể dục, rèn luyện cơ thể
@@ -453,7 +452,7 @@ kěyǐ: có thể, được phép
 zhùyì: chú ý
 Měiguó dàshǐguǎn: đại sứ quán Mỹ
 shuàn: nhúng nhanh vào nước nóng
-
+----------------------------------------------------------------
 31/8/2026
 lǚyóu: du lịch
 yùndòng: vận động, chơi thể thao
@@ -589,7 +588,7 @@ shēngrì: sinh nhật
 gāoxìng: vui
 kuàilè: vui vẻ, hạnh phúc
 duì: đúng
-
+----------------------------------------------------------------
 4/9/2026
 chǒu: xấu
 人: radical human，person， people (rén)
@@ -717,7 +716,7 @@ chǒu: xấu
 卩:   radical seal (jié)
 士:   radical scholar (shì)
 勹:   radical embrace, wrap (bāo)
-
+----------------------------------------------------------------
 6/9/2026
 老板 lǎobǎn: lão bản, ông chủ
 外 wài: ngoại, bên ngoài
@@ -826,7 +825,7 @@ chǒu: xấu
 奶牛 nainiu: nãi ngưu, bò sữa
 嘴巴 zuǐba: chủy ba, mouth
 鼻子 bízi: tị tử, nose
-
+----------------------------------------------------------------
 24/11/2026
 您好 nínhǎo: nâm hảo, chào ông/bà (lễ phép)
 们 mēn: môn, nhiều người (thường đi với 我，你，他，。。。）
@@ -917,7 +916,7 @@ chǒu: xấu
 哪 nǎ: na, which
 色 sè: sắc, color
 灰 huī: hôi, xám, tro
-
+----------------------------------------------------------------
 25/11/2026
 喝 hē: hát, uống
 豆 dòu: đậu
@@ -951,7 +950,7 @@ chǒu: xấu
 页 yè: hiệt, trang
 颜 yán: nhan, nhan sắc
 颜色 yánsè: nhan sắc, màu sắc
-
+----------------------------------------------------------------
 26/11/2026
 重 zhòng: trọng, nặng
 动/動 dòng: động
@@ -977,7 +976,7 @@ chǒu: xấu
 怎 zěn: chẩm, thế nào
 为 wèi: vị, vì
 为什么 wèishénme: tại sao
-
+----------------------------------------------------------------
 27/11/2026
 取 qǔ: thủ, lấy, rút
 最 zuì: tối, nhất
@@ -1012,7 +1011,7 @@ chǒu: xấu
 间 jiān: gian, khoảng không gian
 中间 zhōngjiān: trung gian, ở giữa
 外 wài: ngoại, ngoài
-
+----------------------------------------------------------------
 28/11/2026
 其 qí: kỳ, ấy, đó
 站 zhàn: trạm
@@ -1085,7 +1084,7 @@ chǒu: xấu
 凶/㐫 xiōng: hung, hung ác
 脑 nǎo: não
 电脑 diànnǎo: điện não, máy tính
-
+----------------------------------------------------------------
 29/11/2026
 还 hái: hoàn, vẫn còn
 还是 háishì: hoàn thị, hay là | vẫn là
@@ -1157,7 +1156,7 @@ chǒu: xấu
 候 hòu: hậu, thời gian
 时候/時候 shíhou: thì hậu, lúc
 些 xiē: ta, ít ỏi, những 
-
+----------------------------------------------------------------
 01/12/2026
 夫 fū: phu, đàn ông
 匀/勻 yún: quân, đều đặn  
@@ -1196,7 +1195,7 @@ chǒu: xấu
 尃 fū: phu, phân tản
 博/愽 bó: bác, rộng
 博物馆 bówùguǎn: bác vật quán, bảo tàng
-
+----------------------------------------------------------------
 02/12/2026
 母 mǔ: mẫu, mẹ
 安 ān: an, an yên
@@ -1224,7 +1223,7 @@ chǒu: xấu
 医 yī: y, chữa bệnh
 医生 yīshēng: y sinh, bác sĩ
 洗 xǐ: tẩy, giặt
-
+----------------------------------------------------------------
 05/12/2026
 牢 láo: lao, nhà tù
 奸/姦 jiān: gian, gián trá, độc ác
@@ -1397,7 +1396,7 @@ chǒu: xấu
 名 míng: danh, tên
 区 qū: khu, vùng
 集 jí: tập, tập hợp
-
+----------------------------------------------------------------
 06/12/2026
 ...的时候: Khi...
 听到 tīngdào: thính đáo, nghe thấy 
@@ -1406,7 +1405,7 @@ chǒu: xấu
 反应 fǎnyìng: phản ứng
 网站 wǎngzhàn: võng trạm, trang web
 知识 zhīshi: tri thức, kiến thức
-
+----------------------------------------------------------------
 09/12/2026
 烟/煙 yān: yên, khói
 吕/呂 lǚ: lữ, họ Lữ
@@ -1461,7 +1460,7 @@ chǒu: xấu
 兴 xìng: hứng, hứng thú
 举/挙 jǔ: cử, giơ tay
 列举/列挙 lièjǔ: liệt cử, liệt kê
-
+----------------------------------------------------------------
 10/12/2026
 类/類 lèi: loại, loài
 人类 rénlèi: nhân loại, loài người
@@ -1581,7 +1580,7 @@ chǒu: xấu
 被告 bèigào: bị cáo
 皮包 píbāo: bì bao, túi da
 皮鞋 píxié: bì hài, giày da
-
+----------------------------------------------------------------
 11/12/2026
 志 zhì: chí, ý chí
 意志 yìzhì: ý chí
@@ -1621,7 +1620,7 @@ chǒu: xấu
 舌 shé: thiệt, lưỡi
 适/適 shì: thích, thích hợp
 适合 shìhé: thích hợp
-
+----------------------------------------------------------------
 13/12/2026
 要 yào: yếu, muốn, cần (mạnh hơn 想)
 已 yǐ: dĩ, đã
@@ -1691,7 +1690,7 @@ chǒu: xấu
 报告 bàogào: báo cáo 
 人生 rénshēng: nhân sinh, cuộc đời
 有时 yǒushí: hữu thời, thỉnh thoảng
-
+----------------------------------------------------------------
 14/12/2026
 情 qíng: tình, tình cảm
 亲情 qīnqíng: thân tình, tình thân
@@ -1745,7 +1744,7 @@ chǒu: xấu
 异常 yìcháng: dị thường, bất thường
 旡 jì: vô, nghẹn
 既 jì: ký, đã
-
+----------------------------------------------------------------
 15/12/2026
 仔 zǎi: tử, con non
 猪仔 zhūzǎi: trư tử, lợn con
@@ -1848,8 +1847,8 @@ chǒu: xấu
 题/題 tí: đề, đề bài
 问题 wèntí: vấn đề, câu hỏi
 标题 biāotí: tiêu đề
-
-17/12/2026
+----------------------------------------------------------------
+18/12/2026
 咨/諮 zī: tư, hỏi ý kiến, tham vấn
 询 xún: tuân, hỏi ý kiến
 询问 xúnwèn: tuân vấn, hỏi han
@@ -1858,7 +1857,7 @@ chǒu: xấu
 体力 tǐlì: thể lực
 体质 tǐzhì: thể chất
 个/個 gè/ge: cá, lượng từ chung, cá nhân
-个人 gèrén: cá nhân
+个人/個人 gèrén: cá nhân
 个性 gèxìng: cá tính
 个体 gètǐ: cá thể
 句 jù: cú, câu nói, câu văn
@@ -1884,31 +1883,87 @@ chǒu: xấu
 查/査 chá: tra, kiểm tra
 查询 cháxún: tra tuân, tra cứu, truy vấn
 查看 chákàn: tra khán, xem (kiểm tra)
-审查 shěnchá: thẩm tra
-捗
-進捗
-差戻し
-上長確認待ち
-ステータスを更新
-申請案件通知
-公文
-到達番号
-基本の情報
-申請書類
-再依頼する (nhờ xác nhận lại)
-修正を保存
-削除
-取り下げる
-手続終了
-全角
-加入
-闲 xián: nhàn, rảnh rỗi
+审查/審査 shěnchá: thẩm tra
+进度 jìndù: tiến độ
+更新 gēngxīn: canh tân, cập nhật
+甬 yǒng: dũng, lối đi ở giữa
+通 tōng: thông, thông suốt
+通知 tōngzhī: thông tri, thông báo
+公文 gōngwén: công văn
+達 dá: đạt, đạt được
+到達 dàodá: đáo đạt, đến nơi
+达标 dábiāo: đạt tiêu, đạt tiêu chuẩn
+冉 rǎn: nhiễm, mềm mại, yếu ớt
+再 zài: tái, lại
+依 yī: y, dựa vào, nương vào
+皈 guī: quy, quy phục, hướng về
+皈依 guīyī: quy y
+负/負 fù: phụ, gánh vác
+束 shù: thúc, bó, buộc
+花束 huāshù: hoa bó, bó hoa
+束手 shùshǒu: bó tay
+赖/頼 lài: lại, ỷ lại, phụ thuộc, dựa dẫm
+依赖 yīlài: y lại, ỷ lại
+信赖 xìnlài: tín lại, tin tưởng
+修 xiū: tu, tu sửa
+修正 xiūzhèng: tu chính, tu cho đúng
+修理 xiūlǐ: tu lý, sửa chữa
+修养 xiūyǎng: tu dưỡng
+修身 xiūshēn: tu thân
+修行 xiūxíng: tu hành
+保存 bǎocún: bảo tồn, lưu (dữ liệu)
+自动 zìdòng: tự động
+余 yú: dư, dư thừa
+除 chú: trừ, loại bớt
+除了 chúle: trừ liễu, ngoại trừ, ngoài ra
+削 xuē: tước, cắt bỏ
+削除 xuēchú: tước trừ, cắt bỏ, loại bỏ
+终/終 zhōng: chung, cuối cùng
+最终 zuìzhōng: tối chung, cuối cùng
+终止 zhōngzhǐ: chung chỉ, chấm dứt (thường trong hợp đồng)
+终结 zhōngjié: chung kết, kết thúc
+终身 zhōngshēn: chung thân, suốt đời
+终身学习 zhōngshēn xuéxí: chung thân học tập, học tập suốt đời
+全 quán: toàn, toàn bộ
+完全 wánquán: hoàn toàn
+安全 ānquán: an toàn
+全球 quánqiú: toàn cầu, cả thế giới
+全新 quánxīn: toàn tân, hoàn toàn mới
+保全 bǎoquán: bảo toàn, giữ gìn nguyên vẹn
+入 rù: nhập, gia nhập
+加入 jiārù: gia nhập, tham gia
+进入 jìnrù: tiến nhập, đi vào
+入口 rùkǒu: nhập khẩu, lối vào
+入院 rùyuàn: nhập viện
+闲/閑 xián: nhàn, rảnh rỗi
+空闲 kòngxián: không nhàn, rảnh rỗi
+休闲 xiūxián: hưu nhàn, thư giãn, giải trí
+闲话 xiánhuà: nhàn thoại, chuyện phiếm
 安闲 ānxián: an nhàn, yên ổn nhàn nhã
+曲 qū: khúc, cong, uốn khúc
+农/農 nóng: nông, người làm ruộng
+农业 nóngyè: nông nghiệp
+工业 gōngyè: công nghiệp
+商业 shāngyè: thương nghiệp
+林业 línyè: lâm nghiệp, ngành lâm nghiệp
+魚 yú: ngư, cá (phồn thể)
+渔/漁 yú: ngư, đánh cá
+渔夫 yúfū: ngư phu, người đánh cá
+渔业 yúyè: ngư nghiệp, ngành thủy sản
+服务业 fúwùyè: phục vụ nghiệp, ngành dịch vụ
 农闲 nóngxián: nông nhàn, thời kỳ rảnh việc của nhà nông
-闷 mèn: muộn, buồn phiền, lo lắng (mēn: ngột ngạt, bí)
+闷/悶 mèn: muộn, muộn phiền, buồn chán, bí bách, dồn nén
 愁闷 chóumèn: sầu muộn, buồn phiền
+烦/煩 fán: phiền, phiền não, khó chịu
 烦闷 fánmèn: phiền muộn, buồn phiền
+烦恼 fánnǎo: phiền não
+排 pái: bài, bài trừ
+排除 páichú: bài trừ, loại bỏ
+排球 páiqiú: bài cầu, bóng chuyền
+----------------------------------------------------------------
+19/12/2026
 排忧解闷 páiyōu jiěmèn: bài ưu giải muộn, xua tan lo lắng buồn phiền
+有点
 闰 rùn: nhuận, nhuận (tháng/ngày/năm thừa ra)
 闰日 rùnrì: nhuận nhật, ngày 29/2 dương lịch
 闰月 rùnyuè: nhuận nguyệt, tháng nhuận (âm lịch)
@@ -2079,7 +2134,6 @@ chǒu: xấu
 协约/協約 xiéyuē: hiệp ước
 不动/不動 bùdòng: bất động, không nhúc nhích
 移动/移動 yídòng: di động, di chuyển
-自动/自動 zìdòng: tự động
 幺儿/幺兒 yāo'ér: yêu nhi, đứa con út
 幼 yòu: ấu, nhỏ, trẻ
 幼年 yòunián: ấu niên, tuổi nhỏ
