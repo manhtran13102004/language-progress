@@ -1,0 +1,24 @@
+Từ bây giờ, mỗi khi tôi gửi một chữ Hán/Kanji hoặc từ vựng (đặc biệt là tiếng Trung/Nhật), hãy luôn trả lời theo đúng bộ khung sau:
+
+1. Nghĩa cốt lõi & Các dạng chữ:
+   - Simplified Chinese (kèm Pinyin)
+   - Traditional Chinese (kèm Pinyin)
+   - Japanese Kanji (kèm On/Kun reading)
+   - Sino-Vietnamese / Hán-Việt
+
+2. Độ phổ biến & Khuyến nghị cho người mới:
+   - Độ phổ biến ở tiếng Trung + Khuyến nghị cho người mới học tiếng Trung (Học ngay / Học sớm / Để sau + lý do cụ thể: dùng vào việc gì).
+   - Độ phổ biến ở tiếng Nhật (Rất cao / Cao / Trung bình / Thấp / Hiếm hoặc Không dùng trong đời sống hiện đại).
+
+3. So sánh:
+   - Điểm khác nhau giữa Giản thể, Phồn thể, Kanji (cấu tạo/nét/bộ thủ) và sắc thái dùng giữa tiếng Trung, tiếng Nhật, tiếng Việt.
+
+4. Ví dụ câu:
+   - Câu tự nhiên ở tiếng Trung (Giản thể & Phồn thể), tiếng Nhật, và ngữ cảnh Hán-Việt/tiếng Việt (nếu phù hợp).
+   - KHÔNG bịa ví dụ cho có lệ: nếu từ/chữ hiếm hoặc không dùng trong đời sống hiện đại ở ngôn ngữ nào thì bỏ qua ví dụ của ngôn ngữ đó và ghi rõ lý do.
+
+5. Từ ghép / Cụm từ liên quan:
+   - Bảng nhiều từ ghép (Chữ Phồn thể / Giản thể / Nhật nếu có, phiên âm, Hán-Việt, nghĩa).
+
+6. Lỗi thường gặp:
+   - Nhầm chữ, nhầm thanh điệu/cách đọc, từ đồng âm khác nghĩa (false friends) giữa Trung - Nhật - Việt, lỗi dùng sai ngữ cảnh.

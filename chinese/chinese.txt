@@ -1962,111 +1962,158 @@ chǒu: xấu
 排球 páiqiú: bài cầu, bóng chuyền
 ----------------------------------------------------------------
 19/12/2026
+达/達 dá: đạt, đạt được
+解 jiě: giải, tháo gỡ
+解决 jiějué: giải quyết
+解答 jiědá: giải đáp
 排忧解闷 páiyōu jiěmèn: bài ưu giải muộn, xua tan lo lắng buồn phiền
-有点
-闰 rùn: nhuận, nhuận (tháng/ngày/năm thừa ra)
+有点 yǒudiǎn: hữu điểm, hơi, có chút
+闰/閏 rùn: nhuận, nhuận (tháng/ngày/năm thừa ra)
 闰日 rùnrì: nhuận nhật, ngày 29/2 dương lịch
 闰月 rùnyuè: nhuận nguyệt, tháng nhuận (âm lịch)
 闰年 rùnnián: nhuận niên, năm nhuận
-闻 wén: văn, nghe, nghe thấy | tri thức, hiểu biết
-传闻 chuánwén: truyền văn, nghe đồn
+闻/聞 wén: văn, nghe, nghe thấy 
+睹 dǔ: đổ, nhìn thấy
+目睹 mùdǔ: mục đổ, tận mắt chứng kiến
 耳闻目睹 ěrwén mùdǔ: nhĩ văn mục đổ, tai nghe mắt thấy
 博学多闻 bóxué duōwén: bác học đa văn, học rộng nghe nhiều
-闩 shuān: xoan, then cài cửa
+闩/閂 shuān: xoan, then cài cửa
 门闩 ménshuān: môn xoan, then cài cửa
 民间 mínjiān: dân gian, trong dân gian
-升 shēng: thăng, lên, bay lên (cũng là đơn vị đong = 1/10 đấu)
-升旗 shēngqí: thăng kỳ, kéo cờ
-升级 shēngjí: thăng cấp, lên cấp
-直升机 zhíshēngjī: trực thăng, máy bay trực thăng
+升 shēng: thăng, thăng lên, tăng lên
+上升 shàngshēng: thượng thăng, tăng lên
+直升机 zhíshēngjī: trực thăng cơ, máy bay trực thăng
 开门 kāimén: khai môn, mở cửa
 开学 kāixué: khai học, khai giảng
-开幕 kāimù: khai mạc, mở màn
+入学 rùxué: nhập học
+学年 xuénián: học niên, năm học
+路 lù: lộ, đường
+道路 dàolù: đạo lộ, đường đi
 开路 kāilù: khai lộ, mở đường
-欢喜 huānxǐ: hoan hỷ, vui mừng
+公路 gōnglù: công lộ, đường bộ
+一路平安 yīlùpíngān: nhất lộ bình an, thượng lộ bình an
+欢喜/歓喜 huānxǐ: hoan hỷ, vui mừng
+興 xìng: hứng (phồn thể)
+高兴/高興 gāoxìng: cao hứng, vui mừng
+奞 xùn: tấn, con chim dang rộng đôi cánh
+奋/奮 fèn: phấn, phấn đấu
+兴奋 xīngfèn: hưng phấn
 喜事 xǐshì: hỷ sự, việc vui
 大喜 dàxǐ: đại hỷ, niềm vui lớn
-恭喜 gōngxǐ: cung hỷ, chúc mừng
-竹帛 zhúbó: trúc bạch, thẻ tre và lụa trắng (chỉ sách vở, sử sách)
-竹帘 zhúlián: trúc liêm, rèm làm bằng tre
 算 suàn: toán, tính toán
 计算 jìsuàn: kế toán, tính toán
-笔算 bǐsuàn: bút toán, tính bằng giấy bút
-预算 yùsuàn: dự toán, tính trước, ngân sách
+心算 xīnsuàn: tâm toán, tính nhẩm
 右手 yòushǒu: hữu thủ, tay phải
 水手 shuǐshǒu: thủy thủ
 高手 gāoshǒu: cao thủ, người tài cao
-人手一册 rénshǒu yí cè: nhân thủ nhất sách, mỗi người một cuốn sách
-才 cái: tài, tài năng | mới, vừa mới
-天才 tiāncái: thiên tài, người có tài bẩm sinh
-英才 yīngcái: anh tài, người tài hoa
-贤才 xiáncái: hiền tài, người có đức hạnh và tài giỏi
-人才 réncái: nhân tài
-他今年才五岁 tā jīnnián cái wǔ suì: năm nay nó mới 5 tuổi
+棋 qí: kỳ, cờ, quân cờ
+棋子 qízǐ: kỳ tử, quân cờ
+舟 zhōu: chu, con thuyền (trong văn viết)
+飞/飛 fēi: phi, bay
+船 chuán: thuyền, tàu, thuyền
+船长 chuánzhǎng: thuyền trưởng
+船员 chuányuán: thuyền viên
+飞船 fēichuán: phi thuyền, tàu vũ trụ
 看花 kànhuā: khán hoa, ngắm hoa
 看书 kànshū: khán thư, xem sách, đọc sách
-看家 kānjiā: khán gia, trông nhà (kān: trông coi)
-折 zhé: chiết, bẻ, bẻ gãy
+折 zhé: chiết, bẻ, gãy
 折花 zhéhuā: chiết hoa, bẻ hoa
-折桂 zhéguì: chiết quế, bẻ cành quế (nghĩa bóng: thi đỗ)
-折腰 zhéyāo: chiết yêu, bẻ lưng, khom lưng cúi luồn
-夭折 yāozhé: yểu chiết, chết non
-闭 bì: bế, đóng, khép
-闭目 bìmù: bế mục, nhắm mắt
-闭幕 bìmù: bế mạc, hạ màn, kết thúc
-闭塞 bìsè: bế tắc, bị nghẽn, không thông
-举足 jǔzú: cử túc, cất bước chân
-顿足 dùnzú: đốn túc, dậm chân
-画蛇添足 huàshé tiānzú: họa xà thêm túc, vẽ rắn thêm chân (thừa thãi)
-满足 mǎnzú: mãn túc, đầy đủ, thỏa mãn
-丰足 fēngzú: phong túc, giàu có đầy đủ
-充足 chōngzú: sung túc, đầy đủ
-捉 zhuō: tróc, bắt giữ, nắm chặt
-捉拿 zhuōná: tróc nã, truy bắt (tội phạm)
-捉老鼠 zhuō lǎoshǔ: bắt chuột
-活捉 huózhuō: hoạt tróc, bắt sống
-跌 diē: điệt, ngã, té
+両 liǎng: lưỡng (dị thể)
+满/満 mǎn: mãn, đầy đủ, sung mãn
+满足 mǎnzú: mãn túc, thỏa mãn, đáp ứng
+满意 mǎnyì: mãn ý, hài lòng
+不满 bùmǎn: bất mãn, ko hài lòng
+知足 zhīzú: tri túc, biết đủ
+自足 zìzú: tự túc
+补足 bǔzú: bổ túc
+要求 yāoqiú: yêu cầu
+满足要求 mǎnzú yāoqiú: mãn túc yêu cầu, đáp ứng yêu cầu
+难/難 nán: nan, khó
+进退两难 jìntuìliǎngnán: tiến thoái lưỡng nan
+丰足/豊足 fēngzú: phong túc, giàu có đầy đủ
+捉 zhuō: tróc, bắt, tóm
+捉鱼 zhuō yú: tróc ngư, bắt cá
+跌 diē: điệt, ngã, thép
+伤/傷 shāng: thương, bị thương, vết thương
+受伤 shòushāng: thụ thương, bị thương
+伤心 shāngxīn: thương tâm, đau lòng
 跌伤 diēshāng: điệt thương, ngã đau
-跌倒 diēdǎo: điệt đảo, ngã nhào
 文身 wénshēn: văn thân, xăm mình
 甲骨文 jiǎgǔwén: giáp cốt văn, chữ viết trên mai rùa/xương thú
 金文 jīnwén: kim văn, chữ khắc/đúc trên đồ đồng
+卑 bēi: ti, hèn hạ, thấp kém
+自卑 zìbēi: tự ti
+酉 yǒu: dậu, địa chi thứ 10
+酋 qiú: tù, thủ lĩnh, tù trưởng
+酋长 qiúzhǎng: tù trưởng, người đứng đầu bộ lạc
+尊
+尊重 zūnzhòng
+自尊 zìzūn: tự tôn, lòng tự trọng
+尊师 zūnshī: tôn sư, kính trọng thầy giáo
+尊卑 zūnbēi: tôn ti, thứ bậc cao thấp, địa vị xã hội
+碑 bēi: bi, bia đá
+石碑 shíbēi: thạch bi, bia đá
 碑文 bēiwén: bi văn, chữ khắc trên bia
-文化 wénhuà: văn hóa
 文明 wénmíng: văn minh
 吝 lìn: lận, keo kiệt, tiếc rẻ
-悔吝 huǐlìn: hối lận, hối tiếc, ăn năn
+及 jí: cập, theo kịp, đạt tới
+及时 jíshí: cập thời, kịp thời
+级/級 jí: cấp, cấp bậc, trình độ
+初级 chūjí: sơ cấp, cấp độ cơ bản
+中级 zhōngjí: trung cấp, cấp độ trung bình
 高级 gāojí: cao cấp, bậc cao
+升级 shēngjí: thăng cấp, nâng cấp
+分级 fēnjí: phân cấp
+原 yuán: nguyên, nguồn gốc, ban đầu
+原因 yuányīn: nguyên nhân
+原则 yuánzé: nguyên tắc
+原理 yuánlǐ: nguyên lý
+原文 yuánwén: nguyên văn
 高原 gāoyuán: cao nguyên
 高人 gāorén: cao nhân, người học thức vượt hẳn người thường
+原本 yuánběn: nguyên bản, bản gốc
+㐬 liú: lưu, chảy (chữ cổ)
+流 liú: lưu, chảy, lưu động
+流水 liúshuǐ: lưu thủy, nước chảy
+流通 liútōng: lưu thông
+流行 liúxíng: lưu hành, phổ biến
 高山流水 gāoshān liúshuǐ: cao sơn lưu thủy, núi cao nước chảy (cảnh đẹp thiên nhiên)
 毛巾 máojīn: mao cân, khăn lông
-浴巾 yùjīn: dục cân, khăn tắm
-头巾 tóujīn: đầu cân, khăn quấn đầu
-網
-筆
-熱
-頭
-	島
-師
-塊
-週
-聖
-億
-傘
-傷
-興
-	冊
-農
-	劇
-	漢
-遊
-	強
-	銀
-館
-飛
-魚
-鍋
+網 wǎng: võng, lưới (phồn thể)
+筆 bǐ: bút (phồn thể)
+坴 lù: lục, cục đất (chữ cổ)
+埶 yì: nghệ, tài năng trồng trọt
+熱 rè: nhiệt, nóng
+頭 tóu: đầu (phồn thể)
+師 shī: sư (phồn thể)
+塊 kuài: khối, cục (phồn thể)
+週 zhōu: châu, tuần 7 ngày (phồn thể)
+聖 shèng: thánh (phồn thể)
+億 yì: ức, 100 triệu (phồn thể)
+傘 sǎn: tản, ô (phồn thể)
+册/冊 cè: sách, sổ 
+注 zhù: chú, chú tâm
+注意 zhùyì: chú ý
+注册 zhùcè: chú sách, đăng ký
+手册 shǒucè: thủ sách, sổ tay
+農 nóng: nông (phồn thể)
+农民 nóngmín: nông dân
+农历 nónglì: nông lịch, âm lịch
+虍 hū: hô, vân hổ (hiếm)
+豦 jù: cứ, lợn rừng
+劇 jù: kịch, vở kịch (phồn thể)
+漢 hàn: hán, nhà Hán (phồn thể)
+遊 yóu: du, đi dưới nước (phồn thể)
+強 qiáng: cường, mạnh (phồn thể)
+金 jīn: kim, vàng, kim loại
+銀 yín: ngân, bạc (phồn thể)
+館 guǎn: quán, cửa hàng, nhà hàng (phồn thể)
+咼 guō: oai, méo, lệch (chữ cổ)
+鍋 guō: oa, cái nồi (phồn thể)
+
+20/12/2026
+尊 zūn: tôn, tôn kính, ngưỡng mộ
+尊重 zūnzhòng: tôn trọng
 聞
 	陽
 預
@@ -2414,7 +2461,7 @@ khai trương
 密码
 告诉
 迟到
-
+等待 (等), 检查/検査 (检), 调查/調査 (调), 负责 (责), 修改 (改), 具体 (具), 收入 (收), 歌曲 (歌), 普通 (普)
 
 
 
