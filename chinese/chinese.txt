@@ -2046,8 +2046,8 @@ chǒu: xấu
 酉 yǒu: dậu, địa chi thứ 10
 酋 qiú: tù, thủ lĩnh, tù trưởng
 酋长 qiúzhǎng: tù trưởng, người đứng đầu bộ lạc
-尊
-尊重 zūnzhòng
+尊 zūn: tôn, tôn kính
+尊重 zūnzhòng: tôn trọng
 自尊 zìzūn: tự tôn, lòng tự trọng
 尊师 zūnshī: tôn sư, kính trọng thầy giáo
 尊卑 zūnbēi: tôn ti, thứ bậc cao thấp, địa vị xã hội
