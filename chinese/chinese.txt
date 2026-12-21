@@ -1951,7 +1951,6 @@ chǒu: xấu
 全球 quánqiú: toàn cầu, cả thế giới
 全新 quánxīn: toàn tân, hoàn toàn mới
 保全 bǎoquán: bảo toàn, giữ gìn nguyên vẹn
-全角
 入 rù: nhập, gia nhập
 加入 jiārù: gia nhập, tham gia
 进入 jìnrù: tiến nhập, đi vào
