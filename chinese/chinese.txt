@@ -1909,7 +1909,7 @@ chǒu: xấu
 束手 shùshǒu: thúc thủ, bó tay
 结束 jiéshù: kết thúc
 花束 huāshù: hoa thúc, bó hoa
-赖/頼 lài: lại, dựa vào, ỷ lại, phụ thuộc, dựa dẫm
+赖/賴 lài: lại, dựa vào, ỷ lại, phụ thuộc, dựa dẫm
 依赖 yīlài: y lại, dựa vào, ỷ lại, phụ thuộc
 信赖 xìnlài: tín lại, tin cậy, tin tưởng
 依 yī: y, dựa vào, nương vào, nghe theo
@@ -2530,7 +2530,7 @@ ____
 迟到
 等待 (等), 检查/検査 (检), 调查/調査 (调), 负责 (责), 修改 (改), 具体 (具), 收入 (收), 歌曲 (歌), 普通 (普)
 状況
-
+強 qiáng: cường, mạnh (dị thể)
 
 
 

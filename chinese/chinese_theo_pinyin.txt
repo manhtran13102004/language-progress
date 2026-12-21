@@ -1,5 +1,5 @@
 # Toàn bộ từ vựng trong chinese.txt, sắp xếp theo pinyin (a→z, theo từng âm tiết, cùng âm thì thanh 1→4, thanh nhẹ sau cùng)
-# Cập nhật ngày 21/12/2026 — 2389 từ vựng + 30 mẫu ngữ pháp/ghi chú; bỏ qua các dòng chưa có pinyin
+# Cập nhật ngày 21/12/2026 — 2405 từ vựng + 30 mẫu ngữ pháp/ghi chú; bỏ qua các dòng chưa có pinyin
 
 ## A
 哀 āi: ai, thương xót, đau buồn
@@ -15,6 +15,8 @@
 安全 ānquán: an toàn
 安闲 ānxián: an nhàn, yên ổn nhàn nhã
 ānxīn: yên tâm, an tâm
+案 àn: án, vụ án
+案件 ànjiàn: án kiện, vụ án
 Àoyùnhuì: Thế vận hội
 
 ## B
@@ -109,6 +111,7 @@ bian: phía, hướng
 标准 biāozhǔn: tiêu chuẩn
 biǎo: watch
 表 biǎo: biểu
+表达 biǎodá: biểu đạt
 表达/表達 biǎodá: biểu đạt, diễn đạt
 表露 biǎolù: biểu lộ, bày ra ngoài
 表示 biǎoshì: biểu thị
@@ -145,6 +148,7 @@ bówùguǎn: bảo tàng
 补足 bǔzú: bổ túc
 步 bù: bộ, đi bộ
 不 bù: bất, không
+捗 bù: bộ, tiến độ
 布 bù: bố, vải vóc, bày ra
 部 bù: bộ, phần
 不变/不變 bùbiàn: bất biến, không thay đổi
@@ -247,7 +251,7 @@ chū yuàn: xuất viện
 出院 chūyuàn: xuất viện
 chūzū chē: taxi (xe cho thuê)
 出租车 chūzūchē: xuất tô xa, taxi
-除 chú: trừ, loại bớt
+除 chú: trừ, loại bỏ, loại bớt
 刍/芻 chú: sô, cắt cỏ, cỏ cho gia súc ăn
 刍狗/芻狗 chúgǒu: sô cẩu, chó rơm (cúng xong vứt đi, chỉ vật tầm thường vô dụng)
 除了 chúle: trừ liễu, ngoại trừ, ngoài ra
@@ -291,7 +295,7 @@ chuī: thổi
 ## D
 dărǎo: làm phiền
 答 dá: đáp, hồi đáp
-達 dá: đạt, đạt được
+达/達 dá: đạt, đạt đến, đạt được
 达/達 dá: đạt, đạt được
 达标 dábiāo: đạt tiêu, đạt tiêu chuẩn
 dǎ: đánh
@@ -332,7 +336,7 @@ dǎo: island
 dào: đến (nhấn mạnh địa điểm, kết quả)
 到 dào: đáo, come (emphasize result, destination)
 道 dào: đạo, đường
-到達 dàodá: đáo đạt, đến nơi
+到达 dàodá: đáo đạt, đến nơi
 道路 dàolù: đạo lộ, đường đi
 稻苗 dàomiáo: đạo miêu, mạ non
 得 dé: đắc, đạt được
@@ -419,6 +423,7 @@ duō dà: bao nhiêu tuổi
 duō gāo: cao bao nhiêu
 duōshao: how much
 duōshao qián: bao nhiêu tiền
+多余 duōyú: đa dư, dư thừa
 
 ## E
 鹅 é: nga, ngỗng
@@ -466,6 +471,7 @@ fànzuìpiān: phim tội phạm
 方:   radical dicrection，square (fāng)
 方 fāng: phương
 匚 fāng: phương, hộp đựng đồ
+方案 fāng'àn: phương án
 方法 fāngfǎ: phương pháp
 房 fáng: phòng, nhà
 fángjiān: căn phòng
@@ -522,7 +528,7 @@ fù: phó
 阝left: radical mound (fù) (left position)
 父 fù: phụ, bố (trong từ ghép)
 付 fù: phó, trao, giao
-负/負 fù: phụ, gánh vác
+负/負 fù: phụ, gánh vác, phụ trách
 妇/婦 fù: phụ, phụ nữ, vợ
 富 fù: phú, giàu có
 富贵/富貴 fùguì: phú quý, giàu sang
@@ -531,6 +537,7 @@ fù jīnglǐ: phó giám đốc
 父母 fùmǔ: phụ mẫu, cha mẹ
 妇女/婦女 fùnǚ: phụ nữ
 复苏/復蘇 fùsū: phục tô, hồi phục
+负责 fùzé: phụ trách
 
 ## G
 改过自新/改過自新 gǎiguò zìxīn: cải quá tự tân, sửa lỗi để tự đổi mới
@@ -582,7 +589,6 @@ gēn wǒ dú: đọc cùng tôi
 更 gēng: canh, thay đổi
 更生 gēngshēng: canh sinh, sống lại, tái sinh
 更新 gēngxīn: canh tân, cập nhật
-更新 gēngxīn: canh tân, đổi mới, cập nhật
 工:   radical work (gōng)
 弓:   radical bow (gōng)
 供 gōng: cung cấp
@@ -653,9 +659,8 @@ guānxīn: quan tâm
 广 guǎng: quảng, rộng, mái nhà
 规 guī: quy, quy tắc
 圭 guī: khuê, ngọc khuê
-皈 guī: quy, quy phục, hướng về
+皈 guī: quy, quy về, quy phục, hướng về
 规律 guīlǜ: quy luật
-皈依 guīyī: quy y
 皈依 guīyī: quy y, quy thuận theo (đạo Phật)
 规则 guīzé: quy tắc
 鬼 guǐ: quỷ
@@ -735,7 +740,7 @@ huā: flower
 花卉 huāhuì: hoa hủy, hoa cỏ nói chung
 花卉店 huāhuì diàn: hoa hủy điếm, tiệm bán hoa
 花蕊 huāruǐ: hoa nhị, nhị hoa
-花束 huāshù: hoa bó, bó hoa
+花束 huāshù: hoa thúc, bó hoa
 huà: lời nói
 化 huà: hóa, biến hóa, biến đổi
 话 huà: thoại, nói
@@ -820,7 +825,6 @@ jì: dấu tích
 加工 jiāgōng: gia công, xử lý
 jiānádà: Canada
 加入 jiārù: gia nhập, tham gia
-加入 jiārù: gia nhập
 jiāsù: tăng tốc
 甲 jiǎ: giáp, vỏ
 甲骨文 jiǎgǔwén: giáp cốt văn, chữ viết trên mai rùa/xương thú
@@ -864,6 +868,7 @@ jiǎo: chân/ bàn chân
 结 jié: kết, gắn kết
 结果 jiéguǒ: kết quả
 结合 jiéhé: kết hợp
+结束 jiéshù: kết thúc
 解 jiě: giải, tháo gỡ
 解答 jiědá: giải đáp
 姐姐 jiějie: thư thư, chị gái
@@ -1008,7 +1013,7 @@ kuàngquánshuǐ: nước khoáng
 ## L
 lái: đến (nhấn mạnh hướng đi)
 来/來 lái: lai, đến
-赖/頼 lài: lại, ỷ lại, phụ thuộc, dựa dẫm
+赖/賴 lài: lại, dựa vào, ỷ lại, phụ thuộc, dựa dẫm
 lán: blue
 蓝 lán: lam, blue
 兰 lán: lan, hoa lan
@@ -1366,6 +1371,7 @@ qiánmiàn: phía trước
 qiáng: mạnh
 强 qiáng: cường, mạnh
 強 qiáng: cường, mạnh (phồn thể)
+強 qiáng: cường, mạnh (dị thể)
 强壮 qiángzhuàng: cường tráng
 且 qiě: thả, vừa, lại
 亲 qīn: thân, thân thiết
@@ -1417,7 +1423,7 @@ quán: suối
 
 ## R
 然 rán: nhiên, như vậy, tự nhiên
-冉 rǎn: nhiễm, mềm mại, yếu ớt
+冉 rǎn: nhiễm, mềm mại, yếu ớt, họ Nhiễm
 rè: hot
 热 rè: nhiệt, nóng
 熱 rè: nhiệt, nóng
@@ -1625,7 +1631,7 @@ shù: cây
 数 shù: số, con số
 束 shù: thúc, bó, buộc
 数量 shùliàng: số lượng
-束手 shùshǒu: bó tay
+束手 shùshǒu: thúc thủ, bó tay
 闩/閂 shuān: xoan, then cài cửa
 shuàn: nhúng nhanh vào nước nóng
 shuànyángròu: thịt cừu nhúng lẩu
@@ -1894,6 +1900,9 @@ xiǎng: want
 象 xiàng: tượng, con voi
 项目/項目 xiàngmù: hạng mục
 消 xiāo: tiêu, tiêu tan
+消除 xiāochú: tiêu trừ, xóa bỏ
+削皮 xiāopí: tước bì, gọt vỏ
+削 xiāo/xuē: tước, gọt bỏ, cắt giảm, cắt bỏ
 小:   radical small (xiǎo)
 ⺌:   radical small (xiǎo)　（upper position variation)
 xiǎohái: trẻ con
@@ -1928,7 +1937,7 @@ Xīnjiāpō: Singapore
 xìn: thư
 信 xìn: tín, tin
 信 xìn (đi với 封): tín, thư
-信赖 xìnlài: tín lại, tin tưởng
+信赖 xìnlài: tín lại, tin cậy, tin tưởng
 信任 xìnrèn: tín nhiệm, tin cậy
 xīng: star
 兴奋 xīngfèn: hưng phấn
@@ -1964,7 +1973,7 @@ xiūxi: relax
 休闲 xiūxián: hưu nhàn, thư giãn, giải trí
 修行 xiūxíng: tu hành
 修养 xiūyǎng: tu dưỡng
-修正 xiūzhèng: tu chính, tu cho đúng
+修正 xiūzhèng: tu chính, sửa cho đúng
 戌 xū: tuất, địa chi thứ 11
 须/須 xū: tu, cần phải
 续/続 xù: tục, tiếp tục
@@ -1972,7 +1981,6 @@ xiūxi: relax
 玄鸟/玄鳥 xuánniǎo: huyền điểu, chim én
 选/選 xuǎn: tuyển, chọn (thường trong văn nói)
 选择 xuǎnzé: tuyển trạch, lựa chọn
-削 xuē: tước, cắt bỏ
 削除 xuēchú: tước trừ, cắt bỏ, loại bỏ
 穴:   radical cave (xué)
 穴 xué: huyệt
@@ -2038,20 +2046,22 @@ yě: cũng
 页 yè: hiệt, trang
 业/業 yè: nghiệp, sự nghiệp
 业务/業務 yèwù: nghiệp vụ, công việc
+业余 yèyú: nghiệp dư, không chuyên
 yī: quần áo
 一: radical one (yī)
 衣:   radical clothes (yī)
 衤:   radical clothes (yī) (left position)
 衣 yī: y, quần áo
 医 yī: y, chữa bệnh
-依 yī: y, dựa vào, nương vào
-依 yī: y, dựa vào, nghe theo
+依 yī: y, dựa vào, nương vào, nghe theo
+依次 yīcì: y thứ, lần lượt, theo thứ tự
 一点 yīdiǎn: nhất điểm, một chút
 一封信 yīfēngxìn: nhất phong tín, một bức thư
 yīfu: quần áo
 衣服 yīfu: y phục, quần áo
 一共 yīgòng: nhất cộng, tổng cộng
-依赖 yīlài: y lại, ỷ lại
+依据 yījù: y cứ, căn cứ
+依赖 yīlài: y lại, dựa vào, ỷ lại, phụ thuộc
 一览/一覧 yīlǎn: nhất lãm, xem tổng thể
 一路平安 yīlùpíngān: nhất lộ bình an, thượng lộ bình an
 一起 yīqǐ: nhất khởi, cùng nhau
@@ -2220,8 +2230,11 @@ yùndòng: vận động, chơi thể thao
 zài dǎ diànhuà: đang gọi điện thoại
 zài dú yí biàn: read again one more time
 在家 zàijiā: tại gia, ở nhà
+再看 zài kàn: tái khán, xem lại
 zài nǎr gōngzuò: làm việc ở đâu
 zài (ngoài ở): đang
+再试 zài shì: tái thí, thử lại
+再说 zài shuō: tái thuyết, nói lại
 zànzhù: tài trợ
 zànzhùrén: nhà tài trợ
 zǎofàn: breakfast
@@ -2231,7 +2244,9 @@ zǎofàn: breakfast
 造天立地 zàotiān lìdì: tạo thiên lập địa, tạo dựng trời đất
 择 zé: trạch, chọn (thường trong văn viết)
 则/則 zé: tắc, quy tắc
+责/責 zé: trách, trách nhiệm
 択 zé: trạch, chọn (dị thể)
+责任 zérèn: trách nhiệm
 怎 zěn: chẩm, thế nào
 zěnme: how
 zěnmeyàng: thế nào
@@ -2326,7 +2341,7 @@ zhǐ: giấy
 质问 zhìwèn: chất vấn
 中 zhōng: trung
 钟 zhōng: chung, chuông
-终/終 zhōng: chung, cuối cùng
+终/終 zhōng: chung, kết thúc, cuối cùng
 鐘 zhōng: chung, chuông (phồn thể)
 中级 zhōngjí: trung cấp, cấp độ trung bình
 zhōngjiān: giữa
@@ -2338,7 +2353,7 @@ zhōngjiān: giữa
 终身学习 zhōngshēn xuéxí: chung thân học tập, học tập suốt đời
 zhōngtóu: giờ (lượng từ)
 中午 zhōngwǔ: trung ngọ, buổi trưa
-终止 zhōngzhǐ: chung chỉ, chấm dứt (thường trong hợp đồng)
+终止 zhōngzhǐ: chung chỉ, chấm dứt, kết thúc (thường trong hợp đồng, hiệp định)
 种/種 zhǒng: chủng, loại
 种类 zhǒnglèi: chủng loại, các loại
 重 zhòng: trọng, nặng
@@ -2391,6 +2406,7 @@ zì: chữ
 字 zì: tự, chữ
 自卑 zìbēi: tự ti
 自动 zìdòng: tự động
+自负 zìfù: tự phụ, tự cao
 自力 zìlì: tự lực
 自律 zìlǜ: tự luật, kỷ luật
 自然 zìrán: tự nhiên, thiên nhiên
