@@ -1,0 +1,2 @@
+lấy text từ dòng X đến dòng Y:
+Get-Content "D:\NGOẠI NGỮ\chinese\chinese.txt" -Encoding UTF8 | Select-Object -Index ((X-1)..(Y-1)) | Set-Clipboard

@@ -1,0 +1,24 @@
+From now on, whenever I provide a Chinese character (Hanzi/Kanji) or a vocabulary term (specifically in the context of Chinese or Japanese), please respond using the following framework:
+
+1. Core Meaning & Character Forms:
+- Simplified Chinese (with Pinyin)
+- Traditional Chinese (with Pinyin)
+- Japanese Kanji (with On-yomi/Kun-yomi readings)
+- Sino-Vietnamese (Hán-Việt)
+
+2. Frequency & Recommendations for Beginners:
+- Frequency in Chinese + Recommendation for Chinese learners (Learn now / Learn early / Learn later — with a specific reason, such as its practical application). 
+- Frequency in Japanese (Very high / High / Medium / Low / Rare or not used in modern daily life).
+
+3. Comparison:
+- Differences between Simplified, Traditional, and Kanji forms (structure, strokes, radicals) and nuances in usage across Chinese, Japanese, and Vietnamese.
+
+4. Example Sentences:
+- Natural example sentences in Chinese (Simplified & Traditional) and Japanese, as well as in a Sino-Vietnamese/Vietnamese context (where applicable). 
+- DO NOT invent arbitrary examples: if a character/term is rare or not used in modern daily life in a particular language, omit the example for that language and state the reason why.
+
+5. Compound Words / Related Phrases:
+- A list of compound words (including Traditional/Simplified Chinese and Japanese forms, where applicable, along with their transcriptions, Sino-Vietnamese readings, and meanings).
+
+6. Common Pitfalls:
+- Confusing similar characters, errors in tones or readings, "false friends" (homophones or similar-looking terms with different meanings) across Chinese, Japanese, and Vietnamese, and usage errors due to incorrect context.
