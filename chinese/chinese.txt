@@ -1884,22 +1884,57 @@ chǒu: xấu
 查/査 chá: tra, kiểm tra
 查询 cháxún: tra tuân, tra cứu, truy vấn
 查看 chákàn: tra khán, xem (kiểm tra)
-审查 shěnchá: thẩm tra
-捗
-進捗
-差戻し
-上長確認待ち
-ステータスを更新
-申請案件通知
-公文
-到達番号
-基本の情報
-申請書類
-再依頼する (nhờ xác nhận lại)
-修正を保存
-削除
-取り下げる
-手続終了
+审查/審査 shěnchá: thẩm tra
+捗 bù: bộ, tiến độ
+进度 jìndù: tiến độ
+更新 gēngxīn: canh tân, cập nhật
+案 àn: án, vụ án
+方案 fāng'àn: phương án
+案件 ànjiàn: án kiện, vụ án
+甬 yǒng: dũng, lối đi
+通 tōng: thông, thông suốt
+通知 tōngzhī: thông tri, thông báo
+达/達 dá: đạt, đạt đến
+到达 dàodá: đáo đạt, đến nơi
+达标 dábiāo: đạt tiêu, đạt tiêu chuẩn
+表达 biǎodá: biểu đạt
+冉 rǎn: nhiễm, mềm mại, họ Nhiễm
+再 zài: tái, lại
+再说 zài shuō: tái thuyết, nói lại
+再看 zài kàn: tái khán, xem lại
+再试 zài shì: tái thí, thử lại
+负/負 fù: phụ, phụ trách
+自负 zìfù: tự phụ, tự cao
+束 shù: thúc, bó, bó buộc
+束手 shùshǒu: thúc thủ, bó tay
+结束 jiéshù: kết thúc
+花束 huāshù: hoa thúc, bó hoa
+赖/頼 lài: lại, dựa vào, ỷ lại
+依赖 yīlài: y lại, dựa vào, phụ thuộc
+信赖 xìnlài: tín lại, tin cậy
+依 yī: y, dựa vào, nghe theo
+依据 yījù: y cứ, căn cứ
+依次 yīcì: y thứ, lần lượt, theo thứ tự
+皈 guī: quy, quy về, hướng về
+皈依 guīyī: quy y, quy thuận theo (đạo Phật)
+责/責 zé: trách, trách nhiệm
+责任 zérèn: trách nhiệm
+负责 fùzé: phụ trách
+修 xiū: tu, sửa
+修理 xiūlǐ: tu lý, sửa chữa
+修养 xiūyǎng: tu dưỡng
+修正 xiūzhèng: tu chính, sửa cho đúng
+削 xiāo: tước, gọt bỏ, cắt giảm
+削皮 xiāopí: tước bì, gọt vỏ
+余 yú: dư, dư thừa
+多余 duōyú: đa dư, dư thừa
+业余 yèyú: nghiệp dư, không chuyên
+除 chú: trừ, loại bỏ
+消除 xiāochú: tiêu trừ, xóa bỏ
+除了 chúle: trừ liễu, ngoại trừ, ngoài ra
+终/終 zhōng: chung, kết thúc, cuối cùng
+终结 zhōngjié: chung kết, kết thúc
+终止 zhōngzhǐ: chung chỉ, chấm dứt, kết thúc (thường trong hợp đồng, hiệp định)
 全角
 加入
 闲 xián: nhàn, rảnh rỗi
@@ -2281,7 +2316,6 @@ khai trương
 辛 xīn: tân, cay đắng, vất vả
 新春 xīnchūn: tân xuân, mùa xuân mới, đầu năm âm lịch
 新衣 xīnyī: tân y, áo mới
-更新 gēngxīn: canh tân, đổi mới, cập nhật
 改过自新/改過自新 gǎiguò zìxīn: cải quá tự tân, sửa lỗi để tự đổi mới
 木鱼/木魚 mùyú: mộc ngư, cái mõ
 枯鱼/枯魚 kūyú: khô ngư, cá khô
@@ -2319,10 +2353,6 @@ khai trương
 白衣 báiyī: bạch y, áo trắng (chỉ người không có công danh)
 解衣衣人 jiěyī yìrén: giải y ý nhân, cởi áo mình mặc cho người khác
 衣锦夜行/衣錦夜行 yìjǐn yèxíng: ý cẩm dạ hành, mặc áo gấm đi đêm (có cái tốt đẹp mà không ai biết)
-依 yī: y, dựa vào, nghe theo
-依然 yīrán: y nhiên, vẫn như cũ
-准依/準依 zhǔnyī: chuẩn y, bằng lòng cho đúng như lời xin
-皈依 guīyī: quy y, quy thuận theo (đạo Phật)
 表扬/表揚 biǎoyáng: biểu dương, khen ngợi
 表达/表達 biǎodá: biểu đạt, diễn đạt
 表现/表現 biǎoxiàn: biểu hiện, thể hiện
@@ -2346,7 +2376,6 @@ khai trương
 注意
 旅游
 觉得
-再
 绍
 介绍
 对方
