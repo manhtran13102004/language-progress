@@ -1,101 +1,305 @@
-chính xác zhèngquè
-ưu sầu, buồn rầu yōuchóu
-trư tử, lợn con chūzǐ
-quân sự jūnshì
-nhất song hài, một đôi giày yìzhuāngxié
-nghi vấn yíwèn
-bỉnh, cầm, nắm bǐng 
-tuệ tinh, sao chổi huìxīng
-trùng phùng, gặp lại chóngféng
-bế môn, đóng cửa bìmén
-năng lực nénglì
-tồn tại cúnzài
-chân tâm, thật lòng zhēnxīn
-giá, lấy chồng jià
-oanh động, gây chấn động hōngdòng
-phụ mẫu, cha mẹ fùmǔ
-tích, chẻ, tách xī
-ưu tiên yōuxiān
-quân tử jūnzǐ
-chỉ hữu, chỉ có chǐyǒu
-chính thức zhèngshì
-sỉ nhục chǐrǔ
-mã xa, xe ngựa mǎchē
-ân, ơn ēn
-khả nghi, đáng ngờ kěyí
-tiêu, tiêu tan xiāo
-song phương, hai bên shuāngfāng
-tài năng cáinéng
-chích, con (lượng từ) zhī
-trọng bệnh, bệnh nặng zhòngbìng
-trí tuệ zhìhuì
-bán cân bát lạng, ngang nhau bànjīnbāliǎng
-thân, thân thiết (phồn thể) qīn
-quân đội jūnduì
-đề, đề bài tí
-nhiếp, thì thầm niè
-xuất giá, đi lấy chồng chūjià
-chân, thật zhēn
-kiêm nhiệm jiānrèn
-tử, con non zǐ
-ưu điểm yōudiǎn
-tranh thủ, cố gắng lấy được zhēngqǔ
-phùng, gặp gỡ féng
-chính thường, bình thường zhēngcháng
-nhục, nhục nhã rǔ
-lý trí lǐzhì
-xa, xe chē
-tuệ, thông minh huì
-bất năng, không thể bùnéng
-tiêu đề biāotí
-song thân, cha mẹ (văn viết) shuāngqīn
-trảm thủ, chém đầu zhǎnshǒu
-ưu, giỏi, xuất sắc yōu
-tương phùng, gặp gỡ nhau xiāngféng
-chính môn, cổng chính zhèngmén
-tồn, tồn tại cún
-huệ, ân huệ, lợi ích huì
-thú, lấy vợ qǔ
-cầu đội, đội bóng qiúduì
-chân lý zhēnlǐ
-kiêm, đồng thời jiān
-xinh tồn zhēngcún
-quan bế, đóng, tắt guānbì
-doãn, cai quản, họ Doãn yǐn
-tranh, tranh giành zhēng
-năng, có thể néng
-chân tướng, sự thật của sự việc zhēnxiàng
-quân chủ, vua jūnzhǔ
-oai, nghiêng, lệch, siêu vẹo wāi
-ân huệ ēnhuì
-nhất chích miêu, một con mèo yìzhīmāo
-trùng, lặp lại (âm khác của 重 zhòng) chóng
-phân tích fēnxī 
-vô sỉ, không biết xấu hổ wúchǐ
-song, đôi, cặp shuāng
-quân, quân đội jūn
-chân chính, thực sự zhēnzhèng
-tài, tài năng cái
-thần, thìn, địa chi thứ 5 chén
-ưu huệ, ưu đãi yōuhuì
-mã, ngựa mǎ
-nghi, nghi ngờ yí
-tuệ, cái chổi huì
-giá thú, cưới gả qǔjià
-khả năng, có thể kěnéng
-chính trực zhèngzhí
-oanh, ầm ầm hōng
-nhân tài réncái
-sỉ, xấu hổ chǐ
-phùng, gặp gỡ féng
-trí, trí tuệ zhì
-bế, đóng bì
-quân, vua jūn
-thủ tiêu, hủy bỏ qǔxiāo
-ưu, lo lắng, buồn phiền yōu
-đội duì
-trảm, chém zhǎn
-tiếu, giống xiào
-bản năng běnnéng
-chính, ngay thẳng zhèng
-vấn đề, câu hỏi wèntí
+tù, thủ lĩnh, tù trưởng
+cẩu, cẩu thả
+dũng, dũng cảm
+bi, bia đá
+thương, bị thương, vết thương
+hiệp thương, thương lượng
+tự do
+văn, nghe (phồn thể)
+bội/bảo bối, vật quý 
+thực chiến, áp dụng thực tế (giống tiếng Việt)
+điệt, ngã, té
+dậu, địa chi thứ 10
+hưng phấn
+trường, sân, bãi
+____
+hán, nhà Hán (phồn thể)
+tự lực
+dũng sĩ
+hiếu, hiếu thảo
+đạt, đạt được
+phấn, phấn đấu
+thủy thủ
+bản chất
+thực tình, tình hình thực tế
+đồng, đứa trẻ
+thị trường, chợ
+điền thổ, ruộng đất
+tư niệm, nhớ nhung (thường cho văn viết, văn nói dùng 想念)
+bố, vải vóc, bày ra
+chú, chú tâm
+thỏa đáng
+bảo, quý giá
+tiến thoái lưỡng nan
+văn thân, xăm mình
+nguyên, nguồn gốc, ban đầu
+tôn, tôn kính
+kỳ, cờ, quân cờ
+giải, tháo gỡ
+đả tảo, quét nhà
+tư chất, tư cách, năng lực
+ấu niên, thời còn nhỏ
+chi phó, thanh toán
+thỏa, thỏa mãn
+tróc, bắt, tóm
+khai lộ, mở đường
+náo chung, đồng hồ báo thức
+hợp tác
+nhất lộ bình an, thượng lộ bình an
+mãn, đầy đủ, sung mãn
+hữu điểm, hơi, có chút
+đấu tranh
+tôn trọng
+tự túc
+kim, vàng, kim loại
+nông dân
+chiến, chiến tranh
+náo, ồn ào
+trinh, trong sạch, ngay thẳng
+công lộ, đường bộ
+thỏa hiệp
+dũng khí
+bất động, không nhúc nhích
+pháp, pháp luật
+gia công, xử lý
+tư, suy nghĩ
+dự báo
+đạo lộ, đường đi
+bài ưu giải muộn, xua tan lo lắng buồn phiền
+thành thị, thành phố
+lão thực thuyết, thành thực mà nói
+bố trí, sắp đặt
+nguyên lý
+giáo viên (văn viết)
+phương pháp
+tản, ô (phồn thể)
+lưỡng (dị thể)
+thăng, thăng lên, tăng lên
+tư thân, nhớ cha mẹ (văn chương)
+công cáo, thông báo chính thức (trang trọng)
+ngân, bạc (phồn thể)
+khán thư, xem sách, đọc sách
+chất lượng sản phẩm
+hiếu thuận
+công bố, công khai tin tức
+mãn ý, hài lòng
+hội viên
+kiên, kiên cường
+văn minh
+kiên cố
+mãn túc, thỏa mãn, đáp ứng
+nhiệt náo, náo nhiệt
+dự ước, đặt lịch
+kịch, vở kịch (phồn thể)
+giải quyết
+hỷ sự, việc vui
+tróc ngư, bắt cá
+ấu, nhỏ, trẻ
+kiên trinh, kiên định
+tự ti
+cập thời, kịp thời
+kính tửu, mời rượu
+sơ cấp, cấp độ cơ bản
+tương tư, nhớ nhau
+tự tôn, lòng tự trọng
+chi trì, hỗ trợ
+khai trương
+lục, ghi chép
+tôn sư, kính trọng thầy giáo
+đại hỷ, niềm vui lớn
+khán hoa, ngắm hoa
+nguyên nhân
+cấp, cấp bậc, trình độ
+khai môn, mở cửa
+văn, nghe, nghe thấy
+bất mãn, ko hài lòng
+cơ trường, sân bay
+trĩ, trẻ con
+cao sơn lưu thủy, núi cao nước chảy (cảnh đẹp thiên nhiên)
+nhuận nguyệt, tháng nhuận (âm lịch)
+điền, ruộng
+chu, con thuyền (trong văn viết)
+hiệp ước
+biện pháp
+chủ phụ, bà nội trợ
+nguyên bản, bản gốc
+tự luật, kỷ luật
+lưu thủy, nước chảy
+tri túc, biết đủ
+phụ nữ
+lão thực, thật thà
+trường thành, vạn lý trường thành
+thành, thành trì
+chú ý
+cao nguyên
+trạch, chọn (dị thể)
+giải đáp
+thụ thương, bị thương
+thạch bi, bia đá
+lão thiếu, người già và trẻ em
+tôn ti, thứ bậc cao thấp, địa vị xã hội
+phi, bay
+đồng tâm hiệp lực
+thăng cấp, nâng cấp
+sự thực thượng, trên thực tế
+bổ túc
+trung cấp, cấp độ trung bình
+chiến tranh
+nguyên tắc
+bất hảo ý tư, excuse me
+ức, 100 triệu (phồn thể)
+trực thăng cơ, máy bay trực thăng
+cao hứng, vui mừng
+nhuận nhật, ngày 29/2 dương lịch
+chiến đấu
+ý tư, ý nghĩa (meaning)
+chửu, cái chổi
+bộ, phần
+tâm toán, tính nhẩm
+phấn đấu
+lưu, chảy, lưu động
+điếu, treo (phồn thể)
+cao nhân, người học thức vượt hẳn người thường
+nhuận niên, năm nhuận
+phụ, phụ nữ, vợ
+biện, làm, giải quyết
+luật, luật lệ
+lực lượng, sức lực
+tù trưởng, người đứng đầu bộ lạc
+đổ, nhìn thấy
+mãn túc yêu cầu, đáp ứng yêu cầu
+kế toán, tính toán
+thị, thành thị, siêu thị, chợ
+giáo, dạy
+cao thủ, người tài cao
+hợp đồng
+biện lý, giải quyết
+kỳ tử, quân cờ
+chú sách, đăng ký
+nhĩ văn mục đổ, tai nghe mắt thấy
+vô lực, bất lực
+lượng, số lượng
+điệt thương, ngã đau
+bảo trì
+chiết, bẻ, gãy
+nhập học
+từ Bắc đến Tây
+quy luật
+dân gian, trong dân gian
+thủ sách, sổ tay
+pháp luật
+khai học, khai giảng
+hạ, chúc mừng
+dự, trước, chuẩn bị
+yêu cầu
+thương tâm, đau lòng
+thánh (phồn thể)
+tam tư nhi hậu hành, suy nghĩ ba lần rồi mới làm
+phân cấp
+học niên, năm học
+toán, tính toán
+phát bố, công bố, ra mắt
+hiếu kính
+thuyền trưởng
+số lượng
+dung lượng
+bố cục
+điền địa, ruộng đất
+kiên trì, kiên định
+thuyền viên
+tảo, quét
+đáng, chính đáng
+cục, cơ sở, tình huống
+chất lượng
+thiếu, không đủ
+công vụ viên, công chức viên
+chiết hoa, bẻ hoa
+chúc hạ, chúc mừng
+tư khảo, suy ngẫm
+đẳng, bằng, đợi
+phi thuyền, tàu vũ trụ
+hiệp, hợp tác, hỗ trợ
+kim văn, chữ khắc/đúc trên đồ đồng
+cẩu thả
+thành viên
+giáp cốt văn, chữ viết trên mai rùa/xương thú
+bất động sản
+hữu thủ, tay phải
+lưu hành, phổ biến
+mục đổ, tận mắt chứng kiến
+hội viên tạp, thẻ hội viên
+nguyên văn
+nhuận, nhuận (tháng/ngày/năm thừa ra)
+thuyền, tàu, thuyền
+kính, kính trọng
+bi văn, chữ khắc trên bia
+thương lượng
+sự thật
+ngữ pháp
+khảo công, kỳ thi tuyển dụng công chức
+đô thị (chủ yếu văn viết, 城市 phổ biến hơn)
+chân tài thực học, có tài và học thực sự
+ấu trĩ, non nớt, ngây thơ
+bác học đa văn, học rộng nghe nhiều
+bản chất thượng, về bản chất
+thượng thăng, tăng lên
+phong túc, giàu có đầy đủ
+giữ/trì, cầm, nắm giữ
+hoan hỷ, vui mừng
+phu phụ, vợ chồng (trang trọng, văn viết)
+đồng niên, tuổi thơ
+cập, theo kịp, đạt tới
+xoan, then cài cửa
+náo sự, gây rối
+hạ tạp, thiệp chúc mừng
+môn xoan, then cài cửa
+chúc, chúc mừng
+hiệp định
+nông lịch, âm lịch
+đấu, đánh nhau, tranh đấu
+nan, khó
+nhi đồng
+lộ, đường
+cao cấp, bậc cao
+tôn kính
+lưu thông
+lận, keo kiệt, tiếc rẻ
+mao cân, khăn lông
+ti, hèn hạ, thấp kém
+tấn, con chim dang rộng đôi cánh
+sách, sổ
+dư, cho, tặng
+hệ, buộc, nối, hệ thống
+chí, chí hướng (phồn thể)
+chung, chuông (phồn thể)
+cốc, ngũ cốc (phồn thể)
+hái, nhặt (phồn thể)
+lý, bên trong (phồn thể)
+khiết, ăn uống (phồn thể)
+thăng, bay (phồn thể)
+can, khô (phồn thể)
+cá, cái (phồn thể)
+chấp, cầm (phồn thể)
+âm, (-) (chữ cổ)
+âm, (-) (phồn thể)
+dương, mặt trời (chữ cổ)
+dương, mặt trời (phồn thể)
+oa, cái nồi (phồn thể)
+oai, méo, lệch (chữ cổ)
+quán, cửa hàng, nhà hàng (phồn thể)
+cường, mạnh (phồn thể)
+du, đi dưới nước (phồn thể)
+cứ, lợn rừng
+hô, vân hổ (hiếm)
+nông (phồn thể)
+châu, tuần 7 ngày (phồn thể)
+khối, cục (phồn thể)
+sư (phồn thể)
+đầu (phồn thể)
+nhiệt, nóng
+nghệ, tài năng trồng trọt
+lục, cục đất (chữ cổ)
+bút (phồn thể)
+võng, lưới (phồn thể)
+lưu, chảy (chữ cổ)
+hứng (phồn thể)
