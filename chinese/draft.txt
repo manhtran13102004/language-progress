@@ -12,7 +12,6 @@ thực chiến, áp dụng thực tế (giống tiếng Việt)
 dậu, địa chi thứ 10
 hưng phấn
 trường, sân, bãi
-____
 hán, nhà Hán (phồn thể)
 tự lực
 dũng sĩ
@@ -154,7 +153,7 @@ nhuận nhật, ngày 29/2 dương lịch
 chiến đấu
 ý tư, ý nghĩa (meaning)
 chửu, cái chổi
-bộ, phần
+bộ, phần ___
 tâm toán, tính nhẩm
 phấn đấu
 lưu, chảy, lưu động
