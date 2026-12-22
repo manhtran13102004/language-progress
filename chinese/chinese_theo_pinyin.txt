@@ -1,5 +1,5 @@
 # Toàn bộ từ vựng trong chinese.txt, sắp xếp theo pinyin (a→z, theo từng âm tiết, cùng âm thì thanh 1→4, thanh nhẹ sau cùng)
-# Cập nhật ngày 21/12/2026 — 2405 từ vựng + 30 mẫu ngữ pháp/ghi chú; bỏ qua các dòng chưa có pinyin
+# Cập nhật ngày 22/12/2026 — 2405 từ vựng + 30 mẫu ngữ pháp/ghi chú; bỏ qua các dòng chưa có pinyin
 
 ## A
 哀 āi: ai, thương xót, đau buồn
@@ -392,7 +392,7 @@ dōu: đều
 都 dōu: đô, đều
 豆 dòu: đậu
 斗/鬥 dòu: đấu, đánh nhau, tranh đấu
-斗争/鬥爭 dòuzhēng: đấu tranh
+鬥爭 dòuzhēng: đấu tranh
 都市 dūshì: đô thị (chủ yếu văn viết, 城市 phổ biến hơn)
 dú: read
 读 dú: độc, đọc

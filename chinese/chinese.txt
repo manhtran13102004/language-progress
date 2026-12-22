@@ -2179,7 +2179,7 @@ ____
 战争/戰争 zhànzhēng: chiến tranh
 战斗/戰鬥 zhàndòu: chiến đấu
 实战/実戦 shízhàn: thực chiến, áp dụng thực tế (giống tiếng Việt)
-斗争/鬥爭 dòuzhēng: đấu tranh
+鬥爭 dòuzhēng: đấu tranh
 闹/鬧 nào: náo, ồn ào
 热闹 rènao: nhiệt náo, náo nhiệt
 闹钟 nàozhōng: náo chung, đồng hồ báo thức
