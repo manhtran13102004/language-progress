@@ -2293,12 +2293,13 @@ ____
 录/録 lù: lục, ghi chép
 ----------------------------------------------------------------
 22/12/2026
-录音
-登录
-记录
-目录
-录取
-提出の記録
+录音/録音 lùyīn: lục âm, ghi âm
+登 dēng: đăng, leo lên
+登录/登錄 dēnglù: đăng lục, đăng nhập
+登记 dēngjì: đăng ký
+记录 jìlù: ký lục, ghi chép, bản ghi
+目录 mù lù: mục lục, thư mục, mục lục
+录取 lù qǔ: lục thủ, trúng tuyển, được chấp nhận
 提
 思 sì/sāi: tứ, ý nghĩ (đọc sì trong 诗思/文思) | sāi: (đọc trong 于思)
 诗思 shīsì: thi tứ, ý thơ
@@ -2396,8 +2397,18 @@ ____
 苏醒/蘇醒 sūxǐng: tô tỉnh, tỉnh lại
 复苏/復蘇 fùsū: phục tô, hồi phục
 死而复苏/死而復蘇 sǐ ér fùsū: tử nhi phục tô, tưởng chết mà sống lại
-提
-権限
+权/権 quán: quyền, quyền hạn
+权利/権利 quánlì: quyền lợi
+权力/権力 quánlì: quyền lực
+版权/版権 bǎnquán: bản quyền
+人权/人権 rénquán: nhân quyền
+限 xiàn
+有限 yǒuxiàn
+限制 xiànzhì
+期限 qīxiàn
+限时
+无限 wúxiàn
+権限 quánxiàn
 待
 審査
 起床
@@ -2531,6 +2542,109 @@ ____
 等待 (等), 检查/検査 (检), 调查/調査 (调), 负责 (责), 修改 (改), 具体 (具), 收入 (收), 歌曲 (歌), 普通 (普)
 状況
 強 qiáng: cường, mạnh (dị thể)
+厂 hǎn: hán, sườn núi, vách núi (bộ 厂)
+化石 huàshí: hóa thạch, hóa đá
+金石 jīnshí: kim thạch, vàng đá (chỉ sự bền vững)
+石田 shítián: thạch điền, ruộng đá, ruộng không cày cấy được
+石女 shínǚ: thạch nữ, người phụ nữ cằn cỗi như đá (video: không xinh đẹp; nghĩa thông dụng: phụ nữ không sinh được con)
+雁/鴈 yàn: nhạn, chim nhạn (厂 + 亻 + 隹)
+雁信 yànxìn: nhạn tín, thư từ tin tức (điển Tô Vũ chăn dê)
+雁行 yànháng: nhạn hàng, hàng nhạn bay (chỉ anh em)
+雁足 yànzú: nhạn túc, chân nhạn, người đưa thư
+雁户/雁戶 yànhù: nhạn hộ, dân không có nơi ở cố định, nay đây mai đó
+反面 fǎnmiàn: phản diện, mặt trái
+自反 zìfǎn: tự phản, tự xét lại chính mình
+反对/反對 fǎnduì: phản đối
+反败为胜/反敗為勝 fǎnbài wéishèng: phản bại vi thắng, chuyển bại thành thắng
+反馈/反饋 fǎnkuì: phản hồi
+归/歸 guī: quy, trở về
+皈佛 guīfó: quy Phật, trở về với Phật
+三皈 sānguī: tam quy (quy y Phật, Pháp, Tăng)
+水 shuǐ: thủy, nước
+渭水 wèishuǐ: Vị Thủy, sông Vị
+水路 shuǐlù: thủy lộ, đường sông, đường biển
+水利 shuǐlì: thủy lợi
+水墨 shuǐmò: thủy mặc, nước và mực
+山水 shānshuǐ: sơn thủy, núi và sông, cảnh đẹp thiên nhiên
+山穷水尽/山窮水盡 shānqióng shuǐjìn: sơn cùng thủy tận, nơi xa xôi cùng cực
+冫 bīng: băng, hai dấu chấm (dạng viết ghép của 冰)
+冰 bīng: băng, nước đá
+冰河 bīnghé: băng hà, sông băng
+冰山 bīngshān: băng sơn, núi băng
+冰雪 bīngxuě: băng tuyết, băng và tuyết | trong sạch
+冰清玉洁/冰清玉潔 bīngqīng yùjié: băng thanh ngọc khiết, trong sạch như băng và ngọc
+永久 yǒngjiǔ: vĩnh cửu, mãi mãi
+永安 yǒng'ān: Vĩnh An, yên ổn lâu dài (Vĩnh Yên)
+永隆 yǒnglóng: Vĩnh Long, mãi mãi hưng thịnh
+林泉 línquán: lâm tuyền, rừng và suối (chỉ nơi ở ẩn)
+甘泉 gānquán: cam tuyền, suối nước ngọt
+九泉 jiǔquán: cửu tuyền, chín suối (âm phủ)
+黄泉/黃泉 huángquán: hoàng tuyền, suối vàng (cõi âm)
+益 yì: ích, đầy tràn | lợi ích, tăng thêm
+补益/補益 bǔyì: bổ ích, giúp ích
+有益 yǒuyì: hữu ích, có ích
+利益 lìyì: lợi ích
+江 jiāng: giang, sông lớn
+长江/長江 Chángjiāng: Trường Giang
+江山 jiāngshān: giang sơn, núi và sông, đất nước
+江湖 jiānghú: giang hồ, sông to hồ lớn | người sống nay đây mai đó
+江边/江邊 jiāngbiān: giang biên, bờ sông
+泪/淚 lèi: lệ, nước mắt
+戾 lì: lệ, bạo ngược, ngang trái
+珠泪/珠淚 zhūlèi: châu lệ, nước mắt như hạt ngọc
+愁泪/愁淚 chóulèi: sầu lệ, nước mắt buồn rầu
+饮泪/飲淚 yǐnlèi: ẩm lệ, nuốt nước mắt, khóc thầm
+不见棺材不落泪/不見棺材不落淚 bú jiàn guāncai bú luòlèi: chưa thấy quan tài chưa nhỏ lệ
+冘 yín: dâm, chần chừ không quyết
+沉/沈 chén: trầm, chìm
+升沉/昇沈 shēngchén: thăng trầm
+沉雄 chénxióng: trầm hùng, tài giỏi có mưu sâu
+沉思 chénsī: trầm tư, suy nghĩ sâu xa
+沉沦/沉淪 chénlún: trầm luân, chìm đắm
+深 shēn: thâm, sâu
+罙 shēn: thâm, sâu (thành phần của 深)
+深沉 shēnchén: thâm trầm, sâu sắc kín đáo
+深交 shēnjiāo: thâm giao, bạn bè thân thiết
+深情 shēnqíng: thâm tình, lòng yêu thương sâu xa
+根深蒂固 gēnshēn dìgù: căn thâm đế cố, bền vững không thể lay chuyển
+冬天 dōngtiān: đông thiên, ngày mùa đông
+立冬 lìdōng: lập đông, tiết lập đông
+初冬 chūdōng: sơ đông, đầu mùa đông
+残冬/殘冬 cándōng: tàn đông, cuối đông
+冬至 dōngzhì: đông chí
+雨 yǔ: vũ, mưa
+谷雨 gǔyǔ: cốc vũ, mưa lành (1 trong 24 tiết khí, khoảng 20-21/4)
+夜雨 yèyǔ: dạ vũ, mưa đêm
+风雨/風雨 fēngyǔ: phong vũ, mưa gió
+雷雨 léiyǔ: lôi vũ, mưa và sấm sét
+雨雪 yǔxuě: vũ tuyết, mưa và tuyết
+灵/靈 líng: linh, thần linh, linh thiêng
+霝 líng: linh, mưa lất phất (phần trên của 靈)
+巫 wū: vu, thầy cúng
+灵魂/靈魂 línghún: linh hồn
+威灵/威靈 wēilíng: uy linh, cao cả linh thiêng
+心灵/心靈 xīnlíng: tâm linh
+神灵/神靈 shénlíng: thần linh, vị thần mầu nhiệm
+灵性/靈性 língxìng: linh tính
+山谷 shāngǔ: sơn cốc, khe núi
+穷谷/窮谷 qióng gǔ: cùng cốc, hốc núi xa xôi vắng vẻ
+包容 bāoróng: bao dung, chứa hết tất cả
+不容 bùróng: bất dung, không dung thứ
+形容 xíngróng: hình dung, dáng vẻ bên ngoài
+宽容/寬容 kuānróng: khoan dung
+欲 yù: dục, ham muốn
+欲望 yùwàng: dục vọng, sự ham muốn
+色欲 sèyù: sắc dục, lòng ham muốn sắc đẹp
+六欲 liùyù: lục dục, sáu điều ham muốn (Phật giáo)
+欲界 yùjiè: dục giới, cõi ham muốn (Phật giáo)
+刀 dāo: đao, con dao
+宝刀/寶刀 bǎodāo: bảo đao, con dao quý
+大刀 dàdāo: đại đao, đao lớn (binh khí thời xưa)
+刀剑/刀劍 dāojiàn: đao kiếm, gươm đao
+剪刀 jiǎndāo: tiễn đao, cái kéo
+号召/號召 hàozhào: hiệu triệu, kêu gọi
+召见/召見 zhàojiàn: triệu kiến, vua/cấp trên gọi cấp dưới đến gặp
+召回 zhàohuí: triệu hồi, gọi về
 
 
 
