@@ -2162,7 +2162,6 @@ chǒu: xấu
 长城 chángchéng: trường thành, vạn lý trường thành
 城市 chéngshì: thành thị, thành phố
 场/場 chǎng: trường, sân, bãi
-____
 机场 jīchǎng: cơ trường, sân bay
 市场/市場 shìchǎng: thị trường, chợ
 都市 dūshì: đô thị (chủ yếu văn viết, 城市 phổ biến hơn)
@@ -2292,7 +2291,7 @@ ____
 択 zé: trạch, chọn (dị thể)
 录/録 lù: lục, ghi chép
 ----------------------------------------------------------------
-22/12/2026
+24/12/2026
 录音/録音 lùyīn: lục âm, ghi âm
 登 dēng: đăng, leo lên
 登录/登錄 dēnglù: đăng lục, đăng nhập
@@ -2300,23 +2299,28 @@ ____
 记录 jìlù: ký lục, ghi chép, bản ghi
 目录 mù lù: mục lục, thư mục, mục lục
 录取 lù qǔ: lục thủ, trúng tuyển, được chấp nhận
-提
-思 sì/sāi: tứ, ý nghĩ (đọc sì trong 诗思/文思) | sāi: (đọc trong 于思)
-诗思 shīsì: thi tứ, ý thơ
-文思 wénsì: văn tứ, mạch văn, ý văn
-于思 yúsāi: vu tai, râu ria rậm rạp
 男女 nánnǚ: nam nữ, đàn ông và đàn bà
-男人 nánrén: nam nhân, đàn ông
-长男/長男 zhǎngnán: trưởng nam, con trai đầu
-次男 cìnán: thứ nam, con trai thứ
-奋/奮 fèn: phấn, hăng hái, ra sức
-兴奋/興奮 xīngfèn: hưng phấn, phấn khích
+振动 zhèndòng: chấn động, rung động
+振兴/振興 zhènxīng: chấn hưng, khôi phục (thường đi với nền kinh tế)
 振奋 zhènfèn: chấn phấn, phấn chấn
-奋斗/奮鬥 fèndòu: phấn đấu
-奋起/奮起 fènqǐ: phấn khởi, vùng lên
-畐 fú: phúc, bình rượu đầy
-福 fú: phúc, phước lành
+畐 fú: phúc, giàu có, hưng vượng
+福 fú: phúc, may mắn, phước lành
+幸福 xìngfú: hạnh phúc
+祝福 zhùfú: chúc phúc
+福利 fúlì: phúc lợi
+福气 fúqì: phúc khí
 富 fù: phú, giàu có
+丰富 fēngfù: phong phú
+富有 fùyǒu: phú hữu, giàu có
+财/財 cái: tài, tài sản, của cải
+财务/財務 cái wù: tài vụ, tài chính
+理财 lǐcái: lý tài, quản lý tài chính
+投 tóu: đầu, ném, thả
+投资 tóuzī: đầu tư
+投票 tóupiào: đầu phiếu, bỏ phiếu
+投资理财 tóuzī lǐcái: đầu tư lý tài, đầu tư và quản lý tài chính
+财产 cáichǎn: tài sản
+财富 cáifù
 富户/富戶 fùhù: phú hộ, nhà giàu
 富贵/富貴 fùguì: phú quý, giàu sang
 土 tǔ: thổ, đất
