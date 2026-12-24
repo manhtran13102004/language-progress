@@ -63,8 +63,9 @@ def ensure_audio_model():
         cardTemplates=[
             {
                 "Name": "Card 1",
-                "Front": TERM_HTML + "\n{{Audio}}",
-                "Back": "{{FrontSide}}\n\n<hr id=answer>\n\n{{Back}}" + REVEAL_HINTS_JS,
+                # Audio only on the answer side (both cards) — plays after reveal.
+                "Front": TERM_HTML,
+                "Back": "{{FrontSide}}\n\n<hr id=answer>\n\n{{Back}}\n{{Audio}}" + REVEAL_HINTS_JS,
             },
             {
                 "Name": "Card 2",
