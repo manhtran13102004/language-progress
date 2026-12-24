@@ -2320,33 +2320,39 @@ chǒu: xấu
 投票 tóupiào: đầu phiếu, bỏ phiếu
 投资理财 tóuzī lǐcái: đầu tư lý tài, đầu tư và quản lý tài chính
 财产 cáichǎn: tài sản
-财富 cáifù
-富户/富戶 fùhù: phú hộ, nhà giàu
+财富 cáifù: tài phú
+贵/貴 guì: quý, quý giá
+宝贵 bǎoguì: bảo quý, quý báu
+贵姓 guìxìng: quý tính, quý danh
 富贵/富貴 fùguì: phú quý, giàu sang
-土 tǔ: thổ, đất
-水土 shuǐtǔ: thủy thổ, đất đai và khí hậu
-动土/動土 dòngtǔ: động thổ, bắt đầu xây dựng
-风土/風土 fēngtǔ: phong thổ, khí hậu và phong tục địa phương
-正在 zhèngzài: chính tại, đang
+正在 zhèngzài: chính tại, đang (nhấn mạnh hành động đang diễn ra)
 所在 suǒzài: sở tại, nơi chốn
-在家 zàijiā: tại gia, ở nhà
+言 yán: ngôn, lời nói
 意在言外 yì zài yán wài: ý tại ngôn ngoại, ý nằm ngoài lời nói
 存亡 cúnwáng: tồn vong, còn và mất
 生死存亡 shēngsǐ cúnwáng: sinh tử tồn vong, sống chết còn mất
-里 lǐ: lý, làng | dặm (500m) | (giản thể còn dùng thay 裡: bên trong)
-里长/里長 lǐzhǎng: lý trưởng, người đứng đầu làng
-乡里/鄉里 xiānglǐ: hương lý, làng xóm
-邻里/鄰里 línlǐ: lân lý, hàng xóm láng giềng
+家乡 jiāxiāng: gia hương, quê hương
+老家 lǎojiā: lão gia, quê hương
+舛 chuǎn: suyễn, ngang trái
+粦 lín: lân, lân tinh
+邻/隣 lín: lân, lân cận
+邻居 línjū: lân cư, hàng xóm
 千里 qiānlǐ: thiên lý, nghìn dặm
 千里马/千里馬 qiānlǐmǎ: thiên lý mã, ngựa tốt
 公里 gōnglǐ: công lý, ki-lô-mét
 埋 mái: mai, chôn, vùi, che lấp
-隐姓埋名/隱姓埋名 yǐnxìng máimíng: ẩn danh, giấu tên họ
+埋头 mái tóu: mai đầu, cặm cụi, cắm cúi
+伏 fú: phục, ẩn nấp
+起伏 qǐfú: khởi phục, thăng trầm
 埋伏 máifú: mai phục
-埋葬 máizàng: mai táng, chôn cất
-埋没/埋沒 máimò: mai một, bị vùi lấp
-坐禅/坐禪 zuòchán: tọa thiền, ngồi thiền
-面壁 miànbì: diện bích, quay mặt vào tường
+埋没 máimò: mai một, bị vùi lấp
+禅 chán: thiền
+坐禅 zuòchán: tọa thiền, ngồi thiền
+
+25/12/2026
+座 zuò
+座位 zuòwèi
+星座
 上座 shàngzuò: thượng tọa, ghế trên (cũng là danh xưng nhà sư)
 圻 qí: kỳ, bờ cõi, biên giới (Bắc Kỳ/Trung Kỳ/Nam Kỳ: 北圻/中圻/南圻)
 灶/竈 zào: táo, bếp
