@@ -152,7 +152,7 @@ Logic lives in `scripts/audio_utils.py`, shared by `import_to_anki.py` (new note
 - **Hanzi written on the card** (`audio_utils._zh_hanzi_in_card()`) is the second lookup,
   for Fronts not in the map: many Fronts now carry Hanzi ("鸡 jī", "东/東 dōng",
   "下个星期/下周 | ..."), so the Hanzi before any "|" is spoken (single-char variants ->
-  first only; multi-char alternatives -> all, comma-joined). Hand-added reverse-style notes
+  first only; multi-char forms of equal length sharing one reading, "服务/服務 fúwù" -> first only; other alternatives -> all, comma-joined). Hand-added reverse-style notes
   ("mỗi" -> "每 (měi)") use the Hanzi leading the Back. Confirmed by ear 2026-12-02.
 - **The pinyin fallback** (`audio_utils._pinyin_spaced()`) still runs for any Front not in the
   map: strip tone diacritics (base letters stay aligned 1:1 with the original), run

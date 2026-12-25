@@ -791,7 +791,7 @@ chǒu: xấu
 早上 zǎoshang: tảo thượng, morning
 中午 zhōngwǔ: trung ngọ, buổi trưa
 午 wǔ: ngọ, noon
-後 hòu: hậu, sau
+后/後 hòu: hậu, sau
 夜 yè: dạ, night
 晚 wǎn: vãn, tối (trong từ ghép)
 晚上 wǎnshang: vãn thượng, buổi tối
@@ -2104,7 +2104,7 @@ chǒu: xấu
 筆 bǐ: bút (phồn thể)
 坴 lù: lục, cục đất (chữ cổ)
 埶 yì: nghệ, tài năng trồng trọt
-熱 rè: nhiệt, nóng
+熱 rè: nhiệt, nóng (phồn thể)
 頭 tóu: đầu (phồn thể)
 師 shī: sư (phồn thể)
 塊 kuài: khối, cục (phồn thể)
@@ -2178,7 +2178,7 @@ chǒu: xấu
 战争/戰争 zhànzhēng: chiến tranh
 战斗/戰鬥 zhàndòu: chiến đấu
 实战/実戦 shízhàn: thực chiến, áp dụng thực tế (giống tiếng Việt)
-鬥爭 dòuzhēng: đấu tranh
+斗争/鬥爭 dòuzhēng: đấu tranh
 闹/鬧 nào: náo, ồn ào
 热闹 rènao: nhiệt náo, náo nhiệt
 闹钟 nàozhōng: náo chung, đồng hồ báo thức

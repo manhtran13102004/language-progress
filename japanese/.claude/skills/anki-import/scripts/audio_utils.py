@@ -191,8 +191,11 @@ def _zh_hanzi_in_card(front, back):
     "下个星期/下周 | xià ge xīngqī/ xià zhōu"). Speaking that Hanzi is the reliable path;
     the pinyin fallback would drop the Hanzi and guess from pinyin alone. Only the part
     before "|" counts (the rest is the pinyin gloss). Single-character runs separated by
-    "/" are simplified/traditional variants of one character -> speak just the first;
-    multi-character runs are alternative words -> speak them all, comma-separated.
+    "/" are simplified/traditional variants of one character -> speak just the first.
+    Multi-character forms of equal length sharing one reading ("服务/服務 fúwù") are
+    variants too -> speak only the first, or the word is heard twice. Anything else
+    ("下个星期/下周 | xià ge xīngqī/ xià zhōu") is alternative words -> speak them all,
+    comma-separated.
 
     Hand-added reverse-style notes ("mỗi" -> "每 (měi)") have no Hanzi on the Front but
     start the Back with it; that leading run is used then.
@@ -201,6 +204,10 @@ def _zh_hanzi_in_card(front, back):
     if runs:
         if all(len(r) == 1 for r in runs):
             return runs[0]
+        # A "/" in the reading leaves a part without Hanzi, so it fails this check.
+        forms = [_ZH_HANZI_RUN_RE.findall(part) for part in front.split("/")]
+        if len(forms) > 1 and all(forms) and len({len("".join(f)) for f in forms}) == 1:
+            return "，".join(forms[0])
         return "，".join(runs)
     if back:
         m = _ZH_LEADING_HANZI_RE.match(back)
