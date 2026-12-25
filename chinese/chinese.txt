@@ -2350,9 +2350,9 @@ chǒu: xấu
 坐禅 zuòchán: tọa thiền, ngồi thiền
 
 25/12/2026
-座 zuò
-座位 zuòwèi
-星座
+座 zuò: tọa, chỗ ngồi
+座位 zuòwèi: tọa vị, chỗ ngồi
+星座 xīng zuò: tinh tọa, cung hoàng đạo
 上座 shàngzuò: thượng tọa, ghế trên (cũng là danh xưng nhà sư)
 圻 qí: kỳ, bờ cõi, biên giới (Bắc Kỳ/Trung Kỳ/Nam Kỳ: 北圻/中圻/南圻)
 灶/竈 zào: táo, bếp
