@@ -1,0 +1,14 @@
+# Đổi nền sáng / tối
+
+Hai skill Claude Code `/nen-sang` và `/nen-toi`: đổi nền Windows, VS Code và hình nền desktop.
+
+## Cài trên máy mới
+
+1. Chép `nen-sang` và `nen-toi` vào `~/.claude/skills/`.
+2. Chép 2 ảnh PNG vào thư mục Pictures của Windows (`[Environment]::GetFolderPath('MyPictures')`), giữ nguyên tên file.
+3. Cài 2 extension VS Code: `mvllow.rose-pine`, `sainnhe.everforest`.
+4. `settings.json` của VS Code phải có sẵn dòng `workbench.colorTheme` (script chỉ thay giá trị, không tự thêm).
+5. Mở phiên Claude Code mới, chạy thử `/nen-sang`.
+6. Nếu dùng Hanzii trên Cốc Cốc: `coccoc://extensions` → bật Chế độ nhà phát triển → Tải tiện ích đã giải nén → chọn `~/.claude/skills/nen-sang/hanzii-theo-windows`.
+
+Đây là bản sao. Khi sửa skill trong `~/.claude/skills/` thì chép lại vào đây.

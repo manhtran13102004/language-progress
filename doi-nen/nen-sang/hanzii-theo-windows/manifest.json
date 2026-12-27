@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Hanzii theo nền Windows",
+  "version": "1.1",
+  "description": "Hanzii tự bật/tắt chế độ ban đêm theo Windows; các trang khác tự tải lại khi Windows đổi nền.",
+  "content_scripts": [
+    { "matches": ["https://hanzii.net/*"], "js": ["content.js"], "run_at": "document_start" },
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "exclude_matches": ["https://hanzii.net/*"],
+      "js": ["tai_lai.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
