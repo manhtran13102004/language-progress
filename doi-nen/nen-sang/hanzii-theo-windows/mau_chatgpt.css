@@ -1,0 +1,12 @@
+/* ChatGPT: chỉ đổi màu vùng bôi đen cho rõ. Trang tự chọn sáng/tối bằng class .dark ở <html>. */
+
+html ::selection {
+  background-color: #286983 !important;
+  color: #fffaf3 !important;
+  -webkit-text-fill-color: #fffaf3 !important;
+}
+html.dark ::selection {
+  background-color: #a7c080 !important;
+  color: #232a2e !important;
+  -webkit-text-fill-color: #232a2e !important;
+}

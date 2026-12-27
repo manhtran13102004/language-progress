@@ -1,14 +1,82 @@
 {
   "manifest_version": 3,
   "name": "Hanzii theo nền Windows",
-  "version": "1.1",
-  "description": "Hanzii tự bật/tắt chế độ ban đêm theo Windows; các trang khác tự tải lại khi Windows đổi nền.",
+  "version": "1.4",
+  "description": "Hanzii, Google, Google Dịch, Excalidraw, GitHub dùng màu Rosé Pine Dawn / Everforest Dark theo nền Windows; các trang khác tự tải lại khi Windows đổi nền. ChatGPT: bôi đen rõ màu hơn.",
   "content_scripts": [
-    { "matches": ["https://hanzii.net/*"], "js": ["content.js"], "run_at": "document_start" },
     {
-      "matches": ["http://*/*", "https://*/*"],
-      "exclude_matches": ["https://hanzii.net/*"],
-      "js": ["tai_lai.js"],
+      "matches": [
+        "https://hanzii.net/*"
+      ],
+      "css": [
+        "mau.css"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "exclude_matches": [
+        "https://hanzii.net/*"
+      ],
+      "js": [
+        "tai_lai.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.google.com/",
+        "https://www.google.com/?*",
+        "https://www.google.com/webhp*",
+        "https://www.google.com/search*",
+        "https://www.google.com.vn/",
+        "https://www.google.com.vn/?*",
+        "https://www.google.com.vn/webhp*",
+        "https://www.google.com.vn/search*",
+        "https://translate.google.com/*",
+        "https://translate.google.com.vn/*"
+      ],
+      "js": [
+        "mau_google.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://excalidraw.com/*"
+      ],
+      "css": [
+        "mau_excalidraw.css"
+      ],
+      "js": [
+        "excalidraw.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://github.com/*",
+        "https://gist.github.com/*"
+      ],
+      "css": [
+        "mau_github.css"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*"
+      ],
+      "css": [
+        "mau_chatgpt.css"
+      ],
       "run_at": "document_start"
     }
   ]

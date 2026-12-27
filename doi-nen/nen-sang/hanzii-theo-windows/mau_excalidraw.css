@@ -1,0 +1,101 @@
+/* Excalidraw: Rosé Pine Dawn (sáng) + Everforest Dark (tối), khớp với VS Code. */
+
+.excalidraw:not(.theme--dark), :root:not(.theme--dark) .excalidraw-app {
+  --default-bg-color: #faf4ed !important;
+  --island-bg-color: #fffaf3 !important;
+  --island-bg-color-alt: #fffaf3 !important;
+  --input-bg-color: #fffaf3 !important;
+  --input-border-color: #cecacd !important;
+  --input-hover-bg-color: #f2e9e1 !important;
+  --input-label-color: #575279 !important;
+  --popup-bg-color: #fffaf3 !important;
+  --popup-secondary-bg-color: #f2e9e1 !important;
+  --popup-text-color: #575279 !important;
+  --popup-text-inverted-color: #faf4ed !important;
+  --button-gray-1: #f2e9e1 !important;
+  --button-gray-2: #ebe2da !important;
+  --button-gray-3: #cecacd !important;
+  --link-color: #286983 !important;
+  --link-color-hover: #286983 !important;
+  --color-selection: #286983 !important;
+  --select-highlight-color: #286983 !important;
+  --focus-highlight-color: #286983 !important;
+  --color-slider-track: #dce8e6 !important;
+  --color-primary: #286983 !important;
+  --color-primary-darker: #1f566c !important;
+  --color-primary-darkest: #1f566c !important;
+  --color-primary-hover: #1f566c !important;
+  --color-brand-hover: #1f566c !important;
+  --color-brand-active: #1f566c !important;
+  --color-primary-light: #dce8e6 !important;
+  --color-primary-light-darker: #dce8e6 !important;
+  --color-surface-lowest: #fffaf3 !important;
+  --color-surface-low: #f2e9e1 !important;
+  --color-surface-mid: #f4ede8 !important;
+  --color-surface-high: #ebe2da !important;
+  --color-on-surface: #575279 !important;
+  --color-surface-primary-container: #dce8e6 !important;
+  --color-on-primary-container: #286983 !important;
+  --color-border-outline: #9893a5 !important;
+  --color-border-outline-variant: #cecacd !important;
+  --color-logo-text: #575279 !important;
+  --button-hover-bg: #ebe2da !important;
+  --scrollbar-thumb: #cecacd !important;
+  --scrollbar-thumb-hover: #9893a5 !important;
+  --color-gray-40: #9893a5 !important;
+  --color-gray-50: #6e6a86 !important;
+  --color-gray-60: #6e6a86 !important;
+}
+
+.excalidraw.theme--dark, .theme--dark .excalidraw {
+  --default-bg-color: #2d353b !important;
+  --island-bg-color: #343f44 !important;
+  --island-bg-color-alt: #343f44 !important;
+  --input-bg-color: #343f44 !important;
+  --input-border-color: #56635f !important;
+  --input-hover-bg-color: #3d484d !important;
+  --input-label-color: #d3c6aa !important;
+  --popup-bg-color: #343f44 !important;
+  --popup-secondary-bg-color: #3d484d !important;
+  --popup-text-color: #d3c6aa !important;
+  --popup-text-inverted-color: #2d353b !important;
+  --button-gray-1: #3d484d !important;
+  --button-gray-2: #475258 !important;
+  --button-gray-3: #56635f !important;
+  --link-color: #7fbbb3 !important;
+  --link-color-hover: #7fbbb3 !important;
+  --color-selection: #7fbbb3 !important;
+  --select-highlight-color: #7fbbb3 !important;
+  --focus-highlight-color: #7fbbb3 !important;
+  --color-slider-track: #3a515d !important;
+  --color-primary: #7fbbb3 !important;
+  --color-primary-darker: #4f7a74 !important;
+  --color-primary-darkest: #4f7a74 !important;
+  --color-primary-hover: #4f7a74 !important;
+  --color-brand-hover: #4f7a74 !important;
+  --color-brand-active: #4f7a74 !important;
+  --color-primary-light: #3a515d !important;
+  --color-primary-light-darker: #3a515d !important;
+  --color-surface-lowest: #343f44 !important;
+  --color-surface-low: #3d484d !important;
+  --color-surface-mid: #232a2e !important;
+  --color-surface-high: #475258 !important;
+  --color-on-surface: #d3c6aa !important;
+  --color-surface-primary-container: #3a515d !important;
+  --color-on-primary-container: #7fbbb3 !important;
+  --color-border-outline: #859289 !important;
+  --color-border-outline-variant: #56635f !important;
+  --color-logo-text: #d3c6aa !important;
+  --button-hover-bg: #475258 !important;
+  --scrollbar-thumb: #56635f !important;
+  --scrollbar-thumb-hover: #859289 !important;
+  --color-gray-40: #859289 !important;
+  --color-gray-50: #a5ae9e !important;
+  --color-gray-60: #a5ae9e !important;
+}
+
+/* Nền giấy vẽ: chỉ hoà màu lúc hiển thị, không đổi dữ liệu bản vẽ hay ảnh xuất ra. */
+.excalidraw { background-color: #faf4ed; }
+.excalidraw.theme--dark { background-color: #2d353b; }
+.excalidraw canvas.static { mix-blend-mode: multiply; }
+.excalidraw.theme--dark canvas.static { mix-blend-mode: lighten; }
