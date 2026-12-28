@@ -2591,22 +2591,24 @@ chǒu: xấu
 永久 yǒngjiǔ: vĩnh cửu, vĩnh viễn
 
 28/12/2026
-永安 yǒng'ān: Vĩnh An, yên ổn lâu dài (Vĩnh Yên)
-永隆 yǒnglóng: Vĩnh Long, mãi mãi hưng thịnh
-林泉 línquán: lâm tuyền, rừng và suối (chỉ nơi ở ẩn)
-甘泉 gānquán: cam tuyền, suối nước ngọt
-九泉 jiǔquán: cửu tuyền, chín suối (âm phủ)
-黄泉 huángquán: hoàng tuyền, suối vàng (cõi âm)
-益 yì: ích, đầy tràn | lợi ích, tăng thêm
-补益/補益 bǔyì: bổ ích, giúp ích
-有益 yǒuyì: hữu ích, có ích
+甘 gān: cam, ngọt
+益 yì: ích, lợi ích
+补益 bǔyì: bổ ích, giúp ích
+有益 yǒuyì: hữu ích, có lợi
 利益 lìyì: lợi ích
 江 jiāng: giang, sông lớn
-长江/長江 Chángjiāng: Trường Giang
 江山 jiāngshān: giang sơn, núi và sông, đất nước
-江湖 jiānghú: giang hồ, sông to hồ lớn | người sống nay đây mai đó
+胡 hú: hồ, râu, họ Hồ
+胡子 húzi: hồ tử, râu
+湖 hú: hồ, hồ nước
 江边/江辺 jiāngbiān: giang biên, bờ sông
+戾/戻 lì: lệ, quay lại
 泪/涙 lèi: lệ, nước mắt
+
+29/12/2026
+流泪 liúlèi
+眼
+眼泪 yǎnlèi
 戾 lì: lệ, bạo ngược, ngang trái
 珠泪/珠涙 zhūlèi: châu lệ, nước mắt như hạt ngọc
 愁泪/愁涙 chóulèi: sầu lệ, nước mắt buồn rầu

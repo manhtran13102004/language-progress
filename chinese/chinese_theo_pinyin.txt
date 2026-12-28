@@ -1,5 +1,5 @@
 # Toàn bộ từ vựng trong chinese.txt, sắp xếp theo pinyin (a→z, theo từng âm tiết, cùng âm thì thanh 1→4, thanh nhẹ sau cùng)
-# Cập nhật ngày 28/12/2026 — 2745 từ vựng + 30 mẫu ngữ pháp/ghi chú; bỏ qua các dòng chưa có pinyin
+# Cập nhật ngày 28/12/2026 — 2742 từ vựng + 30 mẫu ngữ pháp/ghi chú; bỏ qua các dòng chưa có pinyin
 
 ## A
 哀 āi: ai, đau buồn
@@ -160,7 +160,7 @@ bówùguǎn: bảo tàng
 卜 bǔ: bốc, bói toán
 补/補 bǔ: bổ, bổ sung
 补课 bǔkè: bổ khóa, học bù
-补益/補益 bǔyì: bổ ích, giúp ích
+补益 bǔyì: bổ ích, giúp ích
 补足 bǔzú: bổ túc
 步 bù: bộ, đi bộ
 不 bù: bất, không
@@ -215,7 +215,6 @@ chá : tea
 常 cháng: thường, thông thường
 常常 chángcháng: thường thường, hay
 长城 chángchéng: trường thành, vạn lý trường thành
-长江/長江 Chángjiāng: Trường Giang
 chǎng: sân
 厂: radical cliff (chǎng)
 场/場 chǎng: trường, sân, bãi
@@ -619,8 +618,8 @@ fù jīnglǐ: phó giám đốc
 改进 gǎijìn: cải tiến
 干:   radical dry (gān)
 乾 gān: can, khô (phồn thể)
+甘 gān: cam, ngọt
 干净/乾浄 gānjìng: can tịnh, sạch sẽ
-甘泉 gānquán: cam tuyền, suối nước ngọt
 感 gǎn: cảm, cảm nhận, cảm giác
 感到 gǎndào: cảm đáo, cảm thấy (trang trọng hơn, màu sắc hơn)
 感动 gǎndòng: cảm động
@@ -838,8 +837,11 @@ hòumiàn: phía sau
 忽 hū:  hốt, bất ngờ
 虍 hū: hô, vân hổ (hiếm)
 hú: hồ tự nhiên
+胡 hú: hồ, râu, họ Hồ
+湖 hú: hồ, hồ nước
 húli: hồ ly (cáo)
 húluóbo: cà rốt
+胡子 húzi: hồ tử, râu
 虎 hǔ: hổ, con hổ
 户:   radical door, household (hù)
 户 hù: hộ, cửa 1 cánh, nhà
@@ -869,7 +871,6 @@ huáng: yellow
 黄 huáng: hoàng, yellow
 皇 huáng: hoàng, hoàng đế
 黄金 huángjīn: hoàng kim, vàng
-黄泉 huángquán: hoàng tuyền, suối vàng (cõi âm)
 恍 huǎng: hoảng, mơ màng
 灰 huī: hôi, xám, tro
 huí: trở về, đi về
@@ -985,7 +986,6 @@ jiànshēnfáng: phòng gym
 健身房 jiànshēnfáng: kiện thân phòng, phòng gym
 江 jiāng: giang, sông lớn
 江边/江辺 jiāngbiān: giang biên, bờ sông
-江湖 jiānghú: giang hồ, sông to hồ lớn | người sống nay đây mai đó
 江山 jiāngshān: giang sơn, núi và sông, đất nước
 交 jiāo:  giao
 教 jiāo: giáo, dạy
@@ -1055,7 +1055,6 @@ jiǔ: rượu
 酒 jiǔ: tửu, rượu
 久 jiǔ: cửu, lâu, lâu dài
 jiǔdiàn: khách sạn
-九泉 jiǔquán: cửu tuyền, chín suối (âm phủ)
 臼 jiù: cữu, cối
 就 jiù: tựu, ngay, liền
 居 jū: cư, cư trú (văn viết)
@@ -1217,6 +1216,7 @@ lǐmiàn: bên trong
 例 lì: lệ, trường hợp
 吏 lì: lại, quan lại
 隶/隷 lì: lệ, nô lệ
+戾/戻 lì: lệ, quay lại
 戾 lì: lệ, bạo ngược, ngang trái
 立冬 lìdōng: lập đông, tiết lập đông
 力量 lìliàng: lực lượng, sức lực
@@ -1236,7 +1236,6 @@ lǐmiàn: bên trong
 粦 lín: lân, lân tinh
 邻/隣 lín: lân, lân cận
 邻居 línjū: lân cư, hàng xóm
-林泉 línquán: lâm tuyền, rừng và suối (chỉ nơi ở ẩn)
 林业 línyè: lâm nghiệp, ngành lâm nghiệp
 吝 lìn: lận, keo kiệt, tiếc rẻ
 零 líng: linh, 0
@@ -2392,7 +2391,7 @@ yì: vạn vạn
 异/異 yì: dị, khác biệt
 埶 yì: nghệ, tài năng trồng trọt
 億 yì: ức, 100 triệu (phồn thể)
-益 yì: ích, đầy tràn | lợi ích, tăng thêm
+益 yì: ích, lợi ích
 yì bǎi: hundred
 yì bǎi líng yī: 101
 一边 yìbiān: nhất biên, một bên | vừa... vừa...
@@ -2432,10 +2431,8 @@ yǐn: uống (thường dùng trong từ ghép hoặc văn viết)
 泳 yǒng: vịnh, lặn dưới nước
 甬 yǒng: dũng, lối đi ở giữa
 勇 yǒng: dũng, dũng cảm
-永安 yǒng'ān: Vĩnh An, yên ổn lâu dài (Vĩnh Yên)
 永恒 yǒnghéng: vĩnh hằng, vĩnh cửu
 永久 yǒngjiǔ: vĩnh cửu, vĩnh viễn
-永隆 yǒnglóng: Vĩnh Long, mãi mãi hưng thịnh
 勇气 yǒngqì: dũng khí
 勇士 yǒngshì: dũng sĩ
 用 yòng: dụng, dùng
@@ -2470,7 +2467,7 @@ yǒumíng: có tiếng
 有时候 yǒushíhou: hữu thời hậu, có lúc, đôi khi
 有限 yǒuxiàn: hữu hạn
 有些 yǒuxiē: hữu ta, có một số
-有益 yǒuyì: hữu ích, có ích
+有益 yǒuyì: hữu ích, có lợi
 有用 yǒuyòng: hữu dụng, có ích
 yòu: dùng khi một hành động/trạng thái đã xảy ra hoặc đang xảy ra lại
 yòu: phải
