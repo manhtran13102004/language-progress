@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Hanzii theo nền Windows",
-  "version": "1.6",
-  "description": "Hanzii, Google, Google Dịch, Excalidraw, GitHub dùng màu Rosé Pine Dawn / Everforest Dark theo nền Windows; các trang khác tự tải lại khi Windows đổi nền. Hanzii: tự đóng thông báo đòi tắt chặn quảng cáo. ChatGPT: bôi đen rõ hơn. ChatGPT, Google: bỏ popup ở chữ gạch chân chấm.",
+  "version": "1.7",
+  "description": "Hanzii, Google, Google Dịch, Google Trang tính, Excalidraw, GitHub dùng màu Rosé Pine Dawn / Everforest Dark theo nền Windows; các trang khác tự tải lại khi Windows đổi nền. Hanzii: tự đóng thông báo đòi tắt chặn quảng cáo. ChatGPT: bôi đen rõ hơn. ChatGPT, Google: bỏ popup ở chữ gạch chân chấm.",
   "content_scripts": [
     {
       "matches": [
@@ -41,7 +41,8 @@
         "https://www.google.com.vn/webhp*",
         "https://www.google.com.vn/search*",
         "https://translate.google.com/*",
-        "https://translate.google.com.vn/*"
+        "https://translate.google.com.vn/*",
+        "https://docs.google.com/spreadsheets/*"
       ],
       "js": [
         "mau_google.js"

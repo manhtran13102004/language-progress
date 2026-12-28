@@ -62,7 +62,6 @@ lữ, đi xa
 quyền lực
 tế, giúp đỡ
 thanh, trong, sạch
-___
 điều tra
 khởi tố
 ca khúc
@@ -85,6 +84,7 @@ số hiệu
 thắng, chiến thắng
 hoang, hoang tàn (chữ cổ)
 chạy nhanh, chạy đến chạy lui
+___
 đầy đủ, trọn vẹn
 sóng não
 bộc lộ tự nhiên (lưu lộ)

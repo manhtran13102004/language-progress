@@ -9,6 +9,7 @@ Hai skill Claude Code `/nen-sang` và `/nen-toi`: đổi nền Windows, VS Code 
 3. Cài 2 extension VS Code: `mvllow.rose-pine`, `sainnhe.everforest`.
 4. `settings.json` của VS Code phải có sẵn dòng `workbench.colorTheme` (script chỉ thay giá trị, không tự thêm).
 5. Mở phiên Claude Code mới, chạy thử `/nen-sang`.
-6. Nếu dùng Hanzii trên Cốc Cốc: `coccoc://extensions` → bật Chế độ nhà phát triển → Tải tiện ích đã giải nén → chọn `~/.claude/skills/nen-sang/hanzii-theo-windows`. Tiện ích cũng tô màu Google, Google Dịch, Excalidraw, GitHub và làm rõ màu bôi đen trên ChatGPT, bỏ popup ở chữ gạch chân chấm trên ChatGPT và Google (giữ Alt để hiện lại), tự đóng thông báo đòi tắt chặn quảng cáo trên Hanzii. Màu nằm trong các file `mau*`; sửa xong phải bấm tải lại tiện ích.
+6. Nếu dùng Hanzii trên Cốc Cốc: `coccoc://extensions` → bật Chế độ nhà phát triển → Tải tiện ích đã giải nén → chọn `~/.claude/skills/nen-sang/hanzii-theo-windows`. Tiện ích cũng tô màu Google, Google Dịch, Google Trang tính, Excalidraw, GitHub và làm rõ màu bôi đen trên ChatGPT, bỏ popup ở chữ gạch chân chấm trên ChatGPT và Google (giữ Alt để hiện lại), tự đóng thông báo đòi tắt chặn quảng cáo trên Hanzii. Màu nằm trong các file `mau*`; sửa xong phải bấm tải lại tiện ích.
+7. Màu cho Claude Desktop (phiên Claude Code trong app): chép `mau-rose-everforest` vào `~/.claude/skills/`, trong app để Settings > Appearance là System, rồi mở phiên mới. Bản Claude Code mới có thể đổi công cụ tạo màu; khi màu bị mất thì nhờ Claude chép lại `make-colors.js` và chạy `claude plugin test`.
 
 Đây là bản sao. Khi sửa skill trong `~/.claude/skills/` thì chép lại vào đây.
