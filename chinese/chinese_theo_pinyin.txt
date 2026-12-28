@@ -1,5 +1,5 @@
 # Toàn bộ từ vựng trong chinese.txt, sắp xếp theo pinyin (a→z, theo từng âm tiết, cùng âm thì thanh 1→4, thanh nhẹ sau cùng)
-# Cập nhật ngày 27/12/2026 — 2745 từ vựng + 30 mẫu ngữ pháp/ghi chú; bỏ qua các dòng chưa có pinyin
+# Cập nhật ngày 28/12/2026 — 2745 từ vựng + 30 mẫu ngữ pháp/ghi chú; bỏ qua các dòng chưa có pinyin
 
 ## A
 哀 āi: ai, đau buồn
@@ -521,7 +521,7 @@ Fáyǔ: French
 反 fǎn: phản
 反败为胜/反敗為勝 fǎnbài wéishèng: phản bại vi thắng, chuyển bại thành thắng
 反对 fǎnduì: phản đối
-反馈/反饋 fǎnkuì: phản hồi
+反馈/反饋 fǎnkuì: phản quỹ, phản hồi
 反面 fǎnmiàn: phản diện, mặt trái
 反射 fǎnshè: phản xạ
 反思 fǎnsī: phản tư, suy ngẫm, nhìn nhận lại
@@ -1155,7 +1155,7 @@ kuàilè: vui vẻ, hạnh phúc
 狂热 kuángrè: cuồng nhiệt
 况/況 kuàng: huống, tình huống
 kuàngquánshuǐ: nước khoáng
-馈/饋 kuì: quý, phản hồi
+馈/饋 kuì: quỹ, phản hồi
 困 kùn: khốn, khốn khổ
 扩/拡 kuò: khuếch, khuếch đại
 扩大 kuòdà: khuếch đại
@@ -2713,7 +2713,7 @@ zhùyì: chú ý
 注意 zhùyì: chú ý
 装 zhuāng: trang, trang phục
 壮 zhuàng: tráng, cường tráng
-状 zhuàng: trạng, trạng
+状 zhuàng: trạng, trạng thái
 状况 zhuàngkuàng: trạng huống, tình trạng
 隹:   radical short-tailed bird (zhuī)
 准/準 zhǔn: chuẩn, chuẩn xác

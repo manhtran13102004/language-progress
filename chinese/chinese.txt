@@ -2549,7 +2549,7 @@ chǒu: xấu
 普通 pǔtōng: phổ thông, bình thường
 普通人 pǔtōng rén: người bình thường
 普及 pǔjí: phổ cập (thường là kiến thức)
-状 zhuàng: trạng, trạng 
+状 zhuàng: trạng, trạng thái
 况/況 kuàng: huống, tình huống
 情况 qíngkuàng: tình huống, tình hình
 状况 zhuàngkuàng: trạng huống, tình trạng
@@ -2571,8 +2571,8 @@ chǒu: xấu
 虎 hǔ: hổ, con hổ
 老虎 lǎohǔ: lão hổ, con hổ
 马马虎虎 mǎmǎhūhū: qua loa, cẩu thả (thành ngữ)
-馈/饋 kuì: quý, phản hồi
-反馈/反饋 fǎnkuì: phản hồi
+馈/饋 kuì: quỹ, phản hồi
+反馈/反饋 fǎnkuì: phản quỹ, phản hồi
 归/帰 guī: quy, trở về
 回归 huíguī: hồi quy, trở về
 归还 guīhuán: quy hoàn, trả lại
