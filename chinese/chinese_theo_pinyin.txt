@@ -1,5 +1,5 @@
 # Toàn bộ từ vựng trong chinese.txt, sắp xếp theo pinyin (a→z, theo từng âm tiết, cùng âm thì thanh 1→4, thanh nhẹ sau cùng)
-# Cập nhật ngày 29/12/2026 — 2745 từ vựng + 30 mẫu ngữ pháp/ghi chú; bỏ qua các dòng chưa có pinyin
+# Cập nhật ngày 30/12/2026 — 2744 từ vựng + 30 mẫu ngữ pháp/ghi chú; bỏ qua các dòng chưa có pinyin
 
 ## A
 哀 āi: ai, đau buồn
@@ -561,12 +561,12 @@ fēng: gió
 丰/豊 fēng: phong, phong phú, được mùa
 封 fēng: phong, đóng kín, niêm phong
 风/風 fēng: phong, gió
-风度 fēngdù: phong độ, phong thái
+风度/風度 fēngdù: phong độ, phong thái
 丰富 fēngfù: phong phú
-风格 fēnggé: phong cách
-风光 fēngguāng: phong quang, phong cảnh
-风景 fēngjǐng: phong cảnh
-风雨 fēngyǔ: phong vũ, mưa gió
+风格/風格 fēnggé: phong cách
+风光/風光 fēngguāng: phong quang, phong cảnh
+风景/風景 fēngjǐng: phong cảnh
+风雨/風雨 fēngyǔ: phong vũ, mưa gió
 丰足/豊足 fēngzú: phong túc, giàu có đầy đủ
 夆 féng: phùng, gặp gỡ
 逢 féng: phùng, gặp gỡ
@@ -1239,7 +1239,6 @@ lǐmiàn: bên trong
 零 líng: linh, 0
 灵/霊 líng: linh, linh hồn, linh thiêng
 灵魂/霊魂 línghún: linh hồn
-灵性 língxìng: linh tính
 灵性/霊性 língxìng: linh tính
 令 lìng: lệnh
 另 lìng: lánh, khác
@@ -2051,7 +2050,7 @@ wàng: quên
 忘记 wàngjì: vong ký, quên
 玩儿 wánr: ngoạn nhi, chơi
 威 wēi: uy, uy quyền
-威风 wēifēng: uy phong, oai phong
+威风/威風 wēifēng: uy phong, oai phong
 威力 wēilì: uy lực, sức mạnh áp đảo
 威信 wēixìn: uy tín
 wéi: duy trì
@@ -2213,7 +2212,7 @@ xīn: trái tim
 辛:   radical bitter (xīn)
 新 xīn: tân, mới
 Xīnjiāpō: Singapore
-心灵 xīnlíng: tâm linh, tâm hồn
+心灵/心霊 xīnlíng: tâm linh, tâm hồn
 新年 xīnnián: tân niên, năm mới
 心算 xīnsuàn: tâm toán, tính nhẩm
 xìn: thư
@@ -2303,7 +2302,7 @@ yǎnchàng: biểu diễn, hát
 yǎnchànghuì: buổi hòa nhạc
 yǎnjing: mắt
 眼睛 yǎnjing: nhãn tình, đôi mắt
-眼泪 yǎnlèi: nhãn lệ, nước mắt
+眼泪/眼涙 yǎnlèi: nhãn lệ, nước mắt
 yǎnyuán: diễn viên
 彦 yàn: ngạn, người hiền trí, tài đức
 宴 yàn: yến, yến tiệc
@@ -2341,7 +2340,7 @@ yě: cũng
 页 yè: hiệt, trang
 业/業 yè: nghiệp, sự nghiệp
 夜 yè: dạ, đêm tối
-夜间 yèjiān: dạ gian, ban đêm
+夜间/夜間 yèjiān: dạ gian, ban đêm
 业务/業務 yèwù: nghiệp vụ, công việc
 业余 yèyú: nghiệp dư, không chuyên
 yī: quần áo

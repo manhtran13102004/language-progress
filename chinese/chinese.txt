@@ -2610,7 +2610,7 @@ chǒu: xấu
 眼 yǎn: nhãn, mắt
 睛 jīng: tình, con ngươi trong mắt
 眼睛 yǎnjing: nhãn tình, đôi mắt
-眼泪 yǎnlèi: nhãn lệ, nước mắt
+眼泪/眼涙 yǎnlèi: nhãn lệ, nước mắt
 棺 guān: quan, quan tài, áo quan
 冘 yín: dâm, chần chừ không quyết
 沉/沈 chén: trầm, chìm
@@ -2626,27 +2626,26 @@ chǒu: xấu
 残忍 cánrěn: tàn nhẫn
 至 zhì: chí, đến (văn viết)
 夜 yè: dạ, đêm tối
-夜间 yèjiān: dạ gian, ban đêm
+夜间/夜間 yèjiān: dạ gian, ban đêm
 风/風 fēng: phong, gió
-风雨 fēngyǔ: phong vũ, mưa gió
-风格 fēnggé: phong cách
-风景 fēngjǐng: phong cảnh
-风光 fēngguāng: phong quang, phong cảnh
-风度 fēngdù: phong độ, phong thái
+风雨/風雨 fēngyǔ: phong vũ, mưa gió
+风格/風格 fēnggé: phong cách
+风景/風景 fēngjǐng: phong cảnh
+风光/風光 fēngguāng: phong quang, phong cảnh
+风度/風度 fēngdù: phong độ, phong thái
 灵/霊 líng: linh, linh hồn, linh thiêng
-心灵 xīnlíng: tâm linh, tâm hồn
-灵性 língxìng: linh tính
+心灵/心霊 xīnlíng: tâm linh, tâm hồn
+灵性/霊性 língxìng: linh tính
 魂 hún: hồn, linh hồn
 灵魂/霊魂 línghún: linh hồn
 威 wēi: uy, uy quyền
-威风 wēifēng: uy phong, oai phong
+威风/威風 wēifēng: uy phong, oai phong
 威力 wēilì: uy lực, sức mạnh áp đảo
 威信 wēixìn: uy tín
 神 shén: thần, thần linh
 
 30/12/2026
 神灵/神霊 shénlíng: thần linh, vị thần mầu nhiệm
-灵性/霊性 língxìng: linh tính
 山谷 shāngǔ: sơn cốc, khe núi
 穷谷/窮谷 qióng gǔ: cùng cốc, hốc núi xa xôi vắng vẻ
 包容 bāoróng: bao dung, chứa hết tất cả
