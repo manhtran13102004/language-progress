@@ -1,5 +1,5 @@
 # Toàn bộ từ vựng trong chinese.txt, sắp xếp theo pinyin (a→z, theo từng âm tiết, cùng âm thì thanh 1→4, thanh nhẹ sau cùng)
-# Cập nhật ngày 28/12/2026 — 2742 từ vựng + 30 mẫu ngữ pháp/ghi chú; bỏ qua các dòng chưa có pinyin
+# Cập nhật ngày 29/12/2026 — 2745 từ vựng + 30 mẫu ngữ pháp/ghi chú; bỏ qua các dòng chưa có pinyin
 
 ## A
 哀 āi: ai, đau buồn
@@ -154,7 +154,6 @@ bówùguǎn: bảo tàng
 博学多闻 bóxué duōwén: bác học đa văn, học rộng nghe nhiều
 不大 bú dà: bất đại, không lớn, không... lắm
 不对 búduì: bất đối, không đúng
-不见棺材不落泪/不見棺材不落涙 bú jiàn guāncai bú luòlèi: chưa thấy quan tài chưa nhỏ lệ
 不客气 bú kèqi: bất khách khí, đừng khách sáo, không có gì
 不用 búyòng: bất dụng, không cần
 卜 bǔ: bốc, bói toán
@@ -194,7 +193,8 @@ cài: món ăn, rau
 参加 cānjiā: tham gia
 cāntīng: nhà hàng, phòng ăn (khá thông dụng)
 参照 cānzhào: tham chiếu
-残冬 cándōng: tàn đông, cuối đông
+残 cán: tàn, tàn nhẫn
+残忍 cánrěn: tàn nhẫn
 cáng: trốn
 艸: radical grass (position)　（cǎo)
 艹: radical grass (upper)（cǎo)
@@ -231,9 +231,7 @@ chē: xe
 臣 chén: thần, bề tôi
 辰 chén: thần, thìn, địa chi thứ 5
 沉/沈 chén: trầm, chìm
-沉沦/沈淪 chénlún: trầm luân, chìm đắm
 沉思/沈思 chénsī: trầm tư, suy nghĩ sâu xa
-沉雄/沈雄 chénxióng: trầm hùng, tài giỏi có mưu sâu
 称 chēng: xưng, danh xưng
 成 chéng: thành, hoàn thành
 承 chéng: thừa, nhận lấy
@@ -266,7 +264,6 @@ chí: hồ, bể (bé, chứa nước)
 重 chóng: trùng, lặp lại (âm khác của 重 zhòng)
 重逢 chóngféng: trùng phùng, gặp lại
 愁 chóu: sầu, buồn
-愁泪/愁涙 chóulèi: sầu lệ, nước mắt buồn rầu
 愁闷 chóumèn: sầu muộn, buồn phiền
 chǒu: xấu
 丑/醜 chǒu: sửu, xấu xí
@@ -431,10 +428,8 @@ dōng: eastern
 东/東 dōng: đông, Eastern
 冬 dōng: đông, winter
 东边 dōngbian: đông biên, phía đông
-冬天 dōngtiān: đông thiên, ngày mùa đông
 东西 dōngxī: đông tây, đồ đạc
 dōngxi: đồ vật
-冬至 dōngzhì: đông chí
 dòng: động
 动 dòng: động
 动/動 dòng: động
@@ -565,8 +560,13 @@ fěnsè: màu hồng (ngắn gọn)
 fēng: gió
 丰/豊 fēng: phong, phong phú, được mùa
 封 fēng: phong, đóng kín, niêm phong
+风/風 fēng: phong, gió
+风度 fēngdù: phong độ, phong thái
 丰富 fēngfù: phong phú
-风雨/風雨 fēngyǔ: phong vũ, mưa gió
+风格 fēnggé: phong cách
+风光 fēngguāng: phong quang, phong cảnh
+风景 fēngjǐng: phong cảnh
+风雨 fēngyǔ: phong vũ, mưa gió
 丰足/豊足 fēngzú: phong túc, giàu có đầy đủ
 夆 féng: phùng, gặp gỡ
 逢 féng: phùng, gặp gỡ
@@ -668,7 +668,6 @@ gēn: cùng với/ theo (gēn + sb + do st)
 根 gēn: căn, rễ cây
 根本 gēnběn: căn bản
 根据/根拠 gēnjù: căn cứ, dựa vào
-根深蒂固 gēnshēn dìgù: căn thâm đế cố, bền vững không thể lay chuyển
 gēn wǒ dú: đọc cùng tôi
 艮 gěn: cấn, quẻ Cấn
 艮:   radical stop (gèn) (primarily for phonetic function)
@@ -716,7 +715,6 @@ gǔ: trống
 骨 gǔ: cốt, xương
 穀 gǔ: cốc, ngũ cốc (phồn thể)
 gǔjì: di tích lịch sử
-谷雨 gǔyǔ: cốc vũ, mưa lành (1 trong 24 tiết khí, khoảng 20-21/4)
 故 gù: cố, cũ
 雇 gù: cố, thuê
 固 gù: cố, kiên cố
@@ -732,6 +730,7 @@ guān: close
 关 guān: quan, đóng
 官 guān: quan
 观 guān: quan, quan sát
+棺 guān: quan, quan tài, áo quan
 关闭 guānbì: quan bế, đóng, tắt
 观点 guāndiǎn: quan điểm
 官吏 guānlì: quan lại
@@ -892,6 +891,7 @@ huì (ngoài có thể, biết làm): sẽ (vd: huì xiàyǔ)
 彗星 huìxīng: tuệ tinh, sao chổi
 会员 huìyuán: hội viên
 会员卡 huìyuán kǎ: hội viên tạp, thẻ hội viên
+魂 hún: hồn, linh hồn
 活 huó: hoạt, sống
 活动 huódòng: hoạt động
 huǒ: fire
@@ -1037,6 +1037,7 @@ jìnqù: đi vào trong
 京 jīng: kinh đô thủ đô
 晶 jīng: tinh, sáng sủa
 经/経 jīng: kinh, trải qua
+睛 jīng: tình, con ngươi trong mắt
 经济/経済 jīngjì: kinh tế
 经济思考 jīngjì sīkǎo: kinh tế tư khảo, tư duy kinh tế
 jīnglǐ: giám đốc, quản lý
@@ -1192,7 +1193,6 @@ Lǎozǐ: Lão Tử
 了 le: liễu, rồi, đã
 雷 léi: lôi, sấm
 雷鸣/雷鳴 léimíng: lôi minh, sấm vang
-雷雨 léiyǔ: lôi vũ, mưa và sấm sét
 lèi: mệt
 累 lèi: lụy, mệt
 类/類 lèi: loại, loài
@@ -1217,8 +1217,6 @@ lǐmiàn: bên trong
 吏 lì: lại, quan lại
 隶/隷 lì: lệ, nô lệ
 戾/戻 lì: lệ, quay lại
-戾 lì: lệ, bạo ngược, ngang trái
-立冬 lìdōng: lập đông, tiết lập đông
 力量 lìliàng: lực lượng, sức lực
 历史 lìshǐ: lịch sử
 利益 lìyì: lợi ích
@@ -1239,14 +1237,15 @@ lǐmiàn: bên trong
 林业 línyè: lâm nghiệp, ngành lâm nghiệp
 吝 lìn: lận, keo kiệt, tiếc rẻ
 零 líng: linh, 0
-灵/霊 líng: linh, thần linh, linh thiêng
-霝 líng: linh, mưa lất phất (phần trên của 靈)
+灵/霊 líng: linh, linh hồn, linh thiêng
 灵魂/霊魂 línghún: linh hồn
+灵性 língxìng: linh tính
 灵性/霊性 língxìng: linh tính
 令 lìng: lệnh
 另 lìng: lánh, khác
 㐬 liú: lưu, chảy (chữ cổ)
 流 liú: lưu, chảy, lưu động
+流泪 liúlèi: lưu lệ, rơi nước mắt
 流露 liúlù: lưu lộ, bộc lộ (tự nhiên)
 流水 liúshuǐ: lưu thủy, nước chảy
 流通 liútōng: lưu thông
@@ -1754,16 +1753,18 @@ shéi: who
 谁 shéi: thùy, ai
 身 shēn: thân, thân thể
 申 shēn: thân, trình bày, khai báo
+罙 shēn: thâm, sâu (chữ cổ)
 深 shēn: thâm, sâu
-罙 shēn: thâm, sâu (thành phần của 深)
-深沉/深沈 shēnchén: thâm trầm, sâu sắc kín đáo
+深度 shēndù: thâm độ, độ sâu
 深交 shēnjiāo: thâm giao, bạn bè thân thiết
-深情 shēnqíng: thâm tình, lòng yêu thương sâu xa
+深情 shēnqíng: thâm tình, tình cảm sâu sắc
 申请/申請 shēnqǐng: thân thỉnh, nộp đơn
 申请书 shēnqǐngshū: thân thỉnh thư, đơn xin
+深入 shēnrù: thâm nhập, tìm hiểu, nghiên cứu sâu
 身上 shēnshang: thân thượng, trên người
 shēntǐ: cơ thể/ sức khỏe
 身体 shēntǐ: thân thể, body
+神 shén: thần, thần linh
 神灵/神霊 shénlíng: thần linh, vị thần mầu nhiệm
 shénma shíhou: lúc nào, khi nào
 shénme: what
@@ -1778,7 +1779,6 @@ shēng: sound
 昇 shēng: thăng, bay (phồn thể)
 shēngbìng: bị bệnh
 生病 shēngbìng: sinh bệnh, mắc bệnh
-升沉/昇沈 shēngchén: thăng trầm
 生存 shēngcún: sinh tồn
 生活 shēnghuó: sinh hoạt, cuộc sống
 升级 shēngjí: thăng cấp, nâng cấp
@@ -2050,7 +2050,10 @@ wàn: vạn
 wàng: quên
 忘记 wàngjì: vong ký, quên
 玩儿 wánr: ngoạn nhi, chơi
-威灵/威霊 wēilíng: uy linh, cao cả linh thiêng
+威 wēi: uy, uy quyền
+威风 wēifēng: uy phong, oai phong
+威力 wēilì: uy lực, sức mạnh áp đảo
+威信 wēixìn: uy tín
 wéi: duy trì
 囗:   radical enclosure (wéi)
 韦/韋 wéi: vi, da thú đã thuộc mềm, họ Vi
@@ -2087,7 +2090,6 @@ wèntí: câu hỏi
 wǒ guānxīn nǐ: tôi quan tâm bạn
 wò: nằm
 乌/烏 wū: ô, con quạ, màu đen
-巫 wū: vu, thầy cúng
 乌龙茶 wūlóngchá: ô long trà, trà ô long
 乌云/烏雲 wūyún: ô vân, mây đen
 无/無 wú: vô, không
@@ -2211,7 +2213,7 @@ xīn: trái tim
 辛:   radical bitter (xīn)
 新 xīn: tân, mới
 Xīnjiāpō: Singapore
-心灵/心霊 xīnlíng: tâm linh
+心灵 xīnlíng: tâm linh, tâm hồn
 新年 xīnnián: tân niên, năm mới
 心算 xīnsuàn: tâm toán, tính nhẩm
 xìn: thư
@@ -2296,9 +2298,12 @@ yánjiū: nghiên cứu
 yánjiūshēng: nghiên cứu sinh
 yánsè: color
 颜色 yánsè: nhan sắc, màu sắc
+眼 yǎn: nhãn, mắt
 yǎnchàng: biểu diễn, hát
 yǎnchànghuì: buổi hòa nhạc
 yǎnjing: mắt
+眼睛 yǎnjing: nhãn tình, đôi mắt
+眼泪 yǎnlèi: nhãn lệ, nước mắt
 yǎnyuán: diễn viên
 彦 yàn: ngạn, người hiền trí, tài đức
 宴 yàn: yến, yến tiệc
@@ -2335,9 +2340,10 @@ yě: cũng
 夜 yè: dạ, night
 页 yè: hiệt, trang
 业/業 yè: nghiệp, sự nghiệp
+夜 yè: dạ, đêm tối
+夜间 yèjiān: dạ gian, ban đêm
 业务/業務 yèwù: nghiệp vụ, công việc
 业余 yèyú: nghiệp dư, không chuyên
-夜雨 yèyǔ: dạ vũ, mưa đêm
 yī: quần áo
 一: radical one (yī)
 衣:   radical clothes (yī)
@@ -2422,7 +2428,6 @@ yīnyuè: âm nhạc
 yǐn: uống (thường dùng trong từ ghép hoặc văn viết)
 廴 yǐn: dẫn, bước dài
 尹 yǐn: doãn, cai quản, họ Doãn
-饮泪/飲涙 yǐnlèi: ẩm lệ, nuốt nước mắt, khóc thầm
 营/営 yíng: doanh, kinh doanh, doanh trại
 影 yǐng: ảnh, bóng，điện ảnh
 映 yìng: ánh, chiếu
@@ -2492,10 +2497,8 @@ yú: cá
 禹 yǔ: vũ, vua Vũ
 与 yǔ: dữ, trao cho
 予 yǔ: dư, cho, tặng
-雨 yǔ: vũ, mưa
 语法 yǔfǎ: ngữ pháp
 yǔsǎn: umbrella
-雨雪 yǔxuě: vũ tuyết, mưa và tuyết
 聿/肀 yù: duật, tay cầm bút
 预/預 yù: dự, trước, chuẩn bị
 驭 yù: ngự, cầm cương, điều khiển, chế ngự
@@ -2658,6 +2661,7 @@ zhǐ: giấy
 智 zhì: trí, trí tuệ
 誌 zhì: chí, chí hướng (phồn thể)
 稚 zhì: trĩ, trẻ con
+至 zhì: chí, đến (văn viết)
 智慧 zhìhuì: trí tuệ
 质量/質量 zhìliàng: chất lượng
 质问 zhìwèn: chất vấn
@@ -2692,7 +2696,6 @@ zhōngtóu: giờ (lượng từ)
 帚 zhǒu: chửu, cái chổi
 zhū: lợn
 猪 zhū: trư, con lợn
-珠泪/珠涙 zhūlèi: châu lệ, nước mắt như hạt ngọc
 猪仔 zhūzǎi: trư tử, lợn con
 竹:   radical bamboo (zhú)
 ⺮:   radical bamboo (zhú) (upper position)

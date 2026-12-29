@@ -2607,44 +2607,44 @@ chǒu: xấu
 
 29/12/2026
 流泪 liúlèi: lưu lệ, rơi nước mắt
-眼
-睛
-眼睛 yǎnjing
-眼泪 yǎnlèi
-戾 lì: lệ, bạo ngược, ngang trái
-珠泪/珠涙 zhūlèi: châu lệ, nước mắt như hạt ngọc
-愁泪/愁涙 chóulèi: sầu lệ, nước mắt buồn rầu
-饮泪/飲涙 yǐnlèi: ẩm lệ, nuốt nước mắt, khóc thầm
-不见棺材不落泪/不見棺材不落涙 bú jiàn guāncai bú luòlèi: chưa thấy quan tài chưa nhỏ lệ
+眼 yǎn: nhãn, mắt
+睛 jīng: tình, con ngươi trong mắt
+眼睛 yǎnjing: nhãn tình, đôi mắt
+眼泪 yǎnlèi: nhãn lệ, nước mắt
+棺 guān: quan, quan tài, áo quan
 冘 yín: dâm, chần chừ không quyết
 沉/沈 chén: trầm, chìm
-升沉/昇沈 shēngchén: thăng trầm
-沉雄/沈雄 chénxióng: trầm hùng, tài giỏi có mưu sâu
 沉思/沈思 chénsī: trầm tư, suy nghĩ sâu xa
-沉沦/沈淪 chénlún: trầm luân, chìm đắm
+罙 shēn: thâm, sâu (chữ cổ)
 深 shēn: thâm, sâu
-罙 shēn: thâm, sâu (thành phần của 深)
-深沉/深沈 shēnchén: thâm trầm, sâu sắc kín đáo
+深度 shēndù: thâm độ, độ sâu
+深入 shēnrù: thâm nhập, tìm hiểu, nghiên cứu sâu
 深交 shēnjiāo: thâm giao, bạn bè thân thiết
-深情 shēnqíng: thâm tình, lòng yêu thương sâu xa
-根深蒂固 gēnshēn dìgù: căn thâm đế cố, bền vững không thể lay chuyển
-冬天 dōngtiān: đông thiên, ngày mùa đông
-立冬 lìdōng: lập đông, tiết lập đông
+深情 shēnqíng: thâm tình, tình cảm sâu sắc
 初冬 chūdōng: sơ đông, đầu mùa đông
-残冬 cándōng: tàn đông, cuối đông
-冬至 dōngzhì: đông chí
-雨 yǔ: vũ, mưa
-谷雨 gǔyǔ: cốc vũ, mưa lành (1 trong 24 tiết khí, khoảng 20-21/4)
-夜雨 yèyǔ: dạ vũ, mưa đêm
-风雨/風雨 fēngyǔ: phong vũ, mưa gió
-雷雨 léiyǔ: lôi vũ, mưa và sấm sét
-雨雪 yǔxuě: vũ tuyết, mưa và tuyết
-灵/霊 líng: linh, thần linh, linh thiêng
-霝 líng: linh, mưa lất phất (phần trên của 靈)
-巫 wū: vu, thầy cúng
+残 cán: tàn, tàn nhẫn
+残忍 cánrěn: tàn nhẫn
+至 zhì: chí, đến (văn viết)
+夜 yè: dạ, đêm tối
+夜间 yèjiān: dạ gian, ban đêm
+风/風 fēng: phong, gió
+风雨 fēngyǔ: phong vũ, mưa gió
+风格 fēnggé: phong cách
+风景 fēngjǐng: phong cảnh
+风光 fēngguāng: phong quang, phong cảnh
+风度 fēngdù: phong độ, phong thái
+灵/霊 líng: linh, linh hồn, linh thiêng
+心灵 xīnlíng: tâm linh, tâm hồn
+灵性 língxìng: linh tính
+魂 hún: hồn, linh hồn
 灵魂/霊魂 línghún: linh hồn
-威灵/威霊 wēilíng: uy linh, cao cả linh thiêng
-心灵/心霊 xīnlíng: tâm linh
+威 wēi: uy, uy quyền
+威风 wēifēng: uy phong, oai phong
+威力 wēilì: uy lực, sức mạnh áp đảo
+威信 wēixìn: uy tín
+神 shén: thần, thần linh
+
+30/12/2026
 神灵/神霊 shénlíng: thần linh, vị thần mầu nhiệm
 灵性/霊性 língxìng: linh tính
 山谷 shāngǔ: sơn cốc, khe núi
