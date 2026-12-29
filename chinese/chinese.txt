@@ -2606,8 +2606,10 @@ chǒu: xấu
 泪/涙 lèi: lệ, nước mắt
 
 29/12/2026
-流泪 liúlèi
+流泪 liúlèi: lưu lệ, rơi nước mắt
 眼
+睛
+眼睛 yǎnjing
 眼泪 yǎnlèi
 戾 lì: lệ, bạo ngược, ngang trái
 珠泪/珠涙 zhūlèi: châu lệ, nước mắt như hạt ngọc
