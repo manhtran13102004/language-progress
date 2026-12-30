@@ -2707,7 +2707,10 @@ chǒu: xấu
 白班 báibān: bạch ban, ca ngày
 早班 zǎobān: tảo ban, ca sáng
 开会 kāihuì: khai hội, họp
-假/仮
+叚 jiǎ: giả, giả dối (chữ cổ)
+
+1/1/2027
+假/仮 jià: giá, kỳ nghỉ, ngày nghỉ
 休假 
 年假 
 放假 fàngjià

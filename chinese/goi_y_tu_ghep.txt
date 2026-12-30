@@ -354,3 +354,31 @@ Gợi ý từ ghép (ghép từ các chữ đã học) — chép dòng muốn h�
 沉默/沈黙 chénmò: trầm mặc, im lặng (默) (JP 沈黙 ちんもく)
 深刻 shēnkè: thâm khắc, sâu sắc (刻) (JP 深刻 しんこく: nghiêm trọng)
 眼镜/眼鏡 yǎnjìng: nhãn kính, kính mắt (镜) (JP 眼鏡 めがね)
+
+30/12/2026
+写真 xiězhēn: tả chân, ảnh chân dung (JP 写真 しゃしん: bức ảnh)
+文学 wénxué: văn học (JP 文学 ぶんがく)
+数学 shùxué: số học, toán học (JP 数学 すうがく)
+学者 xuézhě: học giả (JP 学者 がくしゃ)
+学界 xuéjiè: học giới, giới học thuật (JP 学界 がっかい)
+读者/読者 dúzhě: độc giả (JP 読者 どくしゃ)
+外界 wàijiè: ngoại giới, thế giới bên ngoài (JP 外界 がいかい)
+业界/業界 yèjiè: nghiệp giới, giới trong ngành (JP 業界 ぎょうかい)
+眼界 yǎnjiè: nhãn giới, tầm mắt, tầm hiểu biết
+期望 qīwàng: kỳ vọng, mong đợi
+食欲 shíyù: thực dục, cảm giác thèm ăn (JP 食欲 しょくよく)
+剑道/剣道 jiàndào: kiếm đạo (JP 剣道 けんどう)
+宽大/寛大 kuāndà: khoan đại, rộng rãi, khoan hồng (JP 寛大 かんだい)
+美容 měiróng: mỹ dung, làm đẹp (JP 美容 びよう)
+大会 dàhuì: đại hội (JP 大会 たいかい)
+加班 jiābān: gia ban, tăng ca
+班长 bānzhǎng: ban trưởng, lớp trưởng (JP 班長 はんちょう)
+楼上 lóushàng: lâu thượng, tầng trên
+楼下 lóuxià: lâu hạ, tầng dưới
+放心 fàngxīn: phóng tâm, yên tâm
+(cần học thêm 1 chữ mới)
+希望 xīwàng: hy vọng (希) (JP 希望 きぼう)
+世界 shìjiè: thế giới (世) (JP 世界 せかい)
+科学 kēxué: khoa học (科) (JP 科学 かがく)
+留学 liúxué: lưu học, du học (留) (JP 留学 りゅうがく)
+苦恼/苦悩 kǔnǎo: khổ não, đau khổ (苦) (JP 苦悩 くのう)
