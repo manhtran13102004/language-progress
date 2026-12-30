@@ -323,6 +323,12 @@ def split_term_reading(front, lang):
 
 
 # --- Splitting a Chinese Back into Hán Việt and the actual meaning --------------------
+# "<term> <hán việt>" pairs whose Hán Việt is also a main meaning in everyday Vietnamese
+# ("冬 đông", "问题 vấn đề"): the visible meaning has to include it. Curated by hand.
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "hanviet_la_nghia.json"),
+          encoding="utf-8") as _f:
+    _HANVIET_IS_MEANING = set(json.load(_f))
+
 _VI_SYLLABLES_RE = re.compile(r"[^\W\d_]+(?: [^\W\d_]+)*")
 
 
@@ -332,7 +338,10 @@ def split_hanviet_meaning(term, back):
     The text before the first comma counts as Hán Việt only when it has exactly one
     syllable per Hanzi of the simplified form. Returns ('', '') when there is nothing to
     hide: no comma (Hán Việt is itself the meaning: '风格' -> 'phong cách'), phrases
-    without Hán Việt, grammar notes. Such cards keep showing Back."""
+    without Hán Việt, grammar notes. Such cards keep showing Back.
+
+    When the pair is listed in hanviet_la_nghia.json the Hán Việt is a real meaning too,
+    so it is kept in the visible part: ('冬', 'đông, winter') -> ('đông', 'đông, winter')."""
     hanzi = _ZH_SCRIPT_RE.findall(re.split(r"[/／|｜]", term)[0])
     text = back.replace("&nbsp;", " ").replace("\u00a0", " ")
     parts = re.split(r"[,，;；]", text, maxsplit=1)
@@ -344,4 +353,7 @@ def split_hanviet_meaning(term, back):
         return "", ""
     if len(hanviet.split()) != len(hanzi):
         return "", ""
+    if (f"{term} {hanviet}" in _HANVIET_IS_MEANING
+            and not re.search(rf"(?<!\w){re.escape(hanviet)}(?!\w)", meaning, re.IGNORECASE)):
+        meaning = f"{hanviet}, {meaning}"
     return hanviet, meaning

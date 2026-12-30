@@ -127,7 +127,16 @@ opens by itself on the answer side. `audio_utils.split_hanviet_meaning()` takes 
 the first comma of Back when it has exactly one syllable per Hanzi; otherwise both fields stay
 empty and the card shows Back as before (Hán Việt is itself the meaning, phrases without Hán
 Việt, old pinyin-only notes). Back is **unchanged** — dedup, audio and `delete_notes.py` key on
-it. `import_to_anki.py` fills the fields automatically. Changing a note's Back means updating
+it. `import_to_anki.py` fills the fields automatically.
+
+**When the Hán Việt is also a main meaning in Vietnamese, the visible Meaning must contain it**
+(2026-12-30, user request): 冬 shows "đông, winter", 问题 shows "vấn đề, câu hỏi". Such pairs are
+listed as `"<Term> <hán việt>"` in `scripts/hanviet_la_nghia.json`. **Before every zh import**, go
+through the new words and add the ones that qualify: the Hán Việt is a word people really use in
+Vietnamese, with the same sense as the Chinese. Leave out readings only seen inside compounds
+(吃 ngật, 水 thủy) and false friends (颜色 nhan sắc, 大家 đại gia).
+
+Changing a note's Back means updating
 Hán Việt/Meaning too, or the reverse card keeps showing the old meaning.
 
 ## Audio

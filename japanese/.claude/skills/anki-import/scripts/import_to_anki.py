@@ -155,6 +155,7 @@ def main():
     # avoids that, and lets us tell true duplicates (Front AND Back match an
     # existing note) apart from front-collisions (Front matches, Back differs).
     added, skipped_dup, pending, errors = [], [], [], []
+    hidden_hanviet = []
     for front, back in entries:
         esc_front = front.replace('"', '\\"')
         existing_ids = invoke("findNotes", query=f'deck:"{args.deck}" Front:"{esc_front}"')
@@ -191,6 +192,8 @@ def main():
                     if hanviet:
                         fields[HANVIET_FIELD] = hanviet
                         fields[MEANING_FIELD] = meaning
+                        if hanviet.lower() not in meaning.lower():
+                            hidden_hanviet.append(f"{term} {hanviet} | {meaning}")
         if voice:
             try:
                 speak_text = tts_text_for(front, args.lang, back)
@@ -231,6 +234,12 @@ def main():
             print(f"  - {f}: new = \"{b}\" | existing = {existing_backs}")
         print("\nAsk the user which of these to add anyway, then re-run with "
               "--force-add \"front1,front2\" (or --force-add-all) to add them.")
+
+    if hidden_hanviet:
+        print("\nHán Việt hidden on the reverse card (if one is also a main Vietnamese meaning, "
+              "add it to hanviet_la_nghia.json and update the note's Meaning):")
+        for h in hidden_hanviet:
+            print(f"  - {h}")
 
     if errors:
         print(f"\nErrors on {len(errors)} note(s):")
