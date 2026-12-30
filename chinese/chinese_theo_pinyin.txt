@@ -185,9 +185,9 @@ bùshǎo: khá nhiều (ko dùng duō)
 才能 cáinéng: tài năng
 财务/財務 cái wù: tài vụ, tài chính
 采 cǎi: thái, hái
+採 cǎi: thái, hái, nhặt (phồn thể)
 cài: món ăn, rau
 菜 cài: thái, rau, món ăn
-採 cài: hái, nhặt (phồn thể)
 参 cān: tham, tham gia
 参观 cānguān: tham quan
 参加 cānjiā: tham gia
@@ -773,8 +773,8 @@ guógē: quốc
 过/過 guò: quá, đi qua, trải qua
 
 ## H
+哈哈 hāhā: ha ha, cười haha
 hāmìguā: dưa lưới
-哈哈 haha: khẩu hợp, cười haha
 还 hái: hoàn, vẫn còn
 还是 háishì: hoàn thị, hay là | vẫn là
 还有 háiyǒu: hoàn hữu, còn có, ngoài ra

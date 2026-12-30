@@ -19,6 +19,9 @@ VOICES = {
 AUDIO_MODEL = "Basic (and reversed card) + Audio"
 # Field holding the reading hidden behind the {{hint:...}} button, per language.
 READING_FIELD = {"zh": "Pinyin", "ja": "Romaji"}
+# zh only: Back split in two so the reverse card can hide the Hán Việt behind a hint.
+HANVIET_FIELD = "Hán Việt"
+MEANING_FIELD = "Meaning"
 
 # Playback speed passed to edge-tts. The default rate is too fast to follow while
 # learning; -20% was picked by ear. It is part of the audio filename hash below, so
@@ -317,3 +320,28 @@ def split_term_reading(front, lang):
     if lang == "zh" and not _is_pinyin_reading(reading):
         return front, ""
     return term, reading
+
+
+# --- Splitting a Chinese Back into Hán Việt and the actual meaning --------------------
+_VI_SYLLABLES_RE = re.compile(r"[^\W\d_]+(?: [^\W\d_]+)*")
+
+
+def split_hanviet_meaning(term, back):
+    """('夜间/夜間', 'dạ gian, ban đêm') -> ('dạ gian', 'ban đêm').
+
+    The text before the first comma counts as Hán Việt only when it has exactly one
+    syllable per Hanzi of the simplified form. Returns ('', '') when there is nothing to
+    hide: no comma (Hán Việt is itself the meaning: '风格' -> 'phong cách'), phrases
+    without Hán Việt, grammar notes. Such cards keep showing Back."""
+    hanzi = _ZH_SCRIPT_RE.findall(re.split(r"[/／|｜]", term)[0])
+    text = back.replace("&nbsp;", " ").replace("\u00a0", " ")
+    parts = re.split(r"[,，;；]", text, maxsplit=1)
+    if not hanzi or len(parts) < 2:
+        return "", ""
+    hanviet = re.sub(r"\s+", " ", unicodedata.normalize("NFC", parts[0])).strip()
+    meaning = parts[1].strip()
+    if not meaning or not _VI_SYLLABLES_RE.fullmatch(hanviet):
+        return "", ""
+    if len(hanviet.split()) != len(hanzi):
+        return "", ""
+    return hanviet, meaning

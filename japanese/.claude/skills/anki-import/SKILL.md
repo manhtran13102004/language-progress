@@ -119,6 +119,17 @@ On the answer side both templates end with a small script that auto-clicks the h
 (added 2026-12-08, user request), so the reading shows on its own after "Show Answer".
 Editing a split note by hand in Anki means editing Term/Pinyin too, not only Front.
 
+## Hidden Hán Việt (hint button, zh only)
+
+Fields **Hán Việt** and **Meaning** (added 2026-12-30, user request): on the reverse card
+(Vietnamese -> Chinese) the question shows Meaning, with the Hán Việt behind a hint link that
+opens by itself on the answer side. `audio_utils.split_hanviet_meaning()` takes the text before
+the first comma of Back when it has exactly one syllable per Hanzi; otherwise both fields stay
+empty and the card shows Back as before (Hán Việt is itself the meaning, phrases without Hán
+Việt, old pinyin-only notes). Back is **unchanged** — dedup, audio and `delete_notes.py` key on
+it. `import_to_anki.py` fills the fields automatically. Changing a note's Back means updating
+Hán Việt/Meaning too, or the reverse card keeps showing the old meaning.
+
 ## Audio
 
 Every note gets a third **Audio** field (`[sound:....mp3]`, edge-tts neural voices:

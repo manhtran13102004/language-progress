@@ -279,7 +279,7 @@ Bắt buộc dùng ít nhất **5** trong các từ sau (gạch chân khi dùng)
 | 吧 | ba | nhé, đi (đề nghị) |
 | 啊 | a | à, nhé (cảm thán) |
 | 对 | duì | đúng vậy |
-| 哈哈 | hāha | haha |
+| 哈哈 | hāhā | haha |
 | 下午 | xiàwǔ | buổi chiều |
 | 可是 | kěshì | nhưng mà |
 | 哪儿 | nǎr | ở đâu |

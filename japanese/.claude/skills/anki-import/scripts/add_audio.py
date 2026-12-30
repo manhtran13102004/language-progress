@@ -37,6 +37,10 @@ def invoke(action, **params):
 
 TERM_HTML = ('{{#Term}}<div class="term" data-deck="{{Deck}}">{{Term}}</div>'
              '{{hint:Pinyin}}{{hint:Romaji}}{{/Term}}{{^Term}}{{Front}}{{/Term}}')
+# Question of the reverse card: Meaning with the Hán Việt behind a hint link, or the
+# whole Back when it wasn't split (Japanese, no Hán Việt, Hán Việt is the meaning).
+BACK_HTML = ('{{#Meaning}}<div>{{Meaning}}</div>{{hint:Hán Việt}}{{/Meaning}}'
+             '{{^Meaning}}{{Back}}{{/Meaning}}')
 # Appended to both answer templates: auto-clicks the hint links so the pinyin/romaji
 # shows by itself once the answer is revealed (question side stays hidden).
 REVEAL_HINTS_JS = ("\n<script>document.querySelectorAll('a.hint')"
@@ -58,7 +62,8 @@ def ensure_audio_model():
     invoke(
         "createModel",
         modelName=AUDIO_MODEL,
-        inOrderFields=["Front", "Back", "Audio", "Term", "Pinyin", "Romaji"],
+        inOrderFields=["Front", "Back", "Audio", "Term", "Pinyin", "Romaji",
+                       "Hán Việt", "Meaning"],
         css=styling["css"] + TERM_CSS,
         cardTemplates=[
             {
@@ -69,7 +74,7 @@ def ensure_audio_model():
             },
             {
                 "Name": "Card 2",
-                "Front": "{{Back}}",
+                "Front": BACK_HTML,
                 "Back": "{{FrontSide}}\n\n<hr id=answer>\n\n" + TERM_HTML + "\n{{Audio}}" + REVEAL_HINTS_JS,
             },
         ],

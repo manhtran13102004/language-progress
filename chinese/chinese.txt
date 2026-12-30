@@ -1167,7 +1167,7 @@ chǒu: xấu
 尖 jiān: tiêm, nhọn
 尾 wěi: vĩ, đuôi
 吧 ba: ba, nhé
-哈哈 haha: khẩu hợp, cười haha
+哈哈 hāhā: ha ha, cười haha
 可是 kěshì: khả thị, nhưng
 兄 xiōng: huynh, anh trai
 兑 duì: đoái, đổi
@@ -2148,7 +2148,7 @@ chǒu: xấu
 弔 diào: điếu, treo (phồn thể)
 喫 chī: khiết, ăn uống (phồn thể)
 裏 lǐ: lý, bên trong (phồn thể)
-採 cài: hái, nhặt (phồn thể)
+採 cǎi: thái, hái, nhặt (phồn thể)
 系/係 xì: hệ, buộc, nối, hệ thống
 穀 gǔ: cốc, ngũ cốc (phồn thể)
 童 tóng: đồng, đứa trẻ

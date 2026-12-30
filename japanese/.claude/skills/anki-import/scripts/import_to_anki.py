@@ -10,7 +10,8 @@ import random
 import urllib.request
 
 from audio_utils import (VOICES, AUDIO_MODEL, READING_FIELD, tts_text_for, audio_filename,
-                         synth_bytes, split_term_reading)
+                         synth_bytes, split_term_reading,
+                         HANVIET_FIELD, MEANING_FIELD, split_hanviet_meaning)
 from english_utils import add_ipa_if_word
 
 TEXT_ONLY_LANGS = {"en"}
@@ -184,6 +185,12 @@ def main():
             if reading:
                 fields["Term"] = term
                 fields[READING_FIELD[args.lang]] = reading
+                if args.lang == "zh":
+                    # Reverse card shows Meaning and hides the Hán Việt behind a hint.
+                    hanviet, meaning = split_hanviet_meaning(term, back)
+                    if hanviet:
+                        fields[HANVIET_FIELD] = hanviet
+                        fields[MEANING_FIELD] = meaning
         if voice:
             try:
                 speak_text = tts_text_for(front, args.lang, back)
