@@ -2646,145 +2646,43 @@ chǒu: xấu
 
 30/12/2026
 神灵/神霊 shénlíng: thần linh, vị thần mầu nhiệm
-山谷 shāngǔ: sơn cốc, khe núi
-穷谷/窮谷 qióng gǔ: cùng cốc, hốc núi xa xôi vắng vẻ
-包容 bāoróng: bao dung, chứa hết tất cả
+神话 shénhuà: thần thoại
+山谷 shāngǔ: sơn cốc, khe núi, thung lũng
+包容 bāoróng: bao dung, độ lượng
 不容 bùróng: bất dung, không dung thứ
-形容 xíngróng: hình dung, dáng vẻ bên ngoài
+形容 xíngróng: hình dung, miêu tả, diễn tả
+宽/寛 kuān: khoan, rộng
+宽度 kuāndù: khoan độ, chiều rộng
+宽广 kuānguǎng: khoan quảng, rộng lớn, bao la
 宽容/寛容 kuānróng: khoan dung
 欲 yù: dục, ham muốn
+望 wàng: vọng, nhìn xa, mong muốn
 欲望 yùwàng: dục vọng, sự ham muốn
-色欲 sèyù: sắc dục, lòng ham muốn sắc đẹp
+色欲 sèyù: sắc dục, ham muốn tình dục
 六欲 liùyù: lục dục, sáu điều ham muốn (Phật giáo)
+界 jiè: giới, ranh giới, giới hạn
+界限 jièxiàn: giới hạn
+边界 biānjiè: biên giới, ranh giới
+国界 guójiè: quốc giới, biên giới quốc gia
 欲界 yùjiè: dục giới, cõi ham muốn (Phật giáo)
-刀 dāo: đao, con dao
-宝刀 bǎodāo: bảo đao, con dao quý
 大刀 dàdāo: đại đao, đao lớn (binh khí thời xưa)
-刀剑/刀剣 dāojiàn: đao kiếm, gươm đao
-剪刀 jiǎndāo: tiễn đao, cái kéo
+剑/剣 jiàn: kiếm, thanh kiếm
+长剑 chángjiàn: trường kiếm
+刀剑/刀剣 dāojiàn: đao kiếm
 号召 hàozhào: hiệu triệu, kêu gọi
-召见/召見 zhàojiàn: triệu kiến, vua/cấp trên gọi cấp dưới đến gặp
-召回 zhàohuí: triệu hồi, gọi về
-恼
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-HSK 1 (Hanzii)
+信号 xìnhào: tín hiệu 
+召见/召見 zhàojiàn: triệu kiến (thường là cấp trên gọi cấp dưới)
+召回 zhàohuí: triệu hồi, gọi về, đưa người trở về
+恼/悩 nǎo: não, phiền não
+烦恼 fánnǎo: phiền não
 本子 běnzi: bản tử, quyển vở
 课本 kèběn: khóa bản, sách giáo khoa
 课文 kèwén: khóa văn, bài khóa, bài đọc
-读书 dúshū: độc thư, đọc sách, đi học
+读书/読書 dúshū: độc thư, đọc sách, học hành
 书包 shūbāo: thư bao, cặp sách
+写 xiě: tả, viết, chép
+写字 xiězì: tả tự, viết chữ
+写信 xiěxìn: tả tín, viết thư
 听写 tīngxiě: thính tả, nghe viết chính tả
 学生 xuésheng: học sinh
 大学 dàxué: đại học
@@ -2794,12 +2692,28 @@ HSK 1 (Hanzii)
 小学 xiǎoxué: tiểu học
 小学生 xiǎoxuéshēng: tiểu học sinh, học sinh tiểu học
 学院 xuéyuàn: học viện
+教学 jiàoxué: giáo học, giảng dạy
+楼 lóu: lầu, tòa nhà
+高楼 gāolóu: cao lầu, nhà cao tàng
 教学楼 jiàoxuélóu: giáo học lâu, tòa nhà dạy học
 上学 shàngxué: thượng học, đi học
+上课 shàngkè: thượng khóa, lên lớp, vào học
+放 fàng: phóng, tan học
 放学 fàngxué: phóng học, tan học
+班 bān: ban, ca làm việc
 上班 shàngbān: thượng ban, đi làm
 下班 xiàbān: hạ ban, tan làm
+夜班 yèbān: dạ ban, ca đêm
+白班 báibān: bạch ban, ca ngày
+早班 zǎobān: tảo ban, ca sáng
 开会 kāihuì: khai hội, họp
+假/仮
+休假 
+年假 
+放假 fàngjià
+假期 jiàqī
+假话 jiǎhuà
+假如 jiǎrú
 请假/請仮 qǐngjià: thỉnh giả, xin nghỉ phép
 放假/放仮 fàngjià: phóng giả, nghỉ (lễ, hè)
 工人 gōngrén: công nhân
