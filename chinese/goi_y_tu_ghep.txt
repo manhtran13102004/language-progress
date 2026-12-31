@@ -382,3 +382,40 @@ Gợi ý từ ghép (ghép từ các chữ đã học) — chép dòng muốn h�
 科学 kēxué: khoa học (科) (JP 科学 かがく)
 留学 liúxué: lưu học, du học (留) (JP 留学 りゅうがく)
 苦恼/苦悩 kǔnǎo: khổ não, đau khổ (苦) (JP 苦悩 くのう)
+
+31/12/2026
+客人 kèrén: khách nhân, khách (JP 客人 きゃくじん)
+客气 kèqi: khách khí, khách sáo, lịch sự
+客观/客観 kèguān: khách quan (JP 客観 きゃっかん)
+请客 qǐngkè: thỉnh khách, mời khách, đãi ăn
+玩具 wánjù: ngoạn cụ, đồ chơi (JP 玩具 がんぐ)
+病假 bìngjià: bệnh giả, nghỉ ốm
+假日 jiàrì: giả nhật, ngày nghỉ
+假定/仮定 jiǎdìng: giả định (JP 仮定 かてい)
+假装/仮装 jiǎzhuāng: giả trang, giả vờ (JP 仮装 かそう: hóa trang)
+班级 bānjí: ban cấp, lớp học
+国内 guónèi: quốc nội, trong nước (JP 国内 こくない)
+国民 guómín: quốc dân (JP 国民 こくみん)
+全国 quánguó: toàn quốc (JP 全国 ぜんこく)
+国王 guówáng: quốc vương, vua (JP 国王 こくおう)
+口渴/口渇 kǒukě: khẩu khát, khát nước (JP 口渇 こうかつ, hiếm)
+经过/経過 jīngguò: kinh quá, đi qua, trải qua (JP 経過 けいか)
+通过/通過 tōngguò: thông quá, thông qua, vượt qua (kỳ thi) (JP 通過 つうか)
+过年 guònián: quá niên, ăn Tết
+难过 nánguò: nan quá, buồn, khó chịu
+过期 guòqī: quá kỳ, quá hạn, hết hạn
+过分/過分 guòfèn: quá phận, quá đáng (JP 過分 かぶん)
+亲近 qīnjìn: thân cận, gần gũi
+近视/近視 jìnshì: cận thị (JP 近視 きんし)
+站台 zhàntái: trạm đài, sân ga
+拿手 náshǒu: nã thủ, sở trường, giỏi (món gì, việc gì)
+后来 hòulái: hậu lai, sau đó, về sau
+从来 cónglái: tòng lai, từ trước đến nay (JP 従来 じゅうらい)
+本来 běnlái: bản lai, vốn dĩ, ban đầu (JP 本来 ほんらい)
+未来 wèilái: vị lai, tương lai (JP 未来 みらい)
+(cần học thêm 1 chữ mới)
+附近 fùjìn: phụ cận, gần đây, vùng lân cận (附) (JP 付近 ふきん)
+接近 jiējìn: tiếp cận, đến gần (接) (JP 接近 せっきん)
+过程/過程 guòchéng: quá trình (程) (JP 過程 かてい)
+超过/超過 chāoguò: siêu quá, vượt quá (超) (JP 超過 ちょうか)
+紧张/緊張 jǐnzhāng: khẩn trương, căng thẳng, hồi hộp (紧) (JP 緊張 きんちょう)

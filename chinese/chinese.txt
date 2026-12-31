@@ -1976,7 +1976,7 @@ chǒu: xấu
 愁闷 chóumèn: sầu muộn, buồn phiền
 烦/煩 fán: phiền, phiền não, khó chịu
 烦闷 fánmèn: phiền muộn, buồn phiền
-烦恼 fánnǎo: phiền não
+烦恼/煩悩 fánnǎo: phiền não
 排 pái: bài, bài trừ
 排除 páichú: bài trừ, loại bỏ
 排球 páiqiú: bài cầu, bóng chuyền
@@ -2652,8 +2652,8 @@ chǒu: xấu
 不容 bùróng: bất dung, không dung thứ
 形容 xíngróng: hình dung, miêu tả, diễn tả
 宽/寛 kuān: khoan, rộng
-宽度 kuāndù: khoan độ, chiều rộng
-宽广 kuānguǎng: khoan quảng, rộng lớn, bao la
+宽度/寛度 kuāndù: khoan độ, chiều rộng
+宽广/寛広 kuānguǎng: khoan quảng, rộng lớn, bao la
 宽容/寛容 kuānróng: khoan dung
 欲 yù: dục, ham muốn
 望 wàng: vọng, nhìn xa, mong muốn
@@ -2667,14 +2667,14 @@ chǒu: xấu
 欲界 yùjiè: dục giới, cõi ham muốn (Phật giáo)
 大刀 dàdāo: đại đao, đao lớn (binh khí thời xưa)
 剑/剣 jiàn: kiếm, thanh kiếm
-长剑 chángjiàn: trường kiếm
+长剑/長剣 chángjiàn: trường kiếm
 刀剑/刀剣 dāojiàn: đao kiếm
 号召 hàozhào: hiệu triệu, kêu gọi
 信号 xìnhào: tín hiệu 
 召见/召見 zhàojiàn: triệu kiến (thường là cấp trên gọi cấp dưới)
 召回 zhàohuí: triệu hồi, gọi về, đưa người trở về
 恼/悩 nǎo: não, phiền não
-烦恼 fánnǎo: phiền não
+烦恼/煩悩 fánnǎo: phiền não
 本子 běnzi: bản tử, quyển vở
 课本 kèběn: khóa bản, sách giáo khoa
 课文 kèwén: khóa văn, bài khóa, bài đọc
@@ -2694,7 +2694,7 @@ chǒu: xấu
 学院 xuéyuàn: học viện
 教学 jiàoxué: giáo học, giảng dạy
 楼 lóu: lầu, tòa nhà
-高楼 gāolóu: cao lầu, nhà cao tàng
+高楼 gāolóu: cao lầu, nhà cao tầng
 教学楼 jiàoxuélóu: giáo học lâu, tòa nhà dạy học
 上学 shàngxué: thượng học, đi học
 上课 shàngkè: thượng khóa, lên lớp, vào học
@@ -2709,52 +2709,65 @@ chǒu: xấu
 开会 kāihuì: khai hội, họp
 叚 jiǎ: giả, giả dối (chữ cổ)
 
-1/1/2027
-假/仮 jià: giá, kỳ nghỉ, ngày nghỉ
-休假 
-年假 
-放假 fàngjià
-假期 jiàqī
-假话 jiǎhuà
-假如 jiǎrú
-请假/請仮 qǐngjià: thỉnh giả, xin nghỉ phép
-放假/放仮 fàngjià: phóng giả, nghỉ (lễ, hè)
+31/12/2026
+班 bān: ban, lớp
+假/仮 jià: giả, kỳ nghỉ, ngày nghỉ
+休假 xiūjià: hưu giả, nghỉ phép
+要 yào: yếu, sẽ 
+年假 niánjià: niên giả, ngày phép năm
+放假 fàngjià: phóng giả, được nghỉ
+假期 jiàqī: giả kỳ, kỳ nghỉ
+假话 jiǎhuà: giả thoại, lời nói dối
+假如 jiǎrú: giả như, nếu như
+请假/請仮 qǐngjià: thỉnh giả, xin phép nghỉ
 工人 gōngrén: công nhân
-国 guó: quốc, đất nước
 国家 guójiā: quốc gia, đất nước
 中国 Zhōngguó: Trung Quốc
+文化 wénhuà: văn hóa
 外国 wàiguó: ngoại quốc, nước ngoài
 国外 guówài: quốc ngoại, ở nước ngoài
 外语 wàiyǔ: ngoại ngữ
 北京 Běijīng: Bắc Kinh
 家人 jiārén: gia nhân, người nhà
+耶 yē: da, cảm thán yeah
 爷爷/爺爺 yéye: gia gia, ông nội
 奶奶 nǎinai: nãi nãi, bà nội
+亥 hài: hợi, địa chi thứ 12
+孩 hái: hài, đứa trẻ
 孩子 háizi: hài tử, đứa trẻ, con cái
 小朋友 xiǎopéngyǒu: tiểu bằng hữu, bạn nhỏ, trẻ em
 男人 nánrén: nam nhân, đàn ông
 女人 nǚrén: nữ nhân, phụ nữ
-男生 nánshēng: nam sinh, con trai
-女生 nǚshēng: nữ sinh, con gái
+男生 nánshēng: nam sinh
+女生 nǚshēng: nữ sinh
 男孩儿 nánháir: nam hài nhi, bé trai
 女孩儿 nǚháir: nữ hài nhi, bé gái
+玩 wán: ngoạn, chơi
 老人 lǎorén: lão nhân, người già
 病人 bìngrén: bệnh nhân
 别人 biérén: biệt nhân, người khác
 网友/網友 wǎngyǒu: võng hữu, bạn trên mạng
 名字 míngzi: danh tự, tên
 谢谢/謝謝 xièxie: tạ tạ, cảm ơn
+客 kè: khách
 不客气 bú kèqi: bất khách khí, đừng khách sáo, không có gì
 对不起 duìbuqǐ: đối bất khởi, xin lỗi
+买不起 mǎi bu qǐ: mại bất khởi, không mua nổi
 没事儿 méishìr: một sự nhi, không sao
 没什么 méi shénme: một thập ma, không có gì
+区别 qūbié: khu biệt, sự khác biệt
 再见 zàijiàn: tái kiến, tạm biệt
-见面 jiànmiàn: kiến diện, gặp mặt
+见面 jiànmiàn: kiến diện, gặp mặt, gặp nhau
 请进 qǐng jìn: thỉnh tiến, mời vào
 请坐 qǐng zuò: thỉnh tọa, mời ngồi
 坐下 zuòxià: tọa hạ, ngồi xuống
 饿/餓 è: ngạ, đói
-渴 kě: khát
+匃 gài: cái, ăn xin
+曰 yuē: viết, nói (chữ cổ)
+曷 hé: hạt, cái gì, tại sao, khi nào (chữ cổ)
+渴/渇 kě: khát, khát nước, khát vọng
+渴望/渇望 kěwàng: khát vọng, khao khát
+和平 hépíng: hòa bình
 吃饭 chīfàn: ngật phạn, ăn cơm
 午饭 wǔfàn: ngọ phạn, bữa trưa
 晚饭 wǎnfàn: vãn phạn, bữa tối
@@ -2762,10 +2775,10 @@ chǒu: xấu
 商场 shāngchǎng: thương trường, trung tâm thương mại
 钱包 qiánbāo: tiền bao, ví tiền
 电影院 diànyǐngyuàn: điện ảnh viện, rạp chiếu phim
+红包 hóngbāo: hồng bao, bao lì xì
 电视机 diànshìjī: điện thị cơ, cái tivi
 洗手间 xǐshǒujiān: tẩy thủ gian, nhà vệ sinh
 房子 fángzi: phòng tử, căn nhà
-楼 lóu: lâu, tòa nhà, tầng lầu
 楼上 lóushàng: lâu thượng, tầng trên
 楼下 lóuxià: lâu hạ, tầng dưới
 门口 ménkǒu: môn khẩu, cửa ra vào
@@ -2773,12 +2786,13 @@ chǒu: xấu
 家里 jiālǐ: gia lý, trong nhà
 在家 zàijiā: tại gia, ở nhà
 回家 huíjiā: hồi gia, về nhà
-地方 dìfang: địa phương, nơi, chỗ
+地方 dìfang: địa phương, nơi, chỗ (phổ biến hơn 所在)
 地点 dìdiǎn: địa điểm
-地上 dìshàng: địa thượng, trên mặt đất
+地上 dìshang: địa thượng, trên mặt đất
 身上 shēnshang: thân thượng, trên người
 车站 chēzhàn: xa trạm, bến xe, nhà ga
 车票 chēpiào: xa phiếu, vé xe
+张 zhāng: trương, lượng từ cho vật có bề mặt rộng, phẳng
 机票 jīpiào: cơ phiếu, vé máy bay
 车上 chēshang: xa thượng, trên xe
 上车 shàngchē: thượng xa, lên xe
@@ -2793,6 +2807,8 @@ chǒu: xấu
 南边 nánbian: nam biên, phía nam
 北边 běibian: bắc biên, phía bắc
 上边 shàngbian: thượng biên, bên trên
+海边 hǎibiān: hải biên, bờ biển
+湖边 húbiān: hồ biên, bờ hồ
 下边 xiàbian: hạ biên, bên dưới
 前边 qiánbian: tiền biên, phía trước
 后边 hòubian: hậu biên, phía sau
@@ -2801,8 +2817,8 @@ chǒu: xấu
 这边 zhèbiān: giá biên, bên này
 那边 nàbiān: na biên, bên kia
 这儿 zhèr: giá nhi, ở đây
-哪些 nǎxiē: na ta, những cái nào
-一边 yìbiān: nhất biên, một bên | vừa... vừa...
+哪些 nǎxiē: na ta, những cái nào, những gì, những ai
+一边 yìbiān: nhất biên, một bên
 上午 shàngwǔ: thượng ngọ, buổi sáng (trước trưa)
 下午 xiàwǔ: hạ ngọ, buổi chiều
 白天 báitiān: bạch thiên, ban ngày
@@ -2815,23 +2831,33 @@ chǒu: xấu
 上次 shàngcì: thượng thứ, lần trước
 下次 xiàcì: hạ thứ, lần sau
 有时候 yǒushíhou: hữu thời hậu, có lúc, đôi khi
+一个人 yí ge rén: một người, một mình
 常常 chángcháng: thường thường, hay
-马上 mǎshàng: mã thượng, ngay lập tức
+马上 mǎshàng: mã thượng, ngay lập tức, ngay bây giờ
 一会儿 yíhuìr: nhất hội nhi, một lát
 最后 zuìhòu: tối hậu, cuối cùng
 一半 yíbàn: nhất bán, một nửa
 一样 yíyàng: nhất dạng, giống nhau
 一块儿 yíkuàir: nhất khối nhi, cùng nhau
 拿 ná: nã, cầm, lấy
-放 fàng: phóng, đặt, để, thả
-过/過 guò: quá, đi qua, trải qua
-着 zhe: trước, đang (trợ từ, chỉ trạng thái tiếp diễn)
-出来 chūlái: xuất lai, đi ra
-进来 jìnlái: tiến lai, đi vào (phía người nói)
+过/過 guò: quá, đi qua, vượt qua
+过去/過去 guòqù: quá khứ
+过马路 guò mǎlù: quá mã lộ, qua đường
+近 jìn: cận, gần
+最近 zuìjìn: tối cận, gần đây
+着 zhe: trước, đang (sau V, nhấn mạnh trạng thái đang duy trì)
+门开着 Mén kāi zhe: cửa đang mở
+出来 chūlái: xuất lai, đi ra đây (ra phía người nói)
+进来 jìnlái: tiến lai, đi vào (ra phía người nói)
 回去 huíqù: hồi khứ, quay về (xa người nói)
-回到 huídào: hồi đáo, về đến
+回来 huílái: hồi lai, quay về (về phía người nói)
+回到 huídào: hồi đáo, về đến 
 来到 láidào: lai đáo, đến
+站 zhàn: trạm, đứng
 起来 qǐlái: khởi lai, đứng dậy, thức dậy
+站起来 zhàn qǐlai: đứng khởi lai, đứng dậy
+
+01/01/2027
 看到 kàndào: khán đáo, nhìn thấy
 听见 tīngjiàn: thính kiến, nghe thấy
 找到 zhǎodào: trảo đáo, tìm thấy
@@ -2875,3 +2901,50 @@ chǒu: xấu
 比 bǐ: tỷ, so với (A 比 B + tính từ)
 賞
 賞与
+您 nín: nâm, ngài, ông/bà (kính trọng của 你)
+你 nǐ: nễ, bạn, anh, chị
+我们 wǒmen: ngã môn, chúng tôi, chúng ta
+你们 nǐmen: nễ môn, các bạn
+他们 tāmen: tha môn, họ, bọn họ (nam hoặc cả nam lẫn nữ)
+她们 tāmen: tha môn, các cô ấy, họ (toàn nữ)
+爸 bà: ba, bố
+妈 mā: ma, mẹ
+哥 gē: ca, anh trai
+姐 jiě: thư, chị gái
+弟 dì: đệ, em trai
+妹 mèi: muội, em gái
+二 èr: nhị, 2
+三 sān: tam, 3
+六 liù: lục, 6
+是 shì: thị, là
+没有 méiyǒu: một hữu, không có, chưa
+吗 ma: ma, không? (trợ từ nghi vấn cuối câu)
+这 zhè: giá, này, đây
+好 hǎo: hảo, tốt, khỏe
+早 zǎo: tảo, sớm
+上 shàng: thượng, trên, lên
+下 xià: hạ, dưới, xuống
+国 guó: quốc, nước, đất nước
+分 fēn: phân, phút, điểm (số)
+次 cì: thứ, lần (lượng từ)
+点 diǎn: điểm, một chút, hơi
+毛 máo: mao, hào (1/10 tệ, văn nói)
+记/記 jì: ký, nhớ
+差 chà: sai, thiếu, kém (âm khác của 差 chā)
+贵/貴 guì: quý, đắt
+包 bāo: bao, gói, bọc (động từ)
+正 zhèng: chính, đang
+间 jiān: gian, giữa
+放 fàng: phóng, đặt, để, thả
+别/別 bié: biệt, đừng
+从 cóng: tòng, từ (thời gian, địa điểm)
+晚 wǎn: vãn, muộn
+想 xiǎng: tưởng, nhớ (nhung)
+里 lǐ: lý, trong, bên trong
+子 zi: tử, hậu tố danh từ (桌子, 杯子)
+老 lǎo: lão, cũ, lâu năm
+动/動 dòng: động, chạm vào
+电 diàn: điện, pin (手机没电 = điện thoại hết pin)
+楼 lóu: lầu, tầng (三楼 = tầng 3)
+出来 chūlái: xuất lai, xuất hiện, lộ ra
+一边 yìbiān: nhất biên, vừa... vừa... (一边 A 一边 B)

@@ -36,11 +36,12 @@ Ví dụ định dạng:
 **Khi một từ đơn mới học có Kanji tiếng Nhật cần học thêm** (dạng khác giản thể, vd `沉/沈`), **mọi từ ghép chứa từ đó** cũng phải ghi `/` kèm biến thể/dị thể tương ứng, giản thể đứng trước. Dạng sau `/` phải khớp với dạng đã ghi ở từ đơn.
 - Đúng: `沉思/沈思`, `深沉/深沈`. Thiếu: `沉思`, `深沉`.
 
-**Được phép không ghi `/`** nếu thuộc một trong hai trường hợp:
+**Được phép không ghi `/`** nếu thuộc một trong ba trường hợp:
 1. Kanji đó **hiếm** trong tiếng Nhật.
 2. **Tất cả** từ đơn cấu thành đã học từ **ngày trước đó**, không phải ngày từ ghép xuất hiện. Chỉ cần một từ đơn học cùng ngày với từ ghép thì không được miễn theo mục này.
+3. Tiếng Nhật **không có từ ghép đó** (dạng sau `/` chỉ để khớp với từ đơn). Vd `休假`, không ghi `休假/休仮`.
 
-Khi kiểm tra trước lúc nạp Anki, từ ghép nào thiếu thì liệt kê kèm dạng đề xuất và hỏi người dùng, không tự bỏ qua.
+Khi người dùng **quên `/`**: **luôn nạp**, không giữ lại để hỏi. Tự bổ sung dạng đúng vào `chinese.txt` (nếu không thuộc diện miễn), nạp Anki, rồi **báo lại** đã bổ sung những từ nào.
 
 
 ## Quy tắc: Bỏ dạng phồn thể ít giá trị
@@ -56,6 +57,15 @@ Sau khi bỏ, phần sau `/` ghi thế nào:
 - Dạng Nhật **khác** giản thể → thay bằng dạng Nhật: `灵/靈` → `灵/霊`.
 - Dạng Nhật **giống** giản thể → bỏ luôn `/`: `号召/號召` → `号召`.
 - Từ ghép: xét **từng chữ**, chữ nào còn dạng cần học thì vẫn giữ `/`: `号码/號碼` → `号码/号碼`.
+
+
+## Quy tắc: Tên và độ dài file audio
+Áp dụng cho audio tiếng Trung đẩy lên Drive (`G:\My Drive\chinese\audio chinese\<d m yyyy>\`). Mục đích: đỡ phải chuyển file nhiều khi nghe.
+
+1. **Tên theo loại**, không ghi ngày vì thư mục đã có ngày: `new-word.mp3` (từ mới), `vietnamese.mp3` (full tiếng Việt), `full-chinese.mp3` (full tiếng Trung), `interpretation.mp3` (đọc xen kẽ Việt – Trung).
+2. **Mỗi ngày, mỗi loại chỉ có duy nhất một file**, dài bao nhiêu cũng không chia. Nếu ngày đó đã có file loại đó mà người dùng yêu cầu thêm thì **nối vào cuối file có sẵn**, không tạo file mp3 mới. Chỉ nối phần chưa có, không lặp lại phần cũ.
+3. **Chép qua Google Drive cho máy tính** (ổ `G:`), không upload qua MCP vì MCP giới hạn khoảng 8 MB. Nếu ổ `G:` không có thì báo người dùng.
+4. **Trước khi tắt máy**: chờ file đồng bộ lên Drive xong.
 
 
 ## Quy tắc: Chuyển nền sáng trước khi tắt máy buổi tối
