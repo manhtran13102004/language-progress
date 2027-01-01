@@ -2,7 +2,7 @@
 	"name": "tra-hanzii",
 	"displayName": "Tra Hanzii",
 	"description": "Icon mở Hanzii ngay trong VS Code và phím tắt tra từ đang bôi đen.",
-	"version": "1.5.1",
+	"version": "1.7.2",
 	"publisher": "local",
 	"icon": "resources/hanzii.png",
 	"engines": { "vscode": "^1.90.0" },

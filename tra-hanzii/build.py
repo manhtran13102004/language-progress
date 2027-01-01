@@ -18,7 +18,7 @@ types = '''<?xml version="1.0" encoding="utf-8"?>
 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
     z.writestr("extension.vsixmanifest", manifest)
     z.writestr("[Content_Types].xml", types)
-    for f in ("package.json", "extension.js", "theme.js", "fill.js", "nhat.json", "nghia.txt", "resources/hanzii.png"):
+    for f in ("package.json", "extension.js", "theme.js", "fill.js", "context.js", "thanh-phan.json", "nhat.json", "nghia.txt", "resources/hanzii.png"):
         z.write(root / f, "extension/" + f)
     # Dùng chung màu và cách đổi nền với tiện ích Cốc Cốc; sửa ở đó rồi đóng gói lại.
     for f in ("mau.css", "content.js"):

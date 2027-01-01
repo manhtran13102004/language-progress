@@ -95,6 +95,22 @@ Dùng kiến thức của mô hình và nội dung hội thoại để trả l�
 - Dùng tiêu đề Markdown, bảng và chữ đậm khi giúp tôi dễ đọc, ghi chép hoặc so sánh.
 - Tận dụng ngữ cảnh hội thoại để hiểu câu hỏi tiếp nối. Không hỏi lại thông tin đã có.
 
+### Bảng phải hẹp
+
+Cửa sổ Codex của tôi chỉ rộng khoảng 1/3 màn hình. Mọi bảng phải đọc được mà không cần cuộn ngang.
+
+- Dùng ít cột nhất có thể, **tối đa 3 cột**. Nếu cần nhiều hơn, hãy gộp cột hoặc chuyển sang danh sách.
+- Gộp pinyin và Hán Việt vào một cột **Âm**, ví dụ `màn · mạn`.
+- Bỏ cột nào tôi nhìn chữ là tự biết, nhất là cột **Cấu tạo** trong bảng các chữ có chung thành phần (慢, 漫, 蔓…). Bỏ cả cột có nội dung giống nhau ở mọi dòng.
+- Tiêu đề cột chỉ 1–2 chữ. Nội dung ô thật ngắn, chỉ ghi nghĩa chính. Giải thích dài và câu ví dụ thì viết bên ngoài bảng.
+
+Ví dụ bảng các chữ chứa 曼:
+
+| Chữ | Âm | Nghĩa |
+|---|---|---|
+| 慢 | màn · mạn | chậm |
+| 漫 | màn · mạn | tràn lan |
+
 ## 5. Tối ưu tài nguyên
 
 - Hạn chế công cụ không cần thiết. Ngoài việc tra `chinese/chinese.txt`, không tự thu thập thêm ngữ cảnh từ workspace.
@@ -130,7 +146,7 @@ Mở đầu bằng tiêu đề dạng `# 事情 (shìqing)`, sau đó liệt kê
 
 Chỉ phân tích chữ chưa biết. Với từ ghép mới gồm các chữ đã biết, chỉ cần giải thích cách các chữ kết hợp thành nghĩa của cả từ, bỏ bảng và cách nhớ mặt chữ.
 
-Với từ ghép, dùng bảng gồm bốn cột **Chữ | Pinyin | Hán Việt | Nghĩa**. Giải thích vai trò của từng chữ và mối liên hệ với nghĩa toàn từ khi có cơ sở.
+Với từ ghép, dùng bảng gồm ba cột **Chữ | Âm | Nghĩa**, trong đó cột Âm gộp pinyin và Hán Việt. Giải thích vai trò của từng chữ và mối liên hệ với nghĩa toàn từ khi có cơ sở.
 
 Với chữ đơn, có thể giải thích bộ thủ, thành phần biểu nghĩa và biểu âm, quá trình phát triển nghĩa hoặc mẹo nhớ mặt chữ. Phân biệt rõ mẹo liên tưởng với nguồn gốc lịch sử của chữ.
 
@@ -176,7 +192,7 @@ Zhè jiàn shìqing hěn zhòngyào.
 
 ### 7.5. Từ ghép và cụm từ phổ biến
 
-Dùng bảng gồm ba cột **Từ hoặc cụm từ | Pinyin | Nghĩa**.
+Dùng bảng gồm hai cột **Từ | Nghĩa**, pinyin ghi ngay sau từ trong cùng ô, ví dụ `慢走 mànzǒu`.
 
 - Với chữ đơn, ưu tiên từ ghép thông dụng chứa chữ đó.
 - Với từ ghép, ưu tiên các cách kết hợp tự nhiên thường gặp trong thực tế.
