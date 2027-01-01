@@ -1,0 +1,29 @@
+{
+	"name": "tra-hanzii",
+	"displayName": "Tra Hanzii",
+	"description": "Icon mở Hanzii ngay trong VS Code và phím tắt tra từ đang bôi đen.",
+	"version": "1.5.1",
+	"publisher": "local",
+	"icon": "resources/hanzii.png",
+	"engines": { "vscode": "^1.90.0" },
+	"extensionKind": ["ui"],
+	"main": "./extension.js",
+	"activationEvents": ["onStartupFinished"],
+	"enabledApiProposals": ["browser"],
+	"contributes": {
+		"commands": [
+			{
+				"command": "traHanzii.open",
+				"title": "Mở Hanzii",
+				"icon": { "light": "resources/hanzii.png", "dark": "resources/hanzii.png" }
+			},
+			{ "command": "traHanzii.lookup", "title": "Tra Hanzii từ đang chọn" },
+			{ "command": "traHanzii.lookupBoth", "title": "Tra Hanzii và gửi sang Codex" }
+		],
+		"menus": {
+			"editor/title": [{ "command": "traHanzii.open", "group": "navigation" }],
+			"editor/context": [{ "command": "traHanzii.lookup", "group": "navigation@99" }, { "command": "traHanzii.lookupBoth", "group": "navigation@100" }]
+		},
+		"keybindings": [{ "command": "traHanzii.lookup", "key": "ctrl+alt+h" }, { "command": "traHanzii.lookupBoth", "key": "ctrl+alt+j", "when": "editorTextFocus" }]
+	}
+}
