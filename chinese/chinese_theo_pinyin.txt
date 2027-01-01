@@ -1,5 +1,5 @@
 # Toàn bộ từ vựng trong chinese.txt, sắp xếp theo pinyin (a→z, theo từng âm tiết, cùng âm thì thanh 1→4, thanh nhẹ sau cùng)
-# Cập nhật ngày 31/12/2026 — 2845 từ vựng + 30 mẫu ngữ pháp/ghi chú; bỏ qua các dòng chưa có pinyin
+# Cập nhật ngày 1/1/2027 — 2871 từ vựng + 32 mẫu ngữ pháp/ghi chú; bỏ qua các dòng chưa có pinyin
 
 ## A
 哀 āi: ai, đau buồn
@@ -82,8 +82,11 @@ běi: northern
 贝: radical shell (bèi)
 贝/貝 bèi: bối, vỏ sò, tiền
 被 bèi: bị, dùng trong câu bị động
+𤰇 bèi: bị, chuẩn bị (chữ cổ)
+备/備 bèi: bị, chuẩn bị
 被动 bèidòng: bị động
 被告 bèigào: bị cáo
+备考/備考 bèikǎo: bị khảo, chuẩn bị cho kỳ thi
 奔 bēn: bôn, chạy gấp, chạy trốn
 奔波 bēnbō: bôn ba, vất vả ngược xuôi
 奔跑 bēnpǎo: bôn bào, chạy bộ
@@ -297,6 +300,7 @@ chūzū chē: taxi (xe cho thuê)
 亍 chù: xúc, bước chân phải
 川/巛 chuān: xuyên, sông (từ ghép+văn viết)
 穿 chuān: xuyên, mặc
+穿上 chuān shàng: xuyên thượng, mặc vào
 穿衣服 chuānyīfu: xuyên y phục, mặc quần áo
 chuán: boat
 船 chuán: thuyền, tàu, thuyền
@@ -502,6 +506,7 @@ duōshao qián: bao nhiêu tiền
 儿:   radical leg, human (ér)
 儿/児 ér: nhi, trẻ con
 而 ér: nhi, mà
+而是 ér shì: nhi thị, mà là
 儿童 értóng: nhi đồng
 érzi: con trai
 ěr: tai
@@ -756,7 +761,7 @@ guān: close
 观点 guāndiǎn: quan điểm
 官吏 guānlì: quan lại
 观念 guānniàn: quan niệm
-关上 guānshàng: quan thượng, đóng lại, tắt
+关上 guānshàng: quan thượng, đóng lại
 guānxi: mối quan hệ, liên quan
 guānxīn: quan tâm
 馆 guǎn: quán, cửa hàng, nhà hàng
@@ -944,11 +949,13 @@ jī: chicken
 鸡 jī: kê, chicken
 机/機 jī: cơ, máy móc
 基 jī: cơ, nền tảng, cơ sở
+机/機 jī: cơ, cơ hội, thời cơ
 基本 jīběn: cơ bản
 jīchǎng: airport
 机场 jīchǎng: cơ trường, sân bay
 jīdàn: chicken egg
 鸡蛋 jīdàn: kê đản, trứng gà
+机会/機会 jīhuì: cơ hội
 机票 jīpiào: cơ phiếu, vé máy bay
 jīqìrén: người máy
 jí: tập phim
@@ -971,6 +978,7 @@ jì: dấu tích
 旡 jì: vô, nghẹn
 既 jì: ký, đã
 济/済 jì: tế, giúp đỡ
+记/記 jì: ký, nhớ
 记/記 jì: ký, nhớ
 记得 jìde: ký đắc, nhớ, còn nhớ
 记录 jìlù: ký lục, ghi chép, bản ghi
@@ -1020,6 +1028,7 @@ jiàn: gặp, nhìn thấy
 健 jiàn: kiện, khỏe mạnh
 件 jiàn: kiện, vật phẩm
 剑/剣 jiàn: kiếm, thanh kiếm
+件 jiàn: kiện, lượng từ chỉ sự việc (事)
 见面 jiànmiàn: kiến diện, gặp mặt, gặp nhau
 jiànshēn: tập thể dục, rèn luyện cơ thể
 健身 jiànshēn: kiện thân, tập thể dục, tập gym
@@ -1104,6 +1113,7 @@ jiǔ: rượu
 jiǔdiàn: khách sạn
 臼 jiù: cữu, cối
 就 jiù: tựu, ngay, liền
+就是 jiùshì: tựu thị, chính là
 居 jū: cư, cư trú (văn viết)
 jú: cơ quan, đơn vị
 局 jú: cục, cơ sở, tình huống
@@ -1279,6 +1289,7 @@ lǐmiàn: bên trong
 良 liáng: lương, tốt
 两/両 liǎng: lưỡng, 2
 両 liǎng: lưỡng (dị thể)
+两/両 liǎng: lưỡng, lạng (50g)
 亮 liàng: lượng, xinh
 量 liàng: lượng, số lượng
 列 liè: liệt, liệt kê
@@ -1317,6 +1328,7 @@ liù ge duō yuē dà: hơn 6 tháng tuổi
 坴 lù: lục, cục đất (chữ cổ)
 录/録 lù: lục, ghi chép
 露 lù: lộ, bộc lộ
+甪 lù: Lộ, tên địa danh (chữ cổ)
 路口 lùkǒu: lộ khẩu, giao lộ, ngã tư
 录取 lù qǔ: lục thủ, trúng tuyển, được chấp nhận
 录入 lùrù: lục nhập, nhập dữ liệu, thông tin
@@ -1440,7 +1452,7 @@ mín: dân
 皿 mǐn: mãnh, cái mâm
 名 míng: danh, tên
 鸣/鳴 míng: minh, hót, kêu, vang (của chim)
-明白 míngbai: minh bạch, hiểu, rõ ràng
+明白 míngbai: minh bạch, hiểu
 名称 míngchēng: danh xưng, tên gọi
 明年 míngnián: minh niên, next year
 míngshèng: danh lam thắng cảnh
@@ -1663,6 +1675,7 @@ qīngjié: vệ sinh, làm sạch
 qīngjiégōng: nhân viên vệ sinh
 清洁工 qīngjiégōng: thanh khiết công, nhân viên vệ sinh
 情 qíng: tình, tình cảm
+晴 	qíng: tình, quang, nắng
 情报 qíngbào: tình báo
 情况 qíngkuàng: tình huống, tình hình
 qíngtiān: trời nắng
@@ -1729,6 +1742,7 @@ rénmínbì: nhân dân tệ
 人生 rénshēng: nhân sinh, cuộc đời
 人事 rénshì: nhân sự
 忍 rěn: nhẫn, nhẫn nhịn
+忍住 rěnzhù: nhẫn trụ, kìm được, nhịn được
 认/認 rèn: nhận, nhận ra
 刃 rèn: nhận, mũi nhọn
 任 rèn: nhiệm, trách nhiệm
@@ -1917,6 +1931,7 @@ shì ... de: cấu trúc nhấn mạnh sự việc ở giữa đã xảy ra
 示范 shìfàn: thị phạm, làm mẫu
 是否 shìfǒu: thị phủ, có hay không (whether)
 适合 shìhé: thích hợp
+事情 shìqing: sự tình, việc, chuyện
 事实/事実 shìshí: sự thật
 事实上 shìshí shàng: sự thực thượng, trên thực tế
 shōu: thu, nhận
@@ -2124,6 +2139,7 @@ wàn: vạn
 网站 wǎngzhàn: võng trạm, trang web
 wàng: quên
 望 wàng: vọng, nhìn xa, mong muốn
+忘 wàng: vong, quên
 忘记 wàngjì: vong ký, quên
 玩儿 wánr: ngoạn nhi, chơi
 威 wēi: uy, uy quyền
@@ -2164,7 +2180,9 @@ wèn: hỏi
 wèntí: câu hỏi
 问题 wèntí: vấn đề, câu hỏi
 我 wǒ: ngã, I
+我吃完饭就学 wǒ chīwán fàn jiù xué: Tôi ăn cơm xong liền học ngay
 wǒ guānxīn nǐ: tôi quan tâm bạn
+我马上就开始学 wǒ mǎshàng jiù kāishǐ xué: tôi sẽ bắt đầu học ngay đây
 我们 wǒmen: ngã môn, chúng tôi, chúng ta
 wò: nằm
 乌/烏 wū: ô, con quạ, màu đen
@@ -2207,6 +2225,7 @@ xǐyījī: máy giặt
 卌 xì: tấp, 40
 系/係 xì: hệ, buộc, nối, hệ thống
 夏 xià: hạ, summer
+夏 xià: hạ, mùa hè
 下 xià: hạ, dưới, xuống
 下班 xiàbān: hạ ban, tan làm
 下边 xiàbian: hạ biên, bên dưới
@@ -2216,6 +2235,7 @@ xǐyījī: máy giặt
 下个月 xià ge yuè: next month
 xià kè: tan học
 xiàmiàn: bên dưới
+夏天 xiàtiān: hạ thiên, mùa hè
 下午 xiàwǔ: hạ ngọ, buổi chiều
 xiàxuě: tuyết rơi
 xiàyǔ: trời mưa
@@ -2470,6 +2490,7 @@ yíxià: một chút (thời gian)
 㠯 yǐ: dĩ, vì
 已 yǐ: dĩ, đã
 已经 yǐjīng: dĩ kinh, đã, rồi
+以前 yǐqián: dĩ tiền, trước đây, trước kia
 以上 yǐshàng: dĩ thượng, trở lên
 以下 yǐxià: dĩ hạ, trở xuống
 yǐzi: ghế
@@ -2557,6 +2578,7 @@ yóuyǒngyī: đồ bơi
 有的 yǒude: hữu đích, có cái, có người
 有点 yǒudiǎn: hữu điểm, hơi, có chút
 yǒumíng: có tiếng
+有钱人 yǒuqiánrén: hữu tiền nhân, người có tiền, người giàu
 友情 yǒuqíng: hữu tình, tình bạn
 有时 yǒushí: hữu thời, thỉnh thoảng
 有时候 yǒushíhou: hữu thời hậu, có lúc, đôi khi
@@ -2604,6 +2626,7 @@ yuán: nhân viên
 元 yuán: nguyên, tệ (văn viết)
 原 yuán: nguyên, nguồn gốc, ban đầu
 原本 yuánběn: nguyên bản, bản gốc
+元旦 yuándàn: nguyên đán, tết nguyên đán
 原理 yuánlǐ: nguyên lý
 原始 yuánshǐ: nguyên thủy
 原文 yuánwén: nguyên văn
@@ -2669,8 +2692,9 @@ zěnme zuò: làm thế nào?
 站 zhàn: trạm, đứng
 战斗/戦闘 zhàndòu: chiến đấu
 占据 zhànjù: chiếm cứ, chiếm giữ
-站起来 zhàn qǐlai: đứng khởi lai, đứng dậy
+站起来 zhàn qǐlai: trạm khởi lai, đứng dậy
 战争/戦争 zhànzhēng: chiến tranh
+站住 zhànzhù: trạm trụ, đứng yên, đứng vững
 张/張 zhāng: trương, mở ra, trương ra
 张 zhāng: trương, lượng từ cho vật có bề mặt rộng, phẳng
 章鱼 zhāngyú: chương ngư, octopus
@@ -2681,6 +2705,7 @@ zhàngfu: chồng (trung tính)
 昭示 zhāoshì: chiêu thị, tỏ rõ
 zhǎo: tìm
 爪/爫 zhǎo: trảo, móng chân thú
+找 zhǎo: trảo, tìm, tìm kiếm
 找到 zhǎodào: trảo đáo, tìm thấy
 召 zhào: triệu, triệu tập
 照 zhào: chiếu, chiếu sáng
@@ -2837,6 +2862,7 @@ zì: chữ
 自卑 zìbēi: tự ti
 自动 zìdòng: tự động
 自负 zìfù: tự phụ, tự cao
+自己 zìjǐ: tự kỷ, bản thân, chính mình
 自力 zìlì: tự lực
 自力更生 zìlì gēngshēng: tự lực cánh sinh
 自律 zìlǜ: tự luật, kỷ luật
@@ -2923,3 +2949,5 @@ zài + verb: do st again
 zài nǎr + V: làm gì đó ở đâu
 địa điểm + shàng/xià/lǐ/wài (+ miàn): Trên/dưới/trong/ngoài địa điểm
 太。。。了：quá + ...
+更 + adj/v gèng: cánh, hơn
+起来 + 动词 qǐlai: khởi lai, biểu thị chuyển động hướng lên trên

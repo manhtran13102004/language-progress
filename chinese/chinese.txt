@@ -2855,20 +2855,50 @@ chǒu: xấu
 来到 láidào: lai đáo, đến
 站 zhàn: trạm, đứng
 起来 qǐlái: khởi lai, đứng dậy, thức dậy
-站起来 zhàn qǐlai: đứng khởi lai, đứng dậy
+站起来 zhàn qǐlai: trạm khởi lai, đứng dậy
 
 01/01/2027
+起来 + 动词 qǐlai: khởi lai, biểu thị chuyển động hướng lên trên
+元旦 yuándàn: nguyên đán, tết nguyên đán
+自己 zìjǐ: tự kỷ, bản thân, chính mình
+更 + adj/v gèng: cánh, hơn
+晴 	qíng: tình, quang, nắng
+而是 ér shì: nhi thị, mà là
+以前 yǐqián: dĩ tiền, trước đây, trước kia
+夏 xià: hạ, mùa hè
+夏天 xiàtiān: hạ thiên, mùa hè
+事情 shìqing: sự tình, việc, chuyện
+件 jiàn: kiện, lượng từ chỉ sự việc (事)
+有钱人 yǒuqiánrén: hữu tiền nhân, người có tiền, người giàu
+两/両 liǎng: lưỡng, lạng (50g)
+就是 jiùshì: tựu thị, chính là
+我吃完饭就学 wǒ chīwán fàn jiù xué: Tôi ăn cơm xong liền học ngay
+我马上就开始学 wǒ mǎshàng jiù kāishǐ xué: tôi sẽ bắt đầu học ngay đây
 看到 kàndào: khán đáo, nhìn thấy
 听见 tīngjiàn: thính kiến, nghe thấy
+找 zhǎo: trảo, tìm, tìm kiếm
 找到 zhǎodào: trảo đáo, tìm thấy
 得到 dédào: đắc đáo, đạt được, nhận được
+机/機 jī: cơ, cơ hội, thời cơ
+机会/機会 jīhuì: cơ hội
+记/記 jì: ký, nhớ
 记得 jìde: ký đắc, nhớ, còn nhớ
 记住 jìzhù: ký trú, nhớ kỹ, ghi nhớ
+站住 zhànzhù: trạm trụ, đứng yên, đứng vững
+忍住 rěnzhù: nhẫn trụ, kìm được, nhịn được
+忘 wàng: vong, quên
 忘记 wàngjì: vong ký, quên
-明白 míngbai: minh bạch, hiểu, rõ ràng
+明白 míngbai: minh bạch, hiểu
+甪 lù: Lộ, tên địa danh (chữ cổ)
+𤰇 bèi: bị, chuẩn bị (chữ cổ)
+备/備 bèi: bị, chuẩn bị
+备考/備考 bèikǎo: bị khảo, chuẩn bị cho kỳ thi
 准备/準備 zhǔnbèi: chuẩn bị
 动作 dòngzuò: động tác
-关上 guānshàng: quan thượng, đóng lại, tắt
+关上 guānshàng: quan thượng, đóng lại
+穿上 chuān shàng: xuyên thượng, mặc vào
+___
+灯
 看病 kànbìng: khán bệnh, khám bệnh
 生气 shēngqì: sinh khí, tức giận
 玩儿 wánr: ngoạn nhi, chơi
@@ -2930,6 +2960,7 @@ chǒu: xấu
 点 diǎn: điểm, một chút, hơi
 毛 máo: mao, hào (1/10 tệ, văn nói)
 记/記 jì: ký, nhớ
+记住
 差 chà: sai, thiếu, kém (âm khác của 差 chā)
 贵/貴 guì: quý, đắt
 包 bāo: bao, gói, bọc (động từ)

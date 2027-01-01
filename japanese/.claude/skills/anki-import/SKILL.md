@@ -61,20 +61,14 @@ no colon (section headers like "how to use anki") are skipped automatically.
    - **Skipped (exact duplicate)** — Front *and* Back both already exist; safe to drop silently.
    - **Pending confirmation** — Front already exists but with a *different* Back (e.g. a true
      homophone / second sense in Chinese or Japanese — same pinyin/kana, different meaning).
-     These are **not added**.
-4. For anything in "pending confirmation", **ask the user** which ones (if any) to add before
-   doing anything else — don't decide yourself that a front-collision is a real duplicate or a
-   real distinct word. Once they confirm, re-run:
-
-   ```
-   python .claude/skills/anki-import/scripts/import_to_anki.py --file "japanese.txt" --lang ja --force-add "front1,front2"
-   ```
-
-   (or `--force-add-all` if the user approves all of them). This re-checks the same date section
-   and adds only the confirmed pending entries, with `allowDuplicate: true`.
+     Not added by this run; step 4 adds them.
+4. **Front collisions are always added, without asking, then reported** (user decision
+   2027-01-01). Note the pending list from the first run, then re-run the same command with
+   `--force-add-all`. It re-checks the same date section and adds only the pending entries;
+   exact Front+Back duplicates are still skipped.
 5. Relay the full summary to the user each run: how many were added, how many exact duplicates
-   were skipped (by name), and how many are waiting on their confirmation (by name, with both
-   the new and existing Back values so they can judge).
+   were skipped, and which entries collided (by name, with both the new and existing Back
+   values, so they can ask to remove one).
 6. Two-way recall is automatic: because the note type is `Basic (and reversed card)`, each
    imported word produces **2 cards** — one asking the Japanese term for its meaning, one asking
    the meaning for the Japanese term. Don't create a second note manually for the reverse
@@ -101,8 +95,7 @@ no colon (section headers like "how to use anki") are skipped automatically.
   ask the user which one they meant, or check whether today's words were actually appended.
 - If the deck name doesn't match, the script lists existing decks — confirm the right one with
   the user rather than creating a new deck silently.
-- Never bypass a front-collision with `--force-add` / `--force-add-all` without asking the user
-  first — that's the whole point of the pending bucket.
+- Front collisions never block an import and need no confirmation (see step 4).
 
 ## Hidden pinyin / romaji (hint button)
 

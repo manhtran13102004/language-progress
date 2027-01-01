@@ -419,3 +419,30 @@ Gợi ý từ ghép (ghép từ các chữ đã học) — chép dòng muốn h�
 过程/過程 guòchéng: quá trình (程) (JP 過程 かてい)
 超过/超過 chāoguò: siêu quá, vượt quá (超) (JP 超過 ちょうか)
 紧张/緊張 jǐnzhāng: khẩn trương, căng thẳng, hồi hộp (紧) (JP 緊張 きんちょう)
+
+01/01/2027
+事件 shìjiàn: sự kiện, vụ việc (JP 事件 じけん, vụ án)
+文件 wénjiàn: văn kiện, tài liệu, tệp
+事故 shìgù: sự cố, tai nạn (JP 事故 じこ)
+同事 tóngshì: đồng sự, đồng nghiệp
+以后/以後 yǐhòu: dĩ hậu, sau này, sau khi (JP 以後 いご)
+以来 yǐlái: dĩ lai, từ đó đến nay (JP 以来 いらい)
+以外 yǐwài: dĩ ngoại, ngoài ra, ngoài (JP 以外 いがい)
+前后/前後 qiánhòu: tiền hậu, trước sau, khoảng (JP 前後 ぜんご)
+前进/前進 qiánjìn: tiền tiến, tiến lên (JP 前進 ぜんしん)
+从前 cóngqián: tòng tiền, ngày trước
+夏季 xiàjì: hạ quý, mùa hè (formal) (JP 夏季 かき)
+热情 rèqíng: nhiệt tình (JP 熱情 ねつじょう)
+住所 zhùsuǒ: trú sở, chỗ ở (JP 住所 じゅうしょ, địa chỉ)
+居住 jūzhù: cư trú, sinh sống (JP 居住 きょじゅう)
+参考 cānkǎo: tham khảo (JP 参考 さんこう)
+动机/動機 dòngjī: động cơ, lý do (JP 動機 どうき)
+机关/機関 jīguān: cơ quan (JP 機関 きかん)
+具备/具備 jùbèi: cụ bị, có đủ (JP 具備 ぐび)
+预备/予備 yùbèi: dự bị, chuẩn bị sẵn (JP 予備 よび)
+装备/装備 zhuāngbèi: trang bị (JP 装備 そうび)
+记者/記者 jìzhě: ký giả, phóng viên (JP 記者 きしゃ)
+作者 zuòzhě: tác giả (JP 作者 さくしゃ)
+作用 zuòyòng: tác dụng (JP 作用 さよう)
+看见 kànjiàn: khán kiến, nhìn thấy
+听说 tīngshuō: thính thuyết, nghe nói
