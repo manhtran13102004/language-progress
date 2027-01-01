@@ -446,3 +446,15 @@ Gợi ý từ ghép (ghép từ các chữ đã học) — chép dòng muốn h�
 作用 zuòyòng: tác dụng (JP 作用 さよう)
 看见 kànjiàn: khán kiến, nhìn thấy
 听说 tīngshuō: thính thuyết, nghe nói
+热爱/熱愛 rè'ài: nhiệt ái, yêu tha thiết (JP 熱愛 ねつあい)
+爱国/愛国 àiguó: ái quốc, yêu nước (JP 愛国 あいこく)
+电灯/電灯 diàndēng: điện đăng, đèn điện (JP 電灯 でんとう)
+路灯 lùdēng: lộ đăng, đèn đường
+灯光 dēngguāng: đăng quang, ánh đèn
+开灯 kāi dēng: khai đăng, bật đèn
+关灯 guān dēng: quan đăng, tắt đèn
+气球/気球 qìqiú: khí cầu, bóng bay (JP 気球 ききゅう)
+球场/球場 qiúchǎng: cầu trường, sân bóng (JP 球場 きゅうじょう)
+足球 zúqiú: túc cầu, bóng đá
+慢慢 mànmàn: mạn mạn, từ từ
+好笑 hǎoxiào: hảo tiếu, buồn cười

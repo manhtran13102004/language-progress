@@ -1,5 +1,5 @@
 # Toàn bộ từ vựng trong chinese.txt, sắp xếp theo pinyin (a→z, theo từng âm tiết, cùng âm thì thanh 1→4, thanh nhẹ sau cùng)
-# Cập nhật ngày 1/1/2027 — 2871 từ vựng + 32 mẫu ngữ pháp/ghi chú; bỏ qua các dòng chưa có pinyin
+# Cập nhật ngày 1/1/2027 — 2882 từ vựng + 32 mẫu ngữ pháp/ghi chú; bỏ qua các dòng chưa có pinyin
 
 ## A
 哀 āi: ai, đau buồn
@@ -7,8 +7,11 @@
 ǎi: thấp (short) (dùng cho người, vật)
 矮 ǎi: oải, thấp
 ài: yêu, thích
+爱/愛 ài: ái, yêu
 爱好/愛好 àihào: ái hiếu, sở thích
+爱情/愛情 àiqíng: ái tình, tình yêu
 àiqíngpiān: phim tình cảm
+爱人/愛人 àiren: ái nhân, vợ hoặc chồng
 ān: an, yên, ổn định
 安 ān: an, an yên
 ānquán: an toàn
@@ -205,6 +208,7 @@ cāntīng: nhà hàng, phòng ăn (khá thông dụng)
 残 cán: tàn, tàn nhẫn
 残忍 cánrěn: tàn nhẫn
 cáng: trốn
+操 cāo: thao, cầm
 艸: radical grass (position)　（cǎo)
 艹: radical grass (upper)（cǎo)
 草 cǎo: thảo, grass
@@ -347,8 +351,9 @@ dǎ: đánh
 dǎ diànhuà: gọi điện thoại
 dǎkāi: open
 打雷 dǎléi: đả lôi, sấm đánh
-打球 dǎqiú: đả cầu, chơi bóng
+打球 dǎqiú: đả cầu, chơi bóng (chơi thể thao, thường là các môn dùng tay, vợt để tác động vào bóng)
 打扫 dǎsǎo: đả tảo, quét nhà
+打网球 dǎ wǎngqiú: đả võng cầu, chơi quần vợt
 dǎzì: đánh chữ
 dǎzìjī: máy đánh chữ
 大: radical big, very (dà)
@@ -393,6 +398,7 @@ dào: đến (nhấn mạnh địa điểm, kết quả)
 得到 dédào: đắc đáo, đạt được, nhận được
 的 de: đích, của
 登 dēng: đăng, leo lên
+灯 dēng: đăng, đèn
 登记 dēngjì: đăng ký
 登录/登録 dēnglù: đăng lục, đăng nhập
 等 děng: đẳng, bằng, đợi
@@ -1176,6 +1182,7 @@ kǎoyā: roasted duck
 kēhuànpiān: phim khoa học viễn tưởng
 可 kě: khả, có thể
 渴/渇 kě: khát, khát nước, khát vọng
+可爱/可愛 kě'ài: khả ái, đáng yêu
 kělè: cocacola
 可乐 kělè: khả lạc, nước ngọt
 kěnéng: có khả năng xảy ra, có thể, có lẽ
@@ -1376,6 +1383,7 @@ mài shuǐguǒ de: người bán hoa quả
 满意 mǎnyì: mãn ý, hài lòng
 满足 mǎnzú: mãn túc, thỏa mãn, đáp ứng
 满足要求 mǎnzú yāoqiú: mãn túc yêu cầu, đáp ứng yêu cầu
+曼 màn: mạn, uyển chuyển
 慢 màn: mạn, chậm
 忙 máng: mang, bận
 māo: cat
@@ -1635,6 +1643,8 @@ qì: khí
 qì: dụng cụ, thiết bị
 气 qì: khí, không khí
 契 qì: khế, khế ước
+気 qì: khí (dị thể)
+气/気 qì: khí, cơn giận
 qìchē: ô tô
 qìguǎn: khí quản
 qìguǎnyán: viêm khí quản
@@ -2123,6 +2133,7 @@ wān: cong
 玩 wán: ngoạn, chơi
 完美 wánměi: hoàn mỹ, hoàn hảo
 完全 wánquán: hoàn toàn
+玩笑 wánxiào: ngoạn tiếu, trò đùa
 晚 wǎn: vãn, tối (trong từ ghép)
 晚 wǎn: vãn, muộn
 晚饭 wǎnfàn: vãn phạn, bữa tối

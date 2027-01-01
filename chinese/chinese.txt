@@ -2897,20 +2897,31 @@ chǒu: xấu
 动作 dòngzuò: động tác
 关上 guānshàng: quan thượng, đóng lại
 穿上 chuān shàng: xuyên thượng, mặc vào
-___
-灯
+灯 dēng: đăng, đèn
 看病 kànbìng: khán bệnh, khám bệnh
 生气 shēngqì: sinh khí, tức giận
+気 qì: khí (dị thể)
+气/気 qì: khí, cơn giận
 玩儿 wánr: ngoạn nhi, chơi
 好玩儿 hǎowánr: hảo ngoạn nhi, vui, thú vị
+玩笑 wánxiào: ngoạn tiếu, trò đùa
 开玩笑 kāi wánxiào: khai ngoạn tiếu, nói đùa
-打球 dǎqiú: đả cầu, chơi bóng
+打球 dǎqiú: đả cầu, chơi bóng (chơi thể thao, thường là các môn dùng tay, vợt để tác động vào bóng)
+打网球 dǎ wǎngqiú: đả võng cầu, chơi quần vợt
 唱歌 chànggē: xướng ca, hát
+爱/愛 ài: ái, yêu
+爱情/愛情 àiqíng: ái tình, tình yêu
+爱人/愛人 àiren: ái nhân, vợ hoặc chồng
+可爱/可愛 kě'ài: khả ái, đáng yêu
 爱好/愛好 àihào: ái hiếu, sở thích
 上网/上網 shàngwǎng: thượng võng, lên mạng
 网上/網上 wǎngshàng: võng thượng, trên mạng
 坏/壊 huài: hoại, xấu, hỏng
+曼 màn: mạn, uyển chuyển
 慢 màn: mạn, chậm
+
+02/01/2027
+操 cāo: thao, cầm
 远/遠 yuǎn: viễn, xa
 错/錯 cuò: thác, sai, nhầm
 不对 búduì: bất đối, không đúng
