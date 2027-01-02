@@ -11,7 +11,7 @@ import urllib.request
 
 from audio_utils import (VOICES, AUDIO_MODEL, READING_FIELD, tts_text_for, audio_filename,
                          synth_bytes, split_term_reading,
-                         HANVIET_FIELD, MEANING_FIELD, split_hanviet_meaning)
+                         HANVIET_FIELD, MEANING_FIELD, hanviet_is_shown, split_hanviet_meaning)
 from english_utils import add_ipa_if_word
 
 TEXT_ONLY_LANGS = {"en"}
@@ -192,7 +192,7 @@ def main():
                     if hanviet:
                         fields[HANVIET_FIELD] = hanviet
                         fields[MEANING_FIELD] = meaning
-                        if hanviet.lower() not in meaning.lower():
+                        if not hanviet_is_shown(hanviet, meaning):
                             hidden_hanviet.append(f"{term} {hanviet} | {meaning}")
         if voice:
             try:
@@ -236,7 +236,7 @@ def main():
               "--force-add \"front1,front2\" (or --force-add-all) to add them.")
 
     if hidden_hanviet:
-        print("\nHán Việt hidden on the reverse card (if one is also a main Vietnamese meaning, "
+        print("\nHán Việt hidden on the reverse card (if it is useful in Vietnamese, see SKILL.md, "
               "add it to hanviet_la_nghia.json and update the note's Meaning):")
         for h in hidden_hanviet:
             print(f"  - {h}")

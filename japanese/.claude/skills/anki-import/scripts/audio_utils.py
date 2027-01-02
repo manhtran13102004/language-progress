@@ -29,6 +29,11 @@ MEANING_FIELD = "Meaning"
 # re-synthesizes the decks instead of thinking they're already up to date.
 TTS_RATE = "-20%"
 
+# zh words the default voice says with a wrong tone -> voice that says them right.
+# Xiaoxiao lets 天 fall (tian5) in these; measured by pitch 2027-01-02, Xiaoyi keeps it level.
+# The voice is part of the filename hash for these words only, so other files stay valid.
+ZH_VOICE_OVERRIDES = {w: "zh-CN-XiaoyiNeural" for w in ("后天", "今天", "春天", "夏天")}
+
 _pys = PinyinSplit()
 _TONE_MARKS = {"́", "̀", "̌", "̄"}  # acute, grave, caron, macron
 _PINYIN_LETTER_RUN = re.compile(
@@ -253,7 +258,10 @@ def tts_text_for(front, lang, back=None):
 
 
 def audio_filename(speak_text, prefix):
-    digest = hashlib.md5(f"{speak_text}|rate={TTS_RATE}".encode("utf-8")).hexdigest()[:12]
+    key = f"{speak_text}|rate={TTS_RATE}"
+    if prefix == "zh" and speak_text in ZH_VOICE_OVERRIDES:
+        key += f"|voice={ZH_VOICE_OVERRIDES[speak_text]}"
+    digest = hashlib.md5(key.encode("utf-8")).hexdigest()[:12]
     return f"{prefix}_{digest}.mp3"
 
 
@@ -262,6 +270,8 @@ async def _synth(text, voice, out_path):
 
 
 def synth_bytes(text, voice):
+    if voice == VOICES["zh"]:
+        voice = ZH_VOICE_OVERRIDES.get(text, voice)
     with tempfile.TemporaryDirectory() as td:
         out_path = os.path.join(td, "out.mp3")
         asyncio.run(_synth(text, voice, out_path))
@@ -323,13 +333,20 @@ def split_term_reading(front, lang):
 
 
 # --- Splitting a Chinese Back into Hán Việt and the actual meaning --------------------
-# "<term> <hán việt>" pairs whose Hán Việt is also a main meaning in everyday Vietnamese
-# ("冬 đông", "问题 vấn đề"): the visible meaning has to include it. Curated by hand.
+# "<term> <hán việt>" pairs whose reading the visible meaning has to include ("冬 đông",
+# "饿 ngạ" as in ngạ quỷ, "学习 học tập"). Curated by hand, criteria in SKILL.md.
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "hanviet_la_nghia.json"),
           encoding="utf-8") as _f:
     _HANVIET_IS_MEANING = set(json.load(_f))
 
 _VI_SYLLABLES_RE = re.compile(r"[^\W\d_]+(?: [^\W\d_]+)*")
+
+
+def hanviet_is_shown(hanviet, meaning):
+    """True when the reading is one of the listed meanings by itself. Inside a longer phrase
+    does not count: 况 'tình huống' does not tell the user that huống is the reading."""
+    items = re.split(r"[,，;；/|]", re.sub(r"\(.*?\)", "", meaning))
+    return hanviet.lower() in (i.strip().lower() for i in items)
 
 
 def split_hanviet_meaning(term, back):
@@ -340,8 +357,8 @@ def split_hanviet_meaning(term, back):
     hide: no comma (Hán Việt is itself the meaning: '风格' -> 'phong cách'), phrases
     without Hán Việt, grammar notes. Such cards keep showing Back.
 
-    When the pair is listed in hanviet_la_nghia.json the Hán Việt is a real meaning too,
-    so it is kept in the visible part: ('冬', 'đông, winter') -> ('đông', 'đông, winter')."""
+    When the pair is listed in hanviet_la_nghia.json the Hán Việt is useful in
+    Vietnamese, so it is kept in the visible part: ('冬', 'đông, winter') -> ('đông', 'đông, winter')."""
     hanzi = _ZH_SCRIPT_RE.findall(re.split(r"[/／|｜]", term)[0])
     text = back.replace("&nbsp;", " ").replace("\u00a0", " ")
     parts = re.split(r"[,，;；]", text, maxsplit=1)
@@ -354,6 +371,6 @@ def split_hanviet_meaning(term, back):
     if len(hanviet.split()) != len(hanzi):
         return "", ""
     if (f"{term} {hanviet}" in _HANVIET_IS_MEANING
-            and not re.search(rf"(?<!\w){re.escape(hanviet)}(?!\w)", meaning, re.IGNORECASE)):
+            and not hanviet_is_shown(hanviet, meaning)):
         meaning = f"{hanviet}, {meaning}"
     return hanviet, meaning

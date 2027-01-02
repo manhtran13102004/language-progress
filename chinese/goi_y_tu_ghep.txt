@@ -458,3 +458,13 @@ Gợi ý từ ghép (ghép từ các chữ đã học) — chép dòng muốn h�
 足球 zúqiú: túc cầu, bóng đá
 慢慢 mànmàn: mạn mạn, từ từ
 好笑 hǎoxiào: hảo tiếu, buồn cười
+
+02/01/2027
+操作 cāozuò: thao tác, vận hành (JP 操作 そうさ)
+操场/操場 cāochǎng: thao trường, sân vận động (trường học)
+体操 tǐcāo: thể thao, thể dục dụng cụ (JP 体操 たいそう)
+好奇 hàoqí: hiếu kỳ, tò mò (JP 好奇心 こうきしん)
+远方/遠方 yuǎnfāng: viễn phương, phương xa (JP 遠方 えんぽう)
+远足/遠足 yuǎnzú: viễn túc, đi dã ngoại (JP 遠足 えんそく)
+远视/遠視 yuǎnshì: viễn thị (JP 遠視 えんし)
+无意中/無意中 wúyìzhōng: vô ý trung, vô tình

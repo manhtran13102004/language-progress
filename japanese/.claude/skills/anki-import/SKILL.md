@@ -122,12 +122,24 @@ empty and the card shows Back as before (Hán Việt is itself the meaning, phra
 Việt, old pinyin-only notes). Back is **unchanged** — dedup, audio and `delete_notes.py` key on
 it. `import_to_anki.py` fills the fields automatically.
 
-**When the Hán Việt is also a main meaning in Vietnamese, the visible Meaning must contain it**
-(2026-12-30, user request): 冬 shows "đông, winter", 问题 shows "vấn đề, câu hỏi". Such pairs are
-listed as `"<Term> <hán việt>"` in `scripts/hanviet_la_nghia.json`. **Before every zh import**, go
-through the new words and add the ones that qualify: the Hán Việt is a word people really use in
-Vietnamese, with the same sense as the Chinese. Leave out readings only seen inside compounds
-(吃 ngật, 水 thủy) and false friends (颜色 nhan sắc, 大家 đại gia).
+**When the visible Meaning contains the Hán Việt** (2027-01-02, user request, final version):
+
+- **Single characters**: show the reading if that same character occurs in at least one Vietnamese
+  word, so the user learns the morpheme: 饿 "ngạ, đói" (ngạ quỷ), 笑 "tiếu, cười" (tiếu lâm). Hide
+  it otherwise (吃 ngật, 你 nễ), also when it only sounds like a Vietnamese syllable (跑 bào).
+- **Compounds**: show it only if the whole reading is a word Vietnamese people really use, with
+  (nearly) the same meaning: 学习 học tập, 反面 phản diện, 计算 kế toán.
+  Words known from dubbed Chinese films and novels count as real (妹妹 muội muội, 饭店 phạn điếm,
+  再见 tái kiến). Hide it when
+  - it is no real Vietnamese word (明天 minh thiên, 爱好 ái hiếu, 开始 khai thủy): the user would
+    just spell the Chinese word from the reading instead of recalling it from the meaning; or
+  - its Vietnamese sense is off (大家 đại gia, 生气 sinh khí, 非常 phi thường, 地方 địa phương).
+
+A reading that only appears inside a longer meaning does not count as shown: 况 is "huống, tình
+huống", not "tình huống".
+
+Shown pairs are listed as `"<Term> <hán việt>"` in `scripts/hanviet_la_nghia.json` (Term with its
+slash form). **Before every zh import**, go through the new words and add the ones that qualify.
 
 Changing a note's Back means updating
 Hán Việt/Meaning too, or the reverse card keeps showing the old meaning.
@@ -162,6 +174,15 @@ Logic lives in `scripts/audio_utils.py`, shared by `import_to_anki.py` (new note
   different meanings ("jī" = 鸡 chicken / 机 machine). For grammar patterns, map to just the
   Chinese part ("zuì + adj" -> 最). Merge a batch with `python merge_hanzi.py < batch.json`.
   The map is speech-only — card Fronts stay pinyin, so dedup is unaffected.
+- **A lone character with several readings is often read wrong** (假 always jiǎ, also on "假/仮
+  jià"; 长 zhǎng, 少 shǎo, 教 jiào; found 2027-01-02). **Before every zh import** run
+  `python check_single_readings.py --txt chinese.txt --date d/m/yyyy --apply`: it compares each
+  such character with homophones and maps the wrong ones to a homophone in `zh_hanzi.json`
+  ("假/仮 jià": "价"). Characters it lists as uncheckable need a look by hand. Audio for Drive
+  must speak the same text: take it from `audio_utils.tts_text_for()`, not from the raw Hanzi.
+- **Words the default voice mispronounces** (`audio_utils.ZH_VOICE_OVERRIDES`): Xiaoxiao reads
+  天 as tian5 in 后天/今天/春天/夏天, so those use Xiaoyi. Add a word there when its tone is wrong;
+  Drive audio must go through `audio_utils.synth_bytes()` so it gets the same voice.
 - **Hanzi written on the card** (`audio_utils._zh_hanzi_in_card()`) is the second lookup,
   for Fronts not in the map: many Fronts now carry Hanzi ("鸡 jī", "东/東 dōng",
   "下个星期/下周 | ..."), so the Hanzi before any "|" is spoken (single-char variants ->

@@ -761,7 +761,7 @@ chǒu: xấu
 这个月 zhè ge yuè: this month
 下个月 xià ge yuè: next month
 年 nián: niên, year
-去年 qǜnián: khứ niên, last year
+去年 qùnián: khứ niên, last year
 今年 jīnnián: kim niên, this year
 明年 míngnián: minh niên, next year
 越 yuè: việt, vượt qua
@@ -821,19 +821,19 @@ chǒu: xấu
 学习 xuéxí: học tập, learn, study
 舌头 shétou: thiệt đầu, tongue
 牛肉 niúròu: ngưu nhục, thịt bò
-牛奶 niunai: ngưu nãi, sữa bò
-奶牛 nainiu: nãi ngưu, bò sữa
+牛奶 niúnǎi: ngưu nãi, sữa bò
+奶牛 nǎiniú: nãi ngưu, bò sữa
 嘴巴 zuǐba: chủy ba, mouth
 鼻子 bízi: tị tử, nose
 ----------------------------------------------------------------
 24/11/2026
 您好 nínhǎo: nâm hảo, chào ông/bà (lễ phép)
-们 mēn: môn, nhiều người (thường đi với 我，你，他，。。。）
+们 men: môn, nhiều người (thường đi với 我，你，他，。。。）
 对 duì: đối, đúng
 起 qǐ: khởi, thức dậy
 没 méi: một, không
 关 guān: quan, đóng
-没关系 mēiguānxi: một quan hệ, không sao đâu
+没关系 méiguānxi: một quan hệ, không sao đâu
 衣 yī: y, quần áo
 令 lìng: lệnh
 今 jīn: kim, nay
@@ -920,11 +920,11 @@ chǒu: xấu
 25/11/2026
 喝 hē: hát, uống
 豆 dòu: đậu
-壴 zhù: trú, trống
+壴 zhù: trú, trống (chữ cổ)
 喜 xǐ: hỉ
 欢 huān: hoan
 喜欢 xǐhuan: hỉ hoan, thích
-乂 yì: bộ nghệ, cắt cỏ, cai trị đất nước
+乂 yì: bộ nghệ, cắt cỏ, cai trị đất nước (chữ cổ)
 有 yǒu: hữu, có
 相 xiāng: tương, lẫn nhau, với nhau
 想 xiǎng: tưởng, muốn
@@ -984,18 +984,18 @@ chǒu: xấu
 买 mǎi: mãi, mua
 卖 mài: mại, bán
 东西 dōngxī: đông tây, đồ đạc
-亼 jí: tập, tụ họp, tập hợp
+亼 jí: tập, tụ họp, tập hợp (chữ cổ)
 合 hé: hợp, vừa ý
 茶 chá: trà
 者 zhě: giả, người
 都 dōu: đô, đều
 回 huí: hồi, về, quay về
-豕 shǐ: thỉ, lợn
+豕 shǐ: thỉ, lợn (chữ cổ)
 家 jiā: gia, nhà
 猪 zhū: trư, con lợn
 看 kàn: khán, xem, đọc
 书／書 shū: thư, sách
-弋 yì: dặc, chiếm lấy
+弋 yì: dặc, chiếm lấy (chữ cổ)
 式 shì: thức, cách thức
 试 shì: thí, thử
 考试 kǎoshì: khảo thí, bài kiểm tra
@@ -1005,7 +1005,7 @@ chǒu: xấu
 边 biān: biên, bên
 面 miàn: diện, mặt
 前 qián: tiền, trước
-戋 jiān: tàn, nhỏ bé, ít ỏi
+戋 jiān: tàn, nhỏ bé, ít ỏi (chữ cổ)
 钱 qián: tiền 
 旁 páng: bàng, bên cạnh
 间 jiān: gian, khoảng không gian
@@ -1035,8 +1035,8 @@ chǒu: xấu
 良 liáng: lương, tốt
 食/飠/饣 shí: thực, ăn 
 饭 fàn: phạn, cơm
-㠯 yǐ: dĩ, vì
-宀 mián: miên, mái nhà
+㠯 yǐ: dĩ, vì (chữ cổ)
+宀 mián: miên, mái nhà (chữ cổ)
 官 guān: quan
 馆 guǎn: quán, cửa hàng, nhà hàng
 平 píng: bình, cân bằng
@@ -1046,8 +1046,8 @@ chǒu: xấu
 米 mǐ: mễ, gạo
 古 gǔ: cổ, lâu đời
 卜 bǔ: bốc, bói toán
-夂 zhǐ: truy, đi sau
-攴/攵 pū: phộc, đánh khẽ
+夂 zhǐ: truy, đi sau (chữ cổ)
+攴/攵 pū: phộc, đánh khẽ (chữ cổ)
 故 gù: cố, cũ
 做 zuò: tố, làm, tạo ra (phổ biến trong văn nói)
 工作 gōngzuò: công tác, làm việc
@@ -1057,8 +1057,8 @@ chǒu: xấu
 从 cóng: tòng, đi theo
 坐 zuò: tọa, ngồi
 来 lái: lai, đến
-彳chì: xích, bước chân trái
-亍 chù: xúc, bước chân phải
+彳chì: xích, bước chân trái (chữ cổ)
+亍 chù: xúc, bước chân phải (chữ cổ)
 行 xíng: hành, đi, làm
 行动 xíngdòng: hành động, đi lại
 银 yín: ngân, bạc
@@ -1066,7 +1066,7 @@ chǒu: xấu
 很 hěn: ngận, rất
 示/礻 shì: thị, biểu thị
 票 piào: phiếu, vé
-冖 mì: mịch, trùm khăn lên đầu
+冖 mì: mịch, trùm khăn lên đầu (chữ cổ)
 亮 liàng: lượng, xinh
 漂 piào: phiêu, trôi nổi
 漂亮 piàoliang: phiêu lượng, đẹp
@@ -1092,7 +1092,7 @@ chǒu: xấu
 睡 shuì: thụy, giấc ngủ
 觉 jué: giác, nhận biết
 睡觉 shuìjiào: thụy giác, ngủ
-廾 gǒng: củng, chắp tay
+廾 gǒng: củng, chắp tay (chữ cổ)
 开 kāi: khai, mở | lái  
 打 dǎ: đả, đánh
 巳 sì: tị, rắn
@@ -1112,8 +1112,8 @@ chǒu: xấu
 球 qiú: cầu, quả cầu
 足 zú: túc, chân
 踢足球 tīzúqiú: thích túc cầu, đá bóng
-聿/肀 yù: duật, tay cầm bút
-廴 yǐn: dẫn, bước dài
+聿/肀 yù: duật, tay cầm bút (chữ cổ)
+廴 yǐn: dẫn, bước dài (chữ cổ)
 建 jiàn: kiến, xây dựng
 健 jiàn: kiện, khỏe mạnh
 户 hù: hộ, cửa 1 cánh, nhà
@@ -1127,15 +1127,15 @@ chǒu: xấu
 剧 jù: kịch, vở kịch
 电视剧 diànshìjù: điện thị kịch, phim truyền hình
 走 zǒu: tẩu, chạy (nghĩa cổ), đi bộ
-戉 yuè: việt, cái rìu lớn
+戉 yuè: việt, cái rìu lớn (chữ cổ)
 越 yuè: việt, vượt qua
 越南 yuènán: Việt Nam
 先 xiān: tiên, trước
 先生 xiānsheng: tiên sinh, ông
-卩/㔾 jié: tiết, quỳ gối
+卩/㔾 jié: tiết, quỳ gối (chữ cổ)
 服 fú: phục, phục vụ
 衣服 yīfu: y phục, quần áo
-矢 shǐ: thỉ, tên (bắn cung)
+矢 shǐ: thỉ, tên (bắn cung) (nghĩa cổ)
 知 zhī: tri, biết
 首 shǒu: thủ, đầu (trong từ ghép)
 道 dào: đạo, đường
@@ -1173,11 +1173,11 @@ chǒu: xấu
 兑 duì: đoái, đổi
 说 shuō: thuyết, nói
 台 tái: đài, lượng từ cho máy móc
-冂 jiōng: quynh, hoang địa
+冂 jiōng: quynh, hoang địa (chữ cổ)
 各 gè: các, mỗi, tất cả
 不 vs 没 ： trạng thái/thói quen vs quá khứ chưa xảy ra hoặc đi với 有
-匚 fāng: phương, hộp đựng đồ
-匸 xì: hệ, che đậy
+匚 fāng: phương, hộp đựng đồ (chữ cổ)
+匸 xì: hệ, che đậy (chữ cổ)
 亡 wáng: vong, mất, chết
 忙 máng: mang, bận
 谷 gǔ: cốc, lương thực
@@ -1191,8 +1191,8 @@ chǒu: xấu
 直 zhí: trực, thẳng
 植 zhí: thực, thực vật
 用 yòng: dụng, dùng
-甫 fǔ: phủ, tiếng mỹ xưng của đàn ông
-尃 fū: phu, phân tản
+甫 fǔ: phủ, tiếng mỹ xưng của đàn ông (nghĩa cổ)
+尃 fū: phu, phân tản (chữ cổ)
 博 bó: bác, rộng
 博物馆 bówùguǎn: bác vật quán, bảo tàng
 ----------------------------------------------------------------
@@ -1207,11 +1207,11 @@ chǒu: xấu
 块 kuài: khối, tiền tệ
 氏 shì: thị, dòng họ, họ
 民 mín: dân, người dân
-㡀 bì: tệ, quần áo rách
+㡀 bì: tệ, quần áo rách (chữ cổ)
 敝 bì: tệ, rách nát
 币/幣 bì: tệ, tiền (trong từ ghép)
 人民币/人民幣 rénmínbì: nhân dân tệ
-凵 kǎn: khảm, hố, chỗ lõm
+凵 kǎn: khảm, hố, chỗ lõm (chữ cổ)
 奂/奐 huàn: hoán, hưng thịnh
 换 huàn: hoán, đổi
 杯 bēi: bôi, cốc
@@ -1247,9 +1247,9 @@ chǒu: xấu
 旬 xún: tuần, 10 ngày
 件 jiàn: kiện, vật phẩm
 告 gào: cáo, báo cáo
-殳/杸 shū: thù, binh khí
+殳/杸 shū: thù, binh khí (chữ cổ)
 两/両 liǎng: lưỡng, 2
-屮 chè: triệt, mầm cây
+屮 chè: triệt, mầm cây (chữ cổ)
 出 chū: xuất, ngoài
 出去 chūqù: xuất khứ, ra ngoài
 井 jǐng: tỉnh, cái giếng
@@ -1266,8 +1266,8 @@ chǒu: xấu
 共 gòng: cộng, cùng
 一共 yīgòng: nhất cộng, tổng cộng
 箱 xiāng: tương, hộp, thùng
-疒 nè: nạch, bệnh tật
-叟 sǒu: tẩu, ông già
+疒 nè: nạch, bệnh tật (chữ cổ)
+叟 sǒu: tẩu, ông già (nghĩa cổ)
 瘦/痩 shòu: sấu, gầy
 半 bàn: bán, nửa
 胖 pàng: bàn, béo
@@ -1295,7 +1295,7 @@ chǒu: xấu
 听/聴 tīng: thính, nghe
 横 héng: hoành, ngang
 臣 chén: thần, bề tôi
-臤 qiān: khiên, hiền tài
+臤 qiān: khiên, hiền tài (chữ cổ)
 竖/竪 shù: thụ, dựng đứng
 撇/撆 piě: phiết, nét phẩy | vứt đi
 奈 nài: nại, biết làm sao
@@ -1316,7 +1316,7 @@ chǒu: xấu
 门/門 mén: môn, cửa
 问/問 wèn: vấn, hỏi
 幺 yāo: yêu, nhỏ bé
-糸 mì: mịch, sợi tơ
+糸 mì: mịch, sợi tơ (chữ cổ)
 丝/糸 sī: ty, tơ
 累 lèi: lụy, mệt
 冈/岡 gāng: cương, sườn núi
@@ -1335,7 +1335,7 @@ chǒu: xấu
 片 piàn: phiến, lát, tấm
 片面 piànmiàn: phiến diện
 版 bǎn: bản, phiên bản
-卌 xì: tấp, 40
+卌 xì: tấp, 40 (chữ cổ)
 卅 sà: tạp, 30
 无/無 wú: vô, không
 续/続 xù: tục, tiếp tục
@@ -1384,7 +1384,7 @@ chǒu: xấu
 契约 qìyuē: khế ước, hợp đồng
 条 tiáo: điều, điều mục
 条件 tiáojiàn: điều kiện
-釆 biàn: biện, phân biệt
+釆 biàn: biện, phân biệt (chữ cổ)
 番 fān: phiên, lượt
 受 shòu: thụ, nhận
 付 fù: phó, trao, giao
@@ -1435,7 +1435,7 @@ chǒu: xấu
 答 dá: đáp, hồi đáp
 回答 huídá: hồi đáp
 问答 wèndá: vấn đáp
-尔 ěr: nhĩ, đại từ nhân xưng ngôi thứ 2
+尔 ěr: nhĩ, đại từ nhân xưng ngôi thứ 2 (nghĩa cổ)
 称 chēng: xưng, danh xưng
 名称 míngchēng: danh xưng, tên gọi
 列 liè: liệt, liệt kê
@@ -1452,7 +1452,7 @@ chǒu: xấu
 则/則 zé: tắc, quy tắc
 规则 guīzé: quy tắc
 月(⺼) ròu: nhục, thịt (biến thể)
-冎 guǎ: quả, xương đã lọc thịt
+冎 guǎ: quả, xương đã lọc thịt (chữ cổ)
 骨 gǔ: cốt, xương
 组/組 zǔ: tổ, nhóm
 与 yǔ: dữ, trao cho
@@ -1506,10 +1506,10 @@ chǒu: xấu
 想象 xiǎngxiàng: tưởng tượng
 对象/対象 duìxiàng: đối tượng
 兔 tù: thỏ, con thỏ
-泛/氾/汎 fán: phiếm, nước tràn, lan rộng
+泛/氾/汎 fàn: phiếm, nước tràn, lan rộng
 范/範 fàn: phạm, khuôn mẫu
 示范 shìfàn: thị phạm, làm mẫu
-㐄 kuà: khóa, sải bước
+㐄 kuà: khóa, sải bước (chữ cổ)
 韦/韋 wéi: vi, da thú đã thuộc mềm, họ Vi
 围/囲 wéi: vi, vây quanh
 范围/範囲 fànwéi: phạm vi
@@ -1519,7 +1519,7 @@ chǒu: xấu
 雇 gù: cố, thuê
 呆 dāi: ngốc, ngớ ngẩn
 保 bǎo: bảo, bảo vệ
-佥 qiān: thiêm, tất cả
+佥 qiān: thiêm, tất cả (chữ cổ)
 险/険 xiǎn: hiểm, nguy hiểm
 保险 bǎoxiǎn: bảo hiểm
 固 gù: cố, kiên cố
@@ -1543,7 +1543,7 @@ chǒu: xấu
 角 jiǎo: giác, góc, sừng
 石 shí: thạch, đá
 石头 shítou: thạch đầu, hòn đá
-隺 hè: hạc, chim hạc
+隺 hè: hạc, chim hạc (chữ cổ)
 确/確 què: xác, chắc chắn, chuẩn xác
 确认 quèrèn: xác nhận
 皮 pí: bì, da, vò
@@ -1597,14 +1597,14 @@ chǒu: xấu
 光 guāng: quang, sáng
 阳光 yángguāng: dương quang, ánh nắng
 恍 huǎng: hoảng, mơ màng
-弗 fú: phất, không
+弗 fú: phất, không (nghĩa cổ)
 怫 fú: phật, tức, uất ức
 恤 xù: tuất, thương xót
 亘 gèn: cắng, xuyên suốt, không ngừng
 恒 héng: hằng, lâu dài, bền bỉ
 永恒 yǒnghéng: vĩnh hằng, vĩnh cửu
 而 ér: nhi, mà
-恧 nǜ: nục, xấu hổ
+恧 nǜ: nục, xấu hổ (nghĩa cổ)
 丈 zhàng: trượng, đv đo độ dài (3,33m), người đàn ông đáng kính
 奴 nú: nô, nô lệ
 隶/隷 lì: lệ, nô lệ
@@ -1640,7 +1640,7 @@ chǒu: xấu
 怕 pà: phạ, sợ hãi
 害怕 hàipà: hại phạ, sợ hãi
 友 yǒu: hữu, bạn bè
-癶 bō: bát, dáng chân chữ bát
+癶 bō: bát, dáng chân chữ bát (chữ cổ)
 发/発 fā: phát, phát ra
 发现 fāxiàn: phát hiện
 发生/発生 fāshēng: phát sinh, xảy ra
@@ -1720,7 +1720,7 @@ chǒu: xấu
 给 gěi: cấp, cho, cung cấp
 实/実 shí: thực, thật
 其实 qíshí: kỳ thực, thực ra
-丬/爿 pán: tường, tấm gỗ
+丬/爿 pán: tường, tấm gỗ (chữ cổ)
 壮 zhuàng: tráng, cường tráng
 强壮 qiángzhuàng: cường tráng
 装 zhuāng: trang, trang phục
@@ -1741,7 +1741,7 @@ chǒu: xấu
 吊 diào: điếu, treo
 常 cháng: thường, thông thường
 异常 yìcháng: dị thường, bất thường
-旡 jì: vô, nghẹn
+旡 jì: vô, nghẹn (chữ cổ)
 既 jì: ký, đã
 ----------------------------------------------------------------
 15/12/2026
@@ -1759,7 +1759,7 @@ chǒu: xấu
 親 qīn: thân, thân thiết (phồn thể)
 双亲 shuāngqīn: song thân, cha mẹ (văn viết)
 父母 fùmǔ: phụ mẫu, cha mẹ
-尹 yǐn: doãn, cai quản, họ Doãn
+尹 yǐn: doãn, cai quản (nghĩa cổ), họ Doãn
 君 jūn: quân, vua
 君主 jūnzhǔ: quân chủ, vua
 君子 jūnzǐ: quân tử
@@ -1806,7 +1806,7 @@ chǒu: xấu
 马车/馬車 mǎchē: mã xa, xe ngựa
 重 chóng: trùng, lặp lại (âm khác của 重 zhòng)
 重病 zhòngbìng: trọng bệnh, bệnh nặng 
-夆 féng: phùng, gặp gỡ
+夆 féng: phùng, gặp gỡ (chữ cổ)
 逢 féng: phùng, gặp gỡ
 相逢 xiāngféng: tương phùng, gặp gỡ nhau
 重逢 chóngféng: trùng phùng, gặp lại
@@ -1889,7 +1889,7 @@ chǒu: xấu
 案 àn: án, vụ án
 方案 fāng'àn: phương án
 案件 ànjiàn: án kiện, vụ án
-甬 yǒng: dũng, lối đi ở giữa
+甬 yǒng: dũng, lối đi ở giữa (nghĩa cổ)
 通 tōng: thông, thông suốt
 通知 tōngzhī: thông tri, thông báo
 公文 gōngwén: công văn
@@ -2015,7 +2015,7 @@ chǒu: xấu
 欢喜/歓喜 huānxǐ: hoan hỷ, vui mừng
 興 xìng: hứng (phồn thể)
 高兴/高興 gāoxìng: cao hứng, vui mừng
-奞 xùn: tấn, con chim dang rộng đôi cánh
+奞 xùn: tấn, con chim dang rộng đôi cánh (chữ cổ)
 奋/奮 fèn: phấn, phấn đấu
 兴奋 xīngfèn: hưng phấn
 喜事 xǐshì: hỷ sự, việc vui
@@ -2102,7 +2102,7 @@ chǒu: xấu
 網 wǎng: võng, lưới (phồn thể)
 筆 bǐ: bút (phồn thể)
 坴 lù: lục, cục đất (chữ cổ)
-埶 yì: nghệ, tài năng trồng trọt
+埶 yì: nghệ, tài năng trồng trọt (chữ cổ)
 熱 rè: nhiệt, nóng (phồn thể)
 頭 tóu: đầu (phồn thể)
 師 shī: sư (phồn thể)
@@ -2119,8 +2119,8 @@ chǒu: xấu
 農 nóng: nông (phồn thể)
 农民 nóngmín: nông dân
 农历 nónglì: nông lịch, âm lịch
-虍 hū: hô, vân hổ (hiếm)
-豦 jù: cứ, lợn rừng
+虍 hū: hô, vân hổ (chữ cổ)
+豦 jù: cứ, lợn rừng (chữ cổ)
 劇 jù: kịch, vở kịch (phồn thể)
 漢 hàn: hán, nhà Hán (phồn thể)
 遊 yóu: du, đi dưới nước (phồn thể)
@@ -2266,7 +2266,7 @@ chǒu: xấu
 实情/実情 shíqíng: thực tình, tình hình thực tế
 真才实学/真才実学 zhēncái shíxué: chân tài thực học, có tài và học thực sự
 老实/老実 lǎoshi: lão thực, thật thà
-老实说 Lǎoshi shuō: lão thực thuyết, thành thực mà nói
+老实说 Lǎoshi shuō: lão thực thuyết, thành thực mà nói (thường đứng đầu câu, sau đó ngắt một nhịp)
 本质/本質 běnzhì: bản chất
 本质上 běnzhì shàng: bản chất thượng, về bản chất
 质量/質量 zhìliàng: chất lượng
@@ -2302,7 +2302,7 @@ chǒu: xấu
 振动 zhèndòng: chấn động, rung động
 振兴/振興 zhènxīng: chấn hưng, khôi phục (thường đi với nền kinh tế)
 振奋 zhènfèn: chấn phấn, phấn chấn
-畐 fú: phúc, giàu có, hưng vượng
+畐 fú: phúc, giàu có, hưng vượng (chữ cổ)
 福 fú: phúc, may mắn, phước lành
 幸福 xìngfú: hạnh phúc
 祝福 zhùfú: chúc phúc
@@ -2333,7 +2333,7 @@ chǒu: xấu
 家乡 jiāxiāng: gia hương, quê hương
 老家 lǎojiā: lão gia, quê hương
 舛 chuǎn: suyễn, ngang trái
-粦 lín: lân, lân tinh
+粦 lín: lân, lân tinh (chữ cổ)
 邻/隣 lín: lân, lân cận
 邻居 línjū: lân cư, hàng xóm
 千里 qiānlǐ: thiên lý, nghìn dặm
@@ -2359,7 +2359,7 @@ chǒu: xấu
 笑 xiào: tiếu, cười
 笑话 xiàohua: tiếu thoại, truyện cười
 千金一笑 qiānjīn yíxiào: thiên kim nhất tiếu, một nụ cười đáng nghìn vàng
-冋 jiōng: quynh, vùng hoang địa (biến thể của 冂)
+冋 jiōng: quynh, vùng hoang địa (chữ cổ, biến thể của 冂)
 尚 shàng: thượng, được coi trọng, đề cao
 堂 táng: đường, nhà chính, sảnh lớn
 食堂 shítáng: thực đường, nhà ăn
@@ -2612,7 +2612,7 @@ chǒu: xấu
 眼睛 yǎnjing: nhãn tình, đôi mắt
 眼泪/眼涙 yǎnlèi: nhãn lệ, nước mắt
 棺 guān: quan, quan tài, áo quan
-冘 yín: dâm, chần chừ không quyết
+冘 yín: dâm, chần chừ không quyết (chữ cổ)
 沉/沈 chén: trầm, chìm
 沉思/沈思 chénsī: trầm tư, suy nghĩ sâu xa
 罙 shēn: thâm, sâu (chữ cổ)
@@ -2762,7 +2762,7 @@ chǒu: xấu
 请坐 qǐng zuò: thỉnh tọa, mời ngồi
 坐下 zuòxià: tọa hạ, ngồi xuống
 饿/餓 è: ngạ, đói
-匃 gài: cái, ăn xin
+匃 gài: cái, ăn xin (chữ cổ)
 曰 yuē: viết, nói (chữ cổ)
 曷 hé: hạt, cái gì, tại sao, khi nào (chữ cổ)
 渴/渇 kě: khát, khát nước, khát vọng
@@ -2822,7 +2822,7 @@ chǒu: xấu
 上午 shàngwǔ: thượng ngọ, buổi sáng (trước trưa)
 下午 xiàwǔ: hạ ngọ, buổi chiều
 白天 báitiān: bạch thiên, ban ngày
-半天 bàntiān: bán thiên, nửa ngày | rất lâu
+半天 bàntiān: bán thiên, nửa ngày
 半年 bànnián: bán niên, nửa năm
 前天 qiántiān: tiền thiên, hôm kia
 后天 hòutiān: hậu thiên, ngày kia
@@ -2858,7 +2858,7 @@ chǒu: xấu
 站起来 zhàn qǐlai: trạm khởi lai, đứng dậy
 
 01/01/2027
-起来 + 动词 qǐlai: khởi lai, biểu thị chuyển động hướng lên trên
+动词 + 起来 qǐlai: khởi lai, biểu thị chuyển động hướng lên trên
 元旦 yuándàn: nguyên đán, tết nguyên đán
 自己 zìjǐ: tự kỷ, bản thân, chính mình
 更 + adj/v gèng: cánh, hơn
@@ -2921,8 +2921,19 @@ chǒu: xấu
 慢 màn: mạn, chậm
 
 02/01/2027
-操 cāo: thao, cầm
+好 hào: hiếu, thích, muốn
+好学 hàoxué: hiếu học
+好客 hàokè: hiếu khách
+好胜 hàoshèng: hiếu thắng
+好战/好戦 hàozhàn: hiếu chiến
+好色 hàosè: hiếu sắc, háo sắc
+无意 wúyì: vô ý, tình cờ
+喿 zào: táo, ríu rít
+操 cāo: thao, cầm, nắm, thao tác
+袁 yuán: viên, họ Viên
 远/遠 yuǎn: viễn, xa
+
+03/02/2026
 错/錯 cuò: thác, sai, nhầm
 不对 búduì: bất đối, không đúng
 不大 bú dà: bất đại, không lớn, không... lắm
